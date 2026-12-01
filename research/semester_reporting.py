@@ -211,17 +211,8 @@ def equity_chart(source, dest):
     top.set_ylabel("Cumulative P&L ($)")
     bottom.set_ylabel("Difference ($)")
     top.legend(loc="upper left", frameon=False, fontsize=9)
-    top.set_title(
-        "Kalshi Perps   |   November 2026 historical replay", loc="left", weight="bold"
-    )
+    top.set_title("Trend and implied volatility", loc="left", weight="bold")
     bottom.xaxis.set_major_formatter(mdates.DateFormatter("%b %d", tz=UTC))
-    fig.text(
-        0.11,
-        0.015,
-        "$1,000 per book. Includes funding, modeled fees, execution stress and closing trades.",
-        fontsize=8,
-        color="#41484d",
-    )
-    fig.tight_layout(rect=(0, 0.04, 1, 1))
+    fig.tight_layout()
     fig.savefig(dest, dpi=170, facecolor="white")
     plt.close(fig)

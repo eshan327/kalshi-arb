@@ -195,9 +195,9 @@ def plot_metals(root, dest):
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
         ax.grid(axis="y", alpha=0.2)
         ax.spines[["top", "right"]].set_visible(False)
-    axes[0].set_ylabel("Cumulative simulated P&L (USD)")
+    axes[0].set_ylabel("Net P&L ($)")
     axes[1].legend(frameon=False)
-    fig.suptitle("Four-anchor metals pricing after fees and 1¢ per filled contract", weight="bold")
+    fig.suptitle("Four-anchor metals pricing", weight="bold")
     fig.savefig(dest / "cross_market_metals.png", dpi=160)
     plt.close(fig)
 

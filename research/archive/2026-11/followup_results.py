@@ -82,6 +82,10 @@ def publish(root, dest):
         for pattern in patterns:
             for path in sorted(root.glob(pattern)):
                 archive.write(path, path.relative_to(root))
+    plot_momentum(momentum, dest, scores["momentum_exit"])
+
+
+def plot_momentum(momentum, dest, exits):
     fig, ax = plt.subplots(figsize=(8.4, 4.4), layout="constrained")
     colors = {
         "selected-prints": "#12655c",
@@ -89,14 +93,14 @@ def publish(root, dest):
         "long-prints": "#637285",
     }
     labels = {
-        "selected-prints": "Momentum · volume-limited",
-        "selected-quote": "Momentum · full quoted size",
-        "long-prints": "Long-only · volume-limited",
+        "selected-prints": "Momentum, tape-limited",
+        "selected-quote": "Momentum, full target",
+        "long-prints": "Long-only, tape-limited",
     }
     for key, color in colors.items():
         f = pd.read_csv(momentum / f"equity-{key}.csv")
-        if key in scores["momentum_exit"]:
-            f.loc[f.index[-1], "stress"] = scores["momentum_exit"][key]["stressed"]
+        if key in exits:
+            f.loc[f.index[-1], "stress"] = exits[key]["stressed"]
         ax.plot(
             pd.to_datetime(f.clock, unit="s", utc=True),
             f.stress,
@@ -106,11 +110,11 @@ def publish(root, dest):
         )
     ax.axhline(0, lw=0.8, c="#777777")
     ax.set_title(
-        "The same momentum signals produced different portfolios",
+        "Weekly crypto momentum",
         loc="left",
         weight="bold",
     )
-    ax.set_ylabel("Cumulative simulated P&L after stressed costs ($)")
+    ax.set_ylabel("Net P&L ($)")
     ax.xaxis.set_major_locator(mdates.MonthLocator())
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%b"))
     ax.grid(axis="y", alpha=0.2)

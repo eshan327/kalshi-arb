@@ -1,6 +1,6 @@
 # Apex Kalshi research
 
-This project tests systematic strategies on Kalshi and records prospective paper orders. The Perps strategies and their benchmarks each start with $1,000. The binary studies simulate one contract per order.
+This project tests systematic strategies on Kalshi and records prospective paper orders. The Perps strategies and their benchmarks each start with $1,000. The binary studies simulate one contract per order. [Illustrated strategy guide](research/strategies.md)
 
 | Strategy | Kalshi market | Historical result after costs |
 | --- | --- | --- |

@@ -148,13 +148,12 @@ def figure(root, path):
     values = np.vstack([np.zeros(3), sums.cumsum().values])
     fig, ax = plt.subplots(figsize=(8.2, 4.1), layout="constrained")
     colors = ["#79909e", "#166b8c", "#b94d30"]
-    for i, label in enumerate(["Before fees", "After fees", "After fees and 1¢ / entry"]):
+    for i, label in enumerate(["Gross", "After fees", "After fees and 1¢ stress"]):
         ax.plot(pd.date_range(start, end), values[:, i], label=label, color=colors[i], lw=2)
     ax.axhline(0, color="0.45", linewidth=0.7)
     ax.grid(axis="y", alpha=0.17)
-    ax.set_title("Cumulative paper P&L on the five-asset holdout", loc="left", weight="bold")
-    ax.set_ylabel("Dollars · one contract per entry")
-    ax.set_xlabel("November 2026 · UTC day boundary")
+    ax.set_title("Five-asset binary holdout", loc="left", weight="bold")
+    ax.set_ylabel("Cumulative P&L ($)")
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
     ax.spines[["top", "right"]].set_visible(False)
     ax.legend(frameon=False, loc="lower left", fontsize=9)
