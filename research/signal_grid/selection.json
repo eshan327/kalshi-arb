@@ -1,0 +1,2208 @@
+{
+  "perps": {
+    "signal": "BTC_iv_shock",
+    "style": "directional",
+    "sign": 1,
+    "trials": 562,
+    "passed_validation": 20,
+    "unique_validation_portfolios": 520,
+    "v24": 453.92037012597507,
+    "v25": 385.31557298868665,
+    "secondary": [
+      {
+        "signal": "BTC_iv_shock",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "BTC_iv_rank",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "ETH_oi_growth",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "SP500_trend20",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "ETH_iv_gap",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "btc_residual14",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "stress_rebound",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "carry14",
+        "style": "neutral",
+        "sign": 1
+      },
+      {
+        "signal": "btc_residual28",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "BTC_iv_rank_trend",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "flow7",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "BTC_oi_growth",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "curve_slope",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "BTC_crowd_trend",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "flow14",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "BTC_crowd",
+        "style": "directional",
+        "sign": -1
+      },
+      {
+        "signal": "relative56",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "risk_scaled56",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "trend56",
+        "style": "directional",
+        "sign": 1
+      },
+      {
+        "signal": "flow28",
+        "style": "directional",
+        "sign": -1
+      }
+    ]
+  },
+  "book": {
+    "signal": "depletion",
+    "sign": -1,
+    "cut": 0.6,
+    "exit": "settle",
+    "trials": 96,
+    "eligible_books": 15554,
+    "validation_stress": 6.7922,
+    "validation_fills": 123,
+    "secondary": [
+      {
+        "signal": "depletion",
+        "sign": -1,
+        "cut": 0.6,
+        "exit": "settle"
+      },
+      {
+        "signal": "spread_contraction",
+        "sign": 1,
+        "cut": 0.6,
+        "exit": "settle"
+      },
+      {
+        "signal": "spread_contraction",
+        "sign": 1,
+        "cut": 0.25,
+        "exit": "settle"
+      },
+      {
+        "signal": "momentum_confirm",
+        "sign": 1,
+        "cut": 0.85,
+        "exit": "settle"
+      },
+      {
+        "signal": "ofi",
+        "sign": 1,
+        "cut": 0.6,
+        "exit": "settle"
+      },
+      {
+        "signal": "microprice_reversal",
+        "sign": 1,
+        "cut": 0.6,
+        "exit": "settle"
+      },
+      {
+        "signal": "spread_contraction",
+        "sign": 1,
+        "cut": 0.85,
+        "exit": "settle"
+      },
+      {
+        "signal": "momentum_confirm",
+        "sign": 1,
+        "cut": 0.25,
+        "exit": "settle"
+      },
+      {
+        "signal": "depletion",
+        "sign": -1,
+        "cut": 0.25,
+        "exit": "settle"
+      },
+      {
+        "signal": "imbalance_change",
+        "sign": 1,
+        "cut": 0.6,
+        "exit": "settle"
+      },
+      {
+        "signal": "ofi",
+        "sign": 1,
+        "cut": 0.85,
+        "exit": "settle"
+      },
+      {
+        "signal": "depletion",
+        "sign": 1,
+        "cut": 0.85,
+        "exit": "settle"
+      }
+    ]
+  },
+  "carry": {
+    "look": 28,
+    "hold": 56,
+    "hurdle": 1,
+    "trials": 12,
+    "validation_stress": -0.7192388604660136,
+    "active_trials": 1,
+    "secondary": []
+  },
+  "binary": {
+    "signal": "ridge",
+    "h": 10,
+    "cut": 0.02,
+    "trials": 342,
+    "active_trials": 213,
+    "validation_stress": 19.401,
+    "validation_fills": 107,
+    "secondary": [
+      {
+        "signal": "ridge",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "ridge",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "ridge",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "spread_momentum",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "impact",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow_streak",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "move1",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "reversal_regime",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "weekend",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_move",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "momentum_confidence",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "streak",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow_change",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "mid",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "move3",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "divergence",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "mid",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "log_volume",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "absorption",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "move1",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow_change",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "relative_move",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "absorption",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "confidence",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "session_move",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "from_open",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "impact",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow3",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "relative_move",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "relative_flow",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "weekend",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "peer_mid",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "streak",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "fill_value",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "spread",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "last_outcome",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "consensus",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "peer_streak",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "vol",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "reversal_regime",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "divergence",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "peer_streak",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "relative_flow",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "session_move",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "spread_momentum",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "peer_flow",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "impact",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "consensus",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "spread",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "volume_shock",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "hour",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "move3",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "same_clock",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "prior_error",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "last_outcome",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow_streak",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "fill_value",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "confidence",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "same_clock",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "spread_change",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "prior_error",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_flow",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "momentum_confidence",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "last_outcome",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "vwap_gap",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "vwap_gap",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "reversal_regime",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "volume_shock",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "absorption",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_flow",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "fill_value",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "volume_shock",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "hour",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "vwap_gap",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "ridge",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "last_outcome",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "consensus",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_flow",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "log_volume",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "vwap_gap",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "hour",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "relative_move",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "log_volume",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "ridge",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "confidence",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_streak",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "mid",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "vol",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "weekend",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_move",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "from_open",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "momentum_confidence",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow_change",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "prior_error",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "same_clock",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "spread_change",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "fill_value",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "spread",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_mid",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "move1",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "prior_error",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "streak",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "relative_flow",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "fill_value",
+        "h": 3,
+        "cut": 0.02
+      },
+      {
+        "signal": "ridge",
+        "h": 3,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 3,
+        "cut": 0.02
+      },
+      {
+        "signal": "peer_mid",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_mid",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "ridge",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "divergence",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_flow",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "from_open",
+        "h": 5,
+        "cut": 0.05
+      },
+      {
+        "signal": "peer_move",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "spread_change",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "impact",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "from_open",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "divergence",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "divergence",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow3",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "vol",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_mid",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow3",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "move3",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "spread_momentum",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "peer_streak",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "momentum_confidence",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "from_open",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "peer_streak",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow",
+        "h": 3,
+        "cut": 0.02
+      },
+      {
+        "signal": "prior_error",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "absorption",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "consensus",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "confidence",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow_streak",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "move3",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "ridge",
+        "h": 5,
+        "cut": 0.05
+      },
+      {
+        "signal": "volume_shock",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 3,
+        "cut": 0.05
+      },
+      {
+        "signal": "flow_streak",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "flow_streak",
+        "h": 5,
+        "cut": 0.05
+      },
+      {
+        "signal": "peer_mid",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "weekend",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "flow_change",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "boost",
+        "h": 5,
+        "cut": 0.0
+      }
+    ],
+    "replication": [
+      "fill_value/10/0.0",
+      "fill_value/10/0.02",
+      "impact/10/0.0",
+      "impact/10/0.02",
+      "impact/10/0.05",
+      "log_volume/10/0.02",
+      "move1/10/0.02",
+      "move3/10/0.02",
+      "peer_mid/10/0.05",
+      "spread_change/10/0.02",
+      "vol/10/0.0",
+      "vwap_gap/10/0.02"
+    ]
+  },
+  "balanced": {
+    "signal": "carry14",
+    "style": "balanced",
+    "sign": 1,
+    "trials": 240,
+    "passed_validation": 1,
+    "unique_validation_portfolios": 214,
+    "v24": 94.66571382090535,
+    "v25": 81.5003028536648,
+    "secondary": [
+      {
+        "signal": "carry14",
+        "style": "balanced",
+        "sign": 1
+      }
+    ]
+  },
+  "learned": {
+    "signal": "boost_total_28d_0bp",
+    "style": "directional",
+    "sign": 1,
+    "trials": 72,
+    "passed_validation": 0,
+    "unique_validation_portfolios": 72,
+    "v24": -263.2699518121391,
+    "v25": 187.3831324220549,
+    "secondary": []
+  },
+  "blend": {
+    "signal": "learned_mean",
+    "h": 10,
+    "cut": 0.0,
+    "trials": 72,
+    "active_trials": 46,
+    "validation_stress": 16.180899999999998,
+    "validation_fills": 122,
+    "secondary": [
+      {
+        "signal": "learned_mean",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "mixed_mean",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "median",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "median",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "mixed_mean",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "learned_mean_fill_gate",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean_fill_gate",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "median_fill_gate",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "mixed_mean_fill_gate",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "median_fill_gate",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "unanimous",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "mixed_mean_fill_gate",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "learned_mean_fill_gate",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "median",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "unanimous_fill_gate",
+        "h": 10,
+        "cut": 0.0
+      },
+      {
+        "signal": "mixed_mean",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "median_fill_gate",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "unanimous",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "mixed_mean_fill_gate",
+        "h": 10,
+        "cut": 0.05
+      },
+      {
+        "signal": "learned_mean_fill_gate",
+        "h": 3,
+        "cut": 0.02
+      },
+      {
+        "signal": "unanimous_fill_gate",
+        "h": 10,
+        "cut": 0.02
+      },
+      {
+        "signal": "learned_mean_fill_gate",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "median_fill_gate",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "median",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "mixed_mean",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "median",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "mixed_mean_fill_gate",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean",
+        "h": 5,
+        "cut": 0.05
+      },
+      {
+        "signal": "mixed_mean",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "unanimous",
+        "h": 5,
+        "cut": 0.0
+      },
+      {
+        "signal": "learned_mean",
+        "h": 3,
+        "cut": 0.02
+      },
+      {
+        "signal": "mixed_mean",
+        "h": 3,
+        "cut": 0.0
+      },
+      {
+        "signal": "median",
+        "h": 5,
+        "cut": 0.02
+      },
+      {
+        "signal": "learned_mean",
+        "h": 3,
+        "cut": 0.0
+      }
+    ],
+    "commodity_replication": [
+      "median/5/0.02"
+    ]
+  },
+  "portfolio": {
+    "signal": "equal_iv",
+    "style": "portfolio",
+    "sign": 1,
+    "trials": 367,
+    "passed_validation": 173,
+    "unique_validation_portfolios": 366,
+    "v24": 453.92037012597507,
+    "v25": 385.31557298868665,
+    "secondary": [
+      {
+        "signal": "equal_iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_iv+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+carry+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_carry+iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend+reversal+carry+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_iv+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_reversal+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_reversal+carry+iv+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+carry+iv+flow+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "equal_trend",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_carry+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+reversal+carry+flow+divergence+learned",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_trend+reversal+carry+iv+flow+divergence",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "risk_reversal+carry+iv+flow",
+        "style": "portfolio",
+        "sign": 1
+      },
+      {
+        "signal": "agree_trend+flow",
+        "style": "portfolio",
+        "sign": 1
+      }
+    ],
+    "november": [
+      "agree_iv+learned",
+      "agree_reversal+carry",
+      "agree_reversal+carry+iv+divergence",
+      "agree_reversal+carry+iv+flow+divergence+learned",
+      "agree_reversal+carry+learned",
+      "agree_reversal+iv+learned",
+      "agree_trend+carry",
+      "agree_trend+carry+flow",
+      "agree_trend+carry+iv",
+      "agree_trend+carry+iv+divergence",
+      "agree_trend+carry+learned",
+      "agree_trend+flow",
+      "agree_trend+iv",
+      "agree_trend+iv+divergence",
+      "agree_trend+iv+divergence+learned",
+      "agree_trend+iv+flow+divergence",
+      "agree_trend+iv+flow+learned",
+      "agree_trend+iv+learned",
+      "agree_trend+reversal",
+      "agree_trend+reversal+carry",
+      "agree_trend+reversal+carry+flow",
+      "agree_trend+reversal+carry+iv",
+      "agree_trend+reversal+carry+iv+divergence",
+      "agree_trend+reversal+carry+iv+divergence+learned",
+      "agree_trend+reversal+carry+iv+flow+divergence",
+      "agree_trend+reversal+carry+iv+learned",
+      "agree_trend+reversal+carry+learned",
+      "agree_trend+reversal+iv",
+      "agree_trend+reversal+iv+divergence",
+      "agree_trend+reversal+iv+divergence+learned",
+      "agree_trend+reversal+iv+flow",
+      "agree_trend+reversal+iv+flow+divergence+learned",
+      "agree_trend+reversal+iv+flow+learned",
+      "agree_trend+reversal+iv+learned",
+      "agree_trend+reversal+learned",
+      "equal_reversal",
+      "equal_reversal+carry",
+      "equal_reversal+carry+iv+divergence",
+      "equal_reversal+carry+iv+divergence+learned",
+      "equal_reversal+iv+learned",
+      "equal_trend",
+      "equal_trend+carry",
+      "equal_trend+carry+flow",
+      "equal_trend+carry+iv",
+      "equal_trend+carry+iv+divergence",
+      "equal_trend+carry+iv+divergence+learned",
+      "equal_trend+carry+iv+flow",
+      "equal_trend+carry+iv+flow+divergence",
+      "equal_trend+carry+iv+flow+divergence+learned",
+      "equal_trend+carry+iv+learned",
+      "equal_trend+carry+learned",
+      "equal_trend+iv",
+      "equal_trend+iv+divergence",
+      "equal_trend+iv+divergence+learned",
+      "equal_trend+iv+flow+divergence",
+      "equal_trend+iv+flow+divergence+learned",
+      "equal_trend+iv+flow+learned",
+      "equal_trend+iv+learned",
+      "equal_trend+reversal",
+      "equal_trend+reversal+carry",
+      "equal_trend+reversal+carry+flow",
+      "equal_trend+reversal+carry+flow+divergence",
+      "equal_trend+reversal+carry+iv",
+      "equal_trend+reversal+carry+iv+divergence",
+      "equal_trend+reversal+carry+iv+divergence+learned",
+      "equal_trend+reversal+carry+iv+flow",
+      "equal_trend+reversal+carry+iv+flow+divergence",
+      "equal_trend+reversal+carry+iv+flow+divergence+learned",
+      "equal_trend+reversal+carry+iv+flow+learned",
+      "equal_trend+reversal+carry+iv+learned",
+      "equal_trend+reversal+carry+learned",
+      "equal_trend+reversal+iv",
+      "equal_trend+reversal+iv+divergence",
+      "equal_trend+reversal+iv+divergence+learned",
+      "equal_trend+reversal+iv+flow",
+      "equal_trend+reversal+iv+flow+divergence",
+      "equal_trend+reversal+iv+flow+divergence+learned",
+      "equal_trend+reversal+iv+flow+learned",
+      "equal_trend+reversal+iv+learned",
+      "equal_trend+reversal+learned",
+      "risk_reversal+carry",
+      "risk_reversal+carry+iv",
+      "risk_reversal+iv",
+      "risk_reversal+iv+learned",
+      "risk_trend+carry",
+      "risk_trend+carry+iv",
+      "risk_trend+carry+iv+learned",
+      "risk_trend+carry+learned",
+      "risk_trend+iv",
+      "risk_trend+iv+learned",
+      "risk_trend+reversal",
+      "risk_trend+reversal+carry",
+      "risk_trend+reversal+carry+iv",
+      "risk_trend+reversal+carry+iv+flow+divergence",
+      "risk_trend+reversal+carry+iv+learned",
+      "risk_trend+reversal+carry+learned",
+      "risk_trend+reversal+iv",
+      "risk_trend+reversal+iv+learned"
+    ],
+    "paper": [
+      "agree_trend+carry+iv",
+      "agree_trend+iv",
+      "equal_trend+carry+iv",
+      "equal_trend+iv",
+      "risk_trend+iv"
+    ]
+  }
+}

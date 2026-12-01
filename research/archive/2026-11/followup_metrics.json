@@ -1,0 +1,2650 @@
+{
+  "coin_race": {
+    "coverage": {
+      "events_with_bars": 1704,
+      "eligible_by_h": {
+        "3": 100,
+        "5": 378,
+        "10": 1088
+      }
+    },
+    "forecasts": {
+      "candidate": {
+        "brier_per_race": 0.6756629837676041,
+        "log_loss_per_race": 1.3374515864180014
+      },
+      "race_midpoint": {
+        "brier_per_race": 0.6706886036158928,
+        "log_loss_per_race": 1.3231773388994537
+      }
+    },
+    "bar_1m": {
+      "signals": 132,
+      "fills": 88,
+      "fees": 1.0429,
+      "net": -1.9628999999999999,
+      "stress": -2.8428999999999998,
+      "drawdown": 3.8652,
+      "days": 18,
+      "positive_days": 6,
+      "stressed_daily_ci": [
+        -0.5172945833333332,
+        0.1726512499999998
+      ],
+      "mean_stress": -0.15793888888888885
+    },
+    "bar_2m": {
+      "signals": 132,
+      "fills": 79,
+      "fees": 0.8621,
+      "net": 0.4079000000000004,
+      "stress": -0.3820999999999999,
+      "drawdown": 1.9052000000000002,
+      "days": 18,
+      "positive_days": 7,
+      "stressed_daily_ci": [
+        -0.10024458333333333,
+        0.09100569444444445
+      ],
+      "mean_stress": -0.021227777777777797
+    },
+    "print": {
+      "signals": 132,
+      "fills": 0,
+      "fees": 0.0,
+      "net": 0.0,
+      "stress": 0.0,
+      "drawdown": 0.0,
+      "days": 18,
+      "positive_days": 0,
+      "stressed_daily_ci": [
+        0.0,
+        0.0
+      ],
+      "mean_stress": 0.0
+    }
+  },
+  "closing_fix": {
+    "diagnostic": {
+      "modeled": 60,
+      "checkable": 60,
+      "settlement_mismatches": 0,
+      "indicated": {
+        "signals": 6,
+        "fills": 6,
+        "net": 1.4922,
+        "fees": 0.0478,
+        "stress": 1.4322,
+        "positive_days": 5,
+        "stressed_daily_ci": [
+          0.010980000000000012,
+          0.22527
+        ]
+      },
+      "transaction": {
+        "signals": 6,
+        "fills": 0,
+        "net": 0.0,
+        "fees": 0.0,
+        "stress": 0.0,
+        "positive_days": 0,
+        "stressed_daily_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "through": {
+        "signals": 6,
+        "fills": 0,
+        "net": 0.0,
+        "fees": 0.0,
+        "stress": 0.0,
+        "positive_days": 0,
+        "stressed_daily_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "confirmation": {
+      "modeled": 117,
+      "checkable": 117,
+      "settlement_mismatches": 0,
+      "indicated": {
+        "signals": 13,
+        "fills": 13,
+        "net": 0.7289000000000003,
+        "fees": 0.0511,
+        "stress": 0.5989000000000004,
+        "positive_days": 10,
+        "stressed_daily_ci": [
+          0.010950000000000012,
+          0.05598587500000001
+        ]
+      },
+      "transaction": {
+        "signals": 13,
+        "fills": 0,
+        "net": 0.0,
+        "fees": 0.0,
+        "stress": 0.0,
+        "positive_days": 0,
+        "stressed_daily_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "through": {
+        "signals": 13,
+        "fills": 0,
+        "net": 0.0,
+        "fees": 0.0,
+        "stress": 0.0,
+        "positive_days": 0,
+        "stressed_daily_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "hourly_replication": {
+    "eligible_expiries": {
+      "development": 328,
+      "confirmation": 512
+    },
+    "development-post-bar": {
+      "signals": 105,
+      "filled_legs": 38,
+      "packages": 12,
+      "partial": 1,
+      "net": -0.8712999999999999,
+      "stressed": -1.2513,
+      "fees": 0.25129999999999997,
+      "range_leg_only": 0.03259999999999985,
+      "positive_days": 2,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        -0.34137142857142855,
+        -0.14154285714285716
+      ]
+    },
+    "development-post-print": {
+      "signals": 105,
+      "filled_legs": 24,
+      "packages": 3,
+      "partial": 10,
+      "net": -0.6920999999999997,
+      "stressed": -0.9320999999999999,
+      "fees": 0.1421,
+      "range_leg_only": 0.03259999999999985,
+      "positive_days": 3,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        -0.3899714285714285,
+        0.0961714285714285
+      ]
+    },
+    "development-cross-bar": {
+      "signals": 0,
+      "filled_legs": 0,
+      "packages": 0,
+      "partial": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "range_leg_only": 0.0,
+      "positive_days": 0,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "development-cross-print": {
+      "signals": 0,
+      "filled_legs": 0,
+      "packages": 0,
+      "partial": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "range_leg_only": 0.0,
+      "positive_days": 0,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "confirmation-post-bar": {
+      "signals": 144,
+      "filled_legs": 37,
+      "packages": 11,
+      "partial": 2,
+      "net": -0.03919999999999979,
+      "stressed": -0.4091999999999999,
+      "fees": 0.22920000000000001,
+      "range_leg_only": -0.1862999999999999,
+      "positive_days": 2,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        -0.10214545454545453,
+        -0.00877272727272727
+      ]
+    },
+    "confirmation-post-print": {
+      "signals": 144,
+      "filled_legs": 23,
+      "packages": 2,
+      "partial": 11,
+      "net": 0.12740000000000024,
+      "stressed": -0.10259999999999989,
+      "fees": 0.1126,
+      "range_leg_only": -0.1862999999999999,
+      "positive_days": 4,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        -0.0704090909090909,
+        0.01970909090909091
+      ]
+    },
+    "confirmation-cross-bar": {
+      "signals": 0,
+      "filled_legs": 0,
+      "packages": 0,
+      "partial": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "range_leg_only": 0.0,
+      "positive_days": 0,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "confirmation-cross-print": {
+      "signals": 0,
+      "filled_legs": 0,
+      "packages": 0,
+      "partial": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "range_leg_only": 0.0,
+      "positive_days": 0,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "hourly_interpolation": {
+    "coincident_expiries": {
+      "development": 328,
+      "confirmation": 512
+    },
+    "development-cover-bar": {
+      "signals": 0,
+      "filled_legs": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "positive_days": 0,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ],
+      "complete": 0,
+      "partial": 0
+    },
+    "development-cover-print": {
+      "signals": 0,
+      "filled_legs": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "positive_days": 0,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ],
+      "complete": 0,
+      "partial": 0
+    },
+    "development-interpolate-bar": {
+      "signals": 24,
+      "filled_legs": 12,
+      "net": -0.8641000327825547,
+      "stressed": -0.9841000327825548,
+      "fees": 0.1641,
+      "positive_days": 3,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        -0.3178803515506641,
+        0.16594285475867135
+      ],
+      "complete": 12,
+      "partial": 0
+    },
+    "development-interpolate-print": {
+      "signals": 24,
+      "filled_legs": 11,
+      "net": -0.6424000000000002,
+      "stressed": -0.7524000000000003,
+      "fees": 0.15239999999999998,
+      "positive_days": 3,
+      "days": 7,
+      "stressed_mean_daily_ci": [
+        -0.2516803571428569,
+        0.16594285714285714
+      ],
+      "complete": 11,
+      "partial": 0
+    },
+    "confirmation-cover-bar": {
+      "signals": 0,
+      "filled_legs": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "positive_days": 0,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ],
+      "complete": 0,
+      "partial": 0
+    },
+    "confirmation-cover-print": {
+      "signals": 0,
+      "filled_legs": 0,
+      "net": 0.0,
+      "stressed": 0.0,
+      "fees": 0.0,
+      "positive_days": 0,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        0.0,
+        0.0
+      ],
+      "complete": 0,
+      "partial": 0
+    },
+    "confirmation-interpolate-bar": {
+      "signals": 8,
+      "filled_legs": 5,
+      "net": 0.3096000250339509,
+      "stressed": 0.25960002503395085,
+      "fees": 0.0704,
+      "positive_days": 2,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        -0.07197272608063437,
+        0.15470909405188127
+      ],
+      "complete": 5,
+      "partial": 0
+    },
+    "confirmation-interpolate-print": {
+      "signals": 8,
+      "filled_legs": 5,
+      "net": 0.31930000000000003,
+      "stressed": 0.2693,
+      "fees": 0.0707,
+      "positive_days": 2,
+      "days": 11,
+      "stressed_mean_daily_ci": [
+        -0.0710909090909091,
+        0.15559090909090909
+      ],
+      "complete": 5,
+      "partial": 0
+    }
+  },
+  "hedged_funding": {
+    "universe": {
+      "AAVE": {
+        "ticker": "KXAAVEPERP",
+        "size": "0.010000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.001",
+        "spot_min": "1"
+      },
+      "ADA": {
+        "ticker": "KXADAPERP",
+        "size": "1.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      },
+      "BCH": {
+        "ticker": "KXBCHPERP",
+        "size": "0.010000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      },
+      "BNB": {
+        "ticker": "KXBNBPERP",
+        "size": "0.001000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00001",
+        "spot_min": "1"
+      },
+      "BTC": {
+        "ticker": "KXBTCPERP",
+        "size": "0.000100",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      },
+      "DOGE": {
+        "ticker": "KXDOGEPERP",
+        "size": "100.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.1",
+        "spot_min": "1"
+      },
+      "ETH": {
+        "ticker": "KXETHPERP",
+        "size": "0.001000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      },
+      "HYPE": {
+        "ticker": "KXHYPEPERP",
+        "size": "0.100000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.001",
+        "spot_min": "1"
+      },
+      "KSHIB": {
+        "ticker": "KXKSHIBPERP",
+        "size": "1000.000000",
+        "minimum": "1.00",
+        "available": false,
+        "spot_increment": null,
+        "spot_min": null
+      },
+      "LINK": {
+        "ticker": "KXLINKPERP",
+        "size": "1.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.01",
+        "spot_min": "1"
+      },
+      "LTC": {
+        "ticker": "KXLTCPERP",
+        "size": "0.100000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      },
+      "NEAR": {
+        "ticker": "KXNEARPERP",
+        "size": "1.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.001",
+        "spot_min": "1"
+      },
+      "SOL": {
+        "ticker": "KXSOLPERP",
+        "size": "0.100000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      },
+      "SUI": {
+        "ticker": "KXSUIPERP",
+        "size": "10.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.1",
+        "spot_min": "1"
+      },
+      "UNI": {
+        "ticker": "KXUNIPERP",
+        "size": "1.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.000001",
+        "spot_min": "1"
+      },
+      "VVV": {
+        "ticker": "KXVVVPERP",
+        "size": "0.100000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.001",
+        "spot_min": "1"
+      },
+      "WLD": {
+        "ticker": "KXWLDPERP",
+        "size": "1.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.01",
+        "spot_min": "1"
+      },
+      "XRP": {
+        "ticker": "KXXRPPERP",
+        "size": "1.000000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.000001",
+        "spot_min": "1"
+      },
+      "ZEC": {
+        "ticker": "KXZECPERP",
+        "size": "0.010000",
+        "minimum": "1.00",
+        "available": true,
+        "spot_increment": "0.00000001",
+        "spot_min": "1"
+      }
+    },
+    "funding_coverage": {
+      "AAVE": {
+        "events": 271,
+        "first": 1787947200,
+        "last": 1795726800
+      },
+      "ADA": {
+        "events": 262,
+        "first": 1788206400,
+        "last": 1795726800
+      },
+      "BCH": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "BNB": {
+        "events": 262,
+        "first": 1788206400,
+        "last": 1795726800
+      },
+      "BTC": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "DOGE": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "ETH": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "HYPE": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "LINK": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "LTC": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "NEAR": {
+        "events": 468,
+        "first": 1782273600,
+        "last": 1795726800
+      },
+      "SOL": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "SUI": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "UNI": {
+        "events": 172,
+        "first": 1790798400,
+        "last": 1795726800
+      },
+      "VVV": {
+        "events": 271,
+        "first": 1787947200,
+        "last": 1795726800
+      },
+      "WLD": {
+        "events": 270,
+        "first": 1787976000,
+        "last": 1795726800
+      },
+      "XRP": {
+        "events": 480,
+        "first": 1781928000,
+        "last": 1795726800
+      },
+      "ZEC": {
+        "events": 468,
+        "first": 1782273600,
+        "last": 1795726800
+      }
+    },
+    "unresolved": [
+      {
+        "coin": "AAVE",
+        "period": "confirmation",
+        "mode": "always",
+        "entry": 1793405160,
+        "end": 1795737360,
+        "spot_mark": null,
+        "stressed_zero_spot_recovery": -0.962652337357554,
+        "net_zero_spot_recovery": -0.9608874873575539,
+        "funding": -0.004145927357554053
+      },
+      {
+        "coin": "BCH",
+        "period": "development",
+        "mode": "always",
+        "entry": 1790381160,
+        "end": 1790812560,
+        "spot_mark": null,
+        "stressed_zero_spot_recovery": -3.0944605500383098,
+        "net_zero_spot_recovery": -3.0895119500383097,
+        "funding": 0.0007605299616902518,
+        "grace_minutes": 1,
+        "late_net": -0.048368950038309697,
+        "late_stress": -0.0548473000383097
+      },
+      {
+        "coin": "DOGE",
+        "period": "confirmation",
+        "mode": "always",
+        "entry": 1793405160,
+        "end": 1795737360,
+        "spot_mark": null,
+        "stressed_zero_spot_recovery": -5.7238152520852,
+        "net_zero_spot_recovery": -5.7134083020852,
+        "funding": -0.009309222085199922,
+        "grace_minutes": 1,
+        "late_net": -0.11163198208519937,
+        "late_stress": -0.12485813208519937
+      },
+      {
+        "coin": "UNI",
+        "period": "confirmation",
+        "mode": "always",
+        "entry": 1793837160,
+        "end": 1795737360,
+        "spot_mark": 4.6524,
+        "stressed_zero_spot_recovery": -4.738950759158932,
+        "net_zero_spot_recovery": -4.728977409158932,
+        "funding": -0.00023240915893251205,
+        "net_at_unexecutable_mark": -0.10449180915893234,
+        "grace_minutes": 1,
+        "late_net": -0.10439312915893256,
+        "late_stress": -0.11669282915893256
+      },
+      {
+        "coin": "XRP",
+        "period": "confirmation",
+        "mode": "signal",
+        "entry": 1793923560,
+        "end": 1795737360,
+        "spot_mark": 0.9428,
+        "stressed_zero_spot_recovery": -0.9534462192897726,
+        "net_zero_spot_recovery": -0.9517634692897726,
+        "funding": 0.0029917707102275165,
+        "net_at_unexecutable_mark": -0.014620269289772583
+      },
+      {
+        "coin": "XRP",
+        "period": "confirmation",
+        "mode": "always",
+        "entry": 1793318760,
+        "end": 1795737360,
+        "spot_mark": 0.9428,
+        "stressed_zero_spot_recovery": -0.9470719956342799,
+        "net_zero_spot_recovery": -0.9453641956342799,
+        "funding": 0.008869724365720037,
+        "net_at_unexecutable_mark": -0.008220995634279919
+      }
+    ],
+    "scores": {
+      "development-signal-all": {
+        "cycles": 1,
+        "assets": 1,
+        "spot0": 1.84251,
+        "basis": -0.00374,
+        "funding": 0.016136,
+        "fees": 0.033192,
+        "net": -0.020796,
+        "stress": -0.025409,
+        "net_bps_on_traded_spot": -112.86961325852178,
+        "profitable_cycles": 0,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.0005523756328803456,
+            0.0
+          ],
+          "28": [
+            -0.0002761878164401728,
+            0.0
+          ]
+        },
+        "unpriced_terminal_lots": 0,
+        "net_including_zero_spot_recovery": -0.020796,
+        "stress_including_zero_spot_recovery": -0.025409
+      },
+      "development-signal-new": {
+        "cycles": 1,
+        "assets": 1,
+        "spot0": 1.84251,
+        "basis": -0.00374,
+        "funding": 0.016136,
+        "fees": 0.033192,
+        "net": -0.020796,
+        "stress": -0.025409,
+        "net_bps_on_traded_spot": -112.86961325852178,
+        "profitable_cycles": 0,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.0005523756328803456,
+            0.0
+          ],
+          "28": [
+            -0.0002761878164401728,
+            0.0
+          ]
+        },
+        "unpriced_terminal_lots": 0,
+        "net_including_zero_spot_recovery": -0.020796,
+        "stress_including_zero_spot_recovery": -0.025409
+      },
+      "development-always-all": {
+        "cycles": 49,
+        "assets": 14,
+        "spot0": 290.963844,
+        "basis": -0.655778,
+        "funding": 0.19745,
+        "fees": 4.483188,
+        "net": -4.941516,
+        "stress": -5.5643,
+        "net_bps_on_traded_spot": -169.83263817396997,
+        "profitable_cycles": 0,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.10190273032397537,
+            -0.004928326304347819
+          ],
+          "28": [
+            -0.06048151716278199,
+            -0.02473698269181094
+          ]
+        },
+        "unpriced_terminal_lots": 1,
+        "net_including_zero_spot_recovery": -8.03102795003831,
+        "stress_including_zero_spot_recovery": -8.65876055003831
+      },
+      "development-always-new": {
+        "cycles": 14,
+        "assets": 5,
+        "spot0": 98.69812,
+        "basis": -0.28435,
+        "funding": 0.00343,
+        "fees": 1.523302,
+        "net": -1.804222,
+        "stress": -2.01583,
+        "net_bps_on_traded_spot": -182.80204171644291,
+        "profitable_cycles": 0,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.03612986635940683,
+            -0.0029046818478260907
+          ],
+          "28": [
+            -0.02191119380388531,
+            -0.00876878958114117
+          ]
+        },
+        "unpriced_terminal_lots": 0,
+        "net_including_zero_spot_recovery": -1.804222,
+        "stress_including_zero_spot_recovery": -2.01583
+      },
+      "confirmation-signal-all": {
+        "cycles": 10,
+        "assets": 8,
+        "spot0": 88.572937,
+        "basis": -0.050835,
+        "funding": 0.964247,
+        "fees": 1.211424,
+        "net": -0.298012,
+        "stress": -0.4663,
+        "net_bps_on_traded_spot": -33.645953570537685,
+        "profitable_cycles": 2,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.022044361137775196,
+            0.006270547976588648
+          ],
+          "28": [
+            -0.01635159103190792,
+            -0.0015600013998688846
+          ]
+        },
+        "unpriced_terminal_lots": 1,
+        "net_including_zero_spot_recovery": -1.2497754692897727,
+        "stress_including_zero_spot_recovery": -1.4197462192897725
+      },
+      "confirmation-signal-new": {
+        "cycles": 4,
+        "assets": 2,
+        "spot0": 39.7839,
+        "basis": -0.0299,
+        "funding": 0.704413,
+        "fees": 0.529773,
+        "net": 0.144741,
+        "stress": 0.071139,
+        "net_bps_on_traded_spot": 36.381715952754895,
+        "profitable_cycles": 2,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.009494902363426115,
+            0.01310727771286178
+          ],
+          "28": [
+            0.0,
+            0.009604121004492367
+          ]
+        },
+        "unpriced_terminal_lots": 0,
+        "net_including_zero_spot_recovery": 0.144741,
+        "stress_including_zero_spot_recovery": 0.071139
+      },
+      "confirmation-always-all": {
+        "cycles": 26,
+        "assets": 15,
+        "spot0": 185.877486,
+        "basis": -0.25031,
+        "funding": 1.174291,
+        "fees": 2.432555,
+        "net": -1.508574,
+        "stress": -1.846449,
+        "net_bps_on_traded_spot": -81.15958973407726,
+        "profitable_cycles": 3,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.05977151762706551,
+            0.004102927708458723
+          ],
+          "28": [
+            -0.03622855064229237,
+            -0.012470002570910953
+          ]
+        },
+        "unpriced_terminal_lots": 4,
+        "net_including_zero_spot_recovery": -13.857211394235964,
+        "stress_including_zero_spot_recovery": -14.218939344235965
+      },
+      "confirmation-always-new": {
+        "cycles": 10,
+        "assets": 6,
+        "spot0": 72.7044,
+        "basis": -0.09605,
+        "funding": 0.760203,
+        "fees": 0.960552,
+        "net": -0.296399,
+        "stress": -0.429825,
+        "net_bps_on_traded_spot": -40.76762056251302,
+        "profitable_cycles": 3,
+        "exit_day_stressed_dollar_ci": {
+          "3": [
+            -0.018743805080382123,
+            0.004102927708458723
+          ],
+          "28": [
+            -0.010760416076836733,
+            -0.0033287441841890046
+          ]
+        },
+        "unpriced_terminal_lots": 2,
+        "net_including_zero_spot_recovery": -5.986263896516486,
+        "stress_including_zero_spot_recovery": -6.131428096516486
+      }
+    }
+  },
+  "momentum": {
+    "selected-quote": {
+      "net": -47.09924490058835,
+      "stressed_marked": -51.55561035058835,
+      "terminal_exit_reserve": 0.0,
+      "terminal_inventory": {},
+      "fees": 10.695277079999997,
+      "funding": 0.3855321794115271,
+      "peak_gross": 525.6612,
+      "drawdown": 102.14972271057763,
+      "tickets": 113,
+      "filled_tickets": 113,
+      "requested_lots": 6246,
+      "filled_lots": 6246,
+      "positive_weeks": 7,
+      "weeks": 21,
+      "best_week": 34.24051509346398,
+      "worst_week": -32.143503443758135,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.6765521790010538,
+          0.8996266789729044
+        ],
+        "28": [
+          -1.337436853083808,
+          0.21163957635007039
+        ]
+      }
+    },
+    "selected-prints": {
+      "net": 98.64661973298854,
+      "stressed_marked": 96.32210602298854,
+      "terminal_exit_reserve": 0.4550839099999956,
+      "terminal_inventory": {
+        "BCH": {
+          "lots": -30,
+          "mark": 2.1003,
+          "age_seconds": 0
+        },
+        "NEAR": {
+          "lots": -24,
+          "mark": 3.0601,
+          "age_seconds": 0
+        },
+        "WLD": {
+          "lots": -277,
+          "mark": 0.2417,
+          "age_seconds": 0
+        }
+      },
+      "fees": 4.48663152,
+      "funding": -1.0823487470112272,
+      "peak_gross": 874.43615,
+      "drawdown": 127.60273863960317,
+      "tickets": 134,
+      "filled_tickets": 67,
+      "requested_lots": 9342,
+      "filled_lots": 2253,
+      "positive_weeks": 14,
+      "weeks": 21,
+      "best_week": 78.75682962416796,
+      "worst_week": -50.805669286718185,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -0.7819060758637053,
+          2.2240202548541257
+        ],
+        "28": [
+          -0.9598996442173323,
+          2.36863467793943
+        ]
+      }
+    },
+    "long-quote": {
+      "net": 67.29972279719073,
+      "stressed_marked": 66.43830904719073,
+      "terminal_exit_reserve": 0.0,
+      "terminal_inventory": {},
+      "fees": 2.0673930000000005,
+      "funding": -2.269984202808727,
+      "peak_gross": 482.9828499999999,
+      "drawdown": 181.51122297174962,
+      "tickets": 196,
+      "filled_tickets": 196,
+      "requested_lots": 1182,
+      "filled_lots": 1182,
+      "positive_weeks": 7,
+      "weeks": 21,
+      "best_week": 119.43446557584535,
+      "worst_week": -75.165759167723,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.488677645764868,
+          2.635908835387423
+        ],
+        "28": [
+          -1.667768635020474,
+          3.6190179929999196
+        ]
+      }
+    },
+    "long-prints": {
+      "net": 75.64564911135352,
+      "stressed_marked": 74.76584753135353,
+      "terminal_exit_reserve": 0.2944169799999973,
+      "terminal_inventory": {
+        "AAVE": {
+          "lots": 10,
+          "mark": 0.9452,
+          "age_seconds": 0
+        },
+        "ADA": {
+          "lots": 143,
+          "mark": 0.1485,
+          "age_seconds": 0
+        },
+        "BNB": {
+          "lots": 24,
+          "mark": 0.5535,
+          "age_seconds": 0
+        },
+        "LINK": {
+          "lots": 2,
+          "mark": 9.3018,
+          "age_seconds": 0
+        },
+        "LTC": {
+          "lots": 5,
+          "mark": 4.3994,
+          "age_seconds": 0
+        },
+        "NEAR": {
+          "lots": 6,
+          "mark": 3.0573,
+          "age_seconds": 0
+        },
+        "SUI": {
+          "lots": 3,
+          "mark": 6.676,
+          "age_seconds": 0
+        },
+        "WLD": {
+          "lots": 77,
+          "mark": 0.2415,
+          "age_seconds": 0
+        }
+      },
+      "fees": 1.4049230399999995,
+      "funding": -1.9232278486465169,
+      "peak_gross": 474.5861499999999,
+      "drawdown": 159.51006393914082,
+      "tickets": 214,
+      "filled_tickets": 107,
+      "requested_lots": 2618,
+      "filled_lots": 590,
+      "positive_weeks": 8,
+      "weeks": 21,
+      "best_week": 117.18604500690776,
+      "worst_week": -56.42983710679502,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.295284411805846,
+          2.574822298461194
+        ],
+        "28": [
+          -1.410910005174657,
+          3.349778037031927
+        ]
+      }
+    },
+    "inverse-quote": {
+      "net": 18.105853220588543,
+      "stressed_marked": 13.649555470588542,
+      "terminal_exit_reserve": 0.0,
+      "terminal_inventory": {},
+      "fees": 10.695114599999998,
+      "funding": -0.3855321794115271,
+      "peak_gross": 525.6612,
+      "drawdown": 67.38148452554893,
+      "tickets": 113,
+      "filled_tickets": 113,
+      "requested_lots": 6246,
+      "filled_lots": 6246,
+      "positive_weeks": 10,
+      "weeks": 21,
+      "best_week": 30.62344473375818,
+      "worst_week": -35.82961591346394,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.1314321597568342,
+          1.3738471272325243
+        ],
+        "28": [
+          -0.46223817947538604,
+          1.02058919204456
+        ]
+      }
+    },
+    "inverse-prints": {
+      "net": -61.01676029101807,
+      "stressed_marked": -63.51568920101808,
+      "terminal_exit_reserve": 0.49952926000000186,
+      "terminal_inventory": {
+        "ADA": {
+          "lots": 24,
+          "mark": 0.1485,
+          "age_seconds": 0
+        },
+        "HYPE": {
+          "lots": -12,
+          "mark": 6.2228,
+          "age_seconds": 0
+        },
+        "NEAR": {
+          "lots": 29,
+          "mark": 3.0573,
+          "age_seconds": 0
+        },
+        "SUI": {
+          "lots": 8,
+          "mark": 6.676,
+          "age_seconds": 0
+        },
+        "WLD": {
+          "lots": 67,
+          "mark": 0.2415,
+          "age_seconds": 0
+        }
+      },
+      "fees": 4.798559160000002,
+      "funding": -2.1966011310180247,
+      "peak_gross": 564.6031499999999,
+      "drawdown": 105.5088547615773,
+      "tickets": 137,
+      "filled_tickets": 68,
+      "requested_lots": 5728,
+      "filled_lots": 1266,
+      "positive_weeks": 11,
+      "weeks": 21,
+      "best_week": 32.47488869105517,
+      "worst_week": -45.76460269244738,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.7331525222075417,
+          0.6350223818032609
+        ],
+        "28": [
+          -1.220640287388338,
+          -0.04009794513065506
+        ]
+      }
+    }
+  },
+  "momentum_gated": {
+    "selected-gated-quote": {
+      "net": 97.77599965298873,
+      "stressed_marked": 95.45314424298873,
+      "terminal_exit_reserve": 0.4550839099999956,
+      "terminal_inventory": {
+        "BCH": {
+          "lots": -30,
+          "mark": 2.1003,
+          "age_seconds": 0
+        },
+        "NEAR": {
+          "lots": -24,
+          "mark": 3.0601,
+          "age_seconds": 0
+        },
+        "WLD": {
+          "lots": -277,
+          "mark": 0.2417,
+          "age_seconds": 0
+        }
+      },
+      "fees": 4.482651600000001,
+      "funding": -1.0823487470112272,
+      "peak_gross": 874.43615,
+      "drawdown": 128.84686708960317,
+      "tickets": 134,
+      "filled_tickets": 67,
+      "requested_lots": 9342,
+      "filled_lots": 2253,
+      "positive_weeks": 14,
+      "weeks": 21,
+      "best_week": 78.42436539416798,
+      "worst_week": -51.3385222267182,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -0.7764038253855396,
+          2.223778595367493
+        ],
+        "28": [
+          -0.965609877330926,
+          2.3622771574614254
+        ]
+      }
+    },
+    "selected-gated-prints": {
+      "net": 3.6063944891607917,
+      "stressed_marked": 2.039464599160799,
+      "terminal_exit_reserve": 0.2172905899999924,
+      "terminal_inventory": {
+        "NEAR": {
+          "lots": 7,
+          "mark": 3.0573,
+          "age_seconds": 0
+        },
+        "SUI": {
+          "lots": -12,
+          "mark": 6.6818,
+          "age_seconds": 0
+        }
+      },
+      "fees": 3.23913432,
+      "funding": 0.8776288091607666,
+      "peak_gross": 971.8023499999998,
+      "drawdown": 167.2631393472772,
+      "tickets": 121,
+      "filled_tickets": 40,
+      "requested_lots": 5438,
+      "filled_lots": 725,
+      "positive_weeks": 13,
+      "weeks": 21,
+      "best_week": 40.317591203758234,
+      "worst_week": -73.66749264040158,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.510477385419791,
+          1.3355244959733705
+        ],
+        "28": [
+          -2.127762896068836,
+          1.9601481144986657
+        ]
+      }
+    }
+  },
+  "momentum_gated_launch": {
+    "selected-gated-quote": {
+      "net": 21.56406839576715,
+      "stressed_marked": 20.90234554576716,
+      "terminal_exit_reserve": 0.36620629999999055,
+      "terminal_inventory": {
+        "HYPE": {
+          "lots": 14,
+          "mark": 7.1077,
+          "age_seconds": 0
+        },
+        "SOL": {
+          "lots": 12,
+          "mark": 8.2276,
+          "age_seconds": 0
+        }
+      },
+      "fees": 0.7092397199999999,
+      "funding": -0.20519188423287268,
+      "peak_gross": 305.3166,
+      "drawdown": 13.07411737575103,
+      "tickets": 22,
+      "filled_tickets": 9,
+      "requested_lots": 491,
+      "filled_lots": 88,
+      "positive_weeks": 4,
+      "weeks": 6,
+      "best_week": 14.87824097843166,
+      "worst_week": -8.988336268306611,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -0.3973110078648977,
+          1.5165136175870795
+        ],
+        "28": [
+          0.049328322036118206,
+          0.684002386959945
+        ]
+      }
+    },
+    "selected-gated-prints": {
+      "net": 17.334434665069097,
+      "stressed_marked": 16.765744715069104,
+      "terminal_exit_reserve": 0.36620629999999055,
+      "terminal_inventory": {
+        "HYPE": {
+          "lots": 14,
+          "mark": 7.1077,
+          "age_seconds": 0
+        },
+        "SOL": {
+          "lots": 12,
+          "mark": 8.2276,
+          "age_seconds": 0
+        }
+      },
+      "fees": 0.48596076,
+      "funding": 0.14269542506911548,
+      "peak_gross": 213.48000000000002,
+      "drawdown": 16.2106750045034,
+      "tickets": 20,
+      "filled_tickets": 7,
+      "requested_lots": 479,
+      "filled_lots": 64,
+      "positive_weeks": 4,
+      "weeks": 6,
+      "best_week": 23.066182733548715,
+      "worst_week": -12.111554195346002,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -0.7070347648281006,
+          1.6985048661231208
+        ],
+        "28": [
+          -0.31075384671214157,
+          0.5748309702438348
+        ]
+      }
+    }
+  },
+  "momentum_launch": {
+    "selected-quote": {
+      "net": -9.970161341475546,
+      "stressed_marked": -11.020479391475545,
+      "terminal_exit_reserve": 0.0,
+      "terminal_inventory": {},
+      "fees": 2.5207633199999995,
+      "funding": -1.0044980214755515,
+      "peak_gross": 467.92760000000004,
+      "drawdown": 28.097596512890853,
+      "tickets": 26,
+      "filled_tickets": 26,
+      "requested_lots": 620,
+      "filled_lots": 620,
+      "positive_weeks": 2,
+      "weeks": 6,
+      "best_week": 19.638053691064886,
+      "worst_week": -15.95320730081097,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.4527711528133764,
+          1.0283595925946163
+        ],
+        "28": [
+          -0.3986850156797092,
+          0.25376247970055715
+        ]
+      }
+    },
+    "selected-prints": {
+      "net": 21.78059799576718,
+      "stressed_marked": 21.11867914576719,
+      "terminal_exit_reserve": 0.36620629999999055,
+      "terminal_inventory": {
+        "HYPE": {
+          "lots": 14,
+          "mark": 7.1077,
+          "age_seconds": 0
+        },
+        "SOL": {
+          "lots": 12,
+          "mark": 8.2276,
+          "age_seconds": 0
+        }
+      },
+      "fees": 0.7097101199999999,
+      "funding": -0.20519188423287268,
+      "peak_gross": 305.3166,
+      "drawdown": 11.321517375751,
+      "tickets": 22,
+      "filled_tickets": 9,
+      "requested_lots": 491,
+      "filled_lots": 88,
+      "positive_weeks": 4,
+      "weeks": 6,
+      "best_week": 14.881535368431656,
+      "worst_week": -8.943760618306626,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -0.3536957719393331,
+          1.522704896442951
+        ],
+        "28": [
+          0.05157317786945302,
+          0.6810515969599467
+        ]
+      }
+    },
+    "long-quote": {
+      "net": 26.486768904873742,
+      "stressed_marked": 25.775979254873743,
+      "terminal_exit_reserve": 0.0,
+      "terminal_inventory": {},
+      "fees": 1.7058951599999996,
+      "funding": 0.6351640648738107,
+      "peak_gross": 409.4197500000001,
+      "drawdown": 46.05878468419945,
+      "tickets": 42,
+      "filled_tickets": 42,
+      "requested_lots": 504,
+      "filled_lots": 504,
+      "positive_weeks": 4,
+      "weeks": 6,
+      "best_week": 40.80900830755961,
+      "worst_week": -26.70743611008345,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -2.1072466679306427,
+          3.649228649688916
+        ],
+        "28": [
+          -1.050327021842047,
+          1.2073570597688956
+        ]
+      }
+    },
+    "long-prints": {
+      "net": 14.114920002641341,
+      "stressed_marked": 13.576460102641349,
+      "terminal_exit_reserve": 0.19949624999999185,
+      "terminal_inventory": {
+        "HYPE": {
+          "lots": 5,
+          "mark": 7.1077,
+          "age_seconds": 0
+        },
+        "SOL": {
+          "lots": 4,
+          "mark": 8.2276,
+          "age_seconds": 0
+        },
+        "ZEC": {
+          "lots": 8,
+          "mark": 4.5392,
+          "age_seconds": 0
+        }
+      },
+      "fees": 0.8135127600000001,
+      "funding": 0.05263276264135563,
+      "peak_gross": 258.6639,
+      "drawdown": 25.071960601111194,
+      "tickets": 41,
+      "filled_tickets": 19,
+      "requested_lots": 504,
+      "filled_lots": 253,
+      "positive_weeks": 4,
+      "weeks": 6,
+      "best_week": 26.427732048974523,
+      "worst_week": -17.412818046981847,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.1337750234664081,
+          2.007297820877597
+        ],
+        "28": [
+          -0.6139071298711156,
+          0.5614117215562627
+        ]
+      }
+    },
+    "inverse-quote": {
+      "net": 4.078358541475538,
+      "stressed_marked": 3.028092091475538,
+      "terminal_exit_reserve": 0.0,
+      "terminal_inventory": {},
+      "fees": 2.5206394800000003,
+      "funding": 1.0044980214755515,
+      "peak_gross": 467.92760000000004,
+      "drawdown": 22.641936021064897,
+      "tickets": 26,
+      "filled_tickets": 26,
+      "requested_lots": 620,
+      "filled_lots": 620,
+      "positive_weeks": 3,
+      "weeks": 6,
+      "best_week": 15.154986810810986,
+      "worst_week": -22.6419360210649,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.2377097894687141,
+          1.2608063861646188
+        ],
+        "28": [
+          -0.4640483672005591,
+          0.14688776400156525
+        ]
+      }
+    },
+    "inverse-prints": {
+      "net": -4.204450656120798,
+      "stressed_marked": -5.029375396120787,
+      "terminal_exit_reserve": 0.42586253999998847,
+      "terminal_inventory": {
+        "HYPE": {
+          "lots": -14,
+          "mark": 7.1105,
+          "age_seconds": 0
+        },
+        "ZEC": {
+          "lots": 26,
+          "mark": 4.5392,
+          "age_seconds": 0
+        }
+      },
+      "fees": 0.9577492799999999,
+      "funding": 0.33669862387922045,
+      "peak_gross": 327.10855000000004,
+      "drawdown": 15.649424632854291,
+      "tickets": 21,
+      "filled_tickets": 9,
+      "requested_lots": 548,
+      "filled_lots": 216,
+      "positive_weeks": 1,
+      "weeks": 6,
+      "best_week": 15.643108697421482,
+      "worst_week": -9.306810212160123,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -1.0472877279933874,
+          1.0014518589234338
+        ],
+        "28": [
+          -0.2594843618033125,
+          0.08619771374005868
+        ]
+      }
+    }
+  },
+  "momentum_short_window": {
+    "selected-prints15": {
+      "net": 210.29697655799697,
+      "stressed_marked": 207.678058887997,
+      "terminal_exit_reserve": 1.0659627199999717,
+      "terminal_inventory": {
+        "ADA": {
+          "lots": -447,
+          "mark": 0.1486,
+          "age_seconds": 0
+        },
+        "BCH": {
+          "lots": -39,
+          "mark": 2.1003,
+          "age_seconds": 0
+        },
+        "LTC": {
+          "lots": 22,
+          "mark": 4.3994,
+          "age_seconds": 0
+        },
+        "NEAR": {
+          "lots": -28,
+          "mark": 3.0601,
+          "age_seconds": 0
+        },
+        "SUI": {
+          "lots": -14,
+          "mark": 6.6818,
+          "age_seconds": 0
+        },
+        "WLD": {
+          "lots": -277,
+          "mark": 0.2417,
+          "age_seconds": 0
+        }
+      },
+      "fees": 3.7270918800000006,
+      "funding": 1.9120184379971208,
+      "peak_gross": 1271.84675,
+      "drawdown": 107.5666988948201,
+      "tickets": 154,
+      "filled_tickets": 41,
+      "requested_lots": 10783,
+      "filled_lots": 1563,
+      "positive_weeks": 13,
+      "weeks": 21,
+      "best_week": 72.43681887279217,
+      "worst_week": -57.07045405310686,
+      "stressed_mean_daily_ci": {
+        "3": [
+          -0.17987890141853488,
+          3.3102253252745357
+        ],
+        "28": [
+          0.23392236367209057,
+          2.969878182734335
+        ]
+      }
+    }
+  },
+  "momentum_exit": {
+    "selected-prints": {
+      "net": 99.04553865298853,
+      "stressed": 97.0747834029885,
+      "daily_ci": {
+        "3": [
+          -0.7819060758637054,
+          2.2240202548541257
+        ],
+        "28": [
+          -0.9598996442173323,
+          2.36863467793943
+        ]
+      },
+      "closeout": {
+        "BCH": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.07554348,
+          "extra": 0.03147645,
+          "reserve": 0.0,
+          "net_change": -0.06744348000000155,
+          "stressed_change": -0.09891993000000156,
+          "starting_lots": -30,
+          "last_fill_minutes": 8.391528117656708
+        },
+        "NEAR": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.08761991999999999,
+          "extra": 0.036508299999999994,
+          "reserve": 0.0,
+          "net_change": 0.3045800800000008,
+          "stressed_change": 0.2680717800000008,
+          "starting_lots": -24,
+          "last_fill_minutes": 23.846498918533324
+        },
+        "WLD": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.08001768,
+          "extra": 0.0333407,
+          "reserve": 0.0,
+          "net_change": 0.1617823199999956,
+          "stressed_change": 0.1284416199999956,
+          "starting_lots": -277,
+          "last_fill_minutes": 9.147776333491008
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -231.93319999999997,
+        "mean": -25.149634265734257,
+        "maximum": 239.5686
+      },
+      "stressed_pnl_by_coin": {
+        "ADA": 32.82494385749421,
+        "BCH": 14.478785381303014,
+        "BNB": 0.0,
+        "BTC": -6.136456572026147,
+        "DOGE": -1.9362707128313654,
+        "ETH": 30.004245067688537,
+        "HYPE": 1.170817844093942,
+        "LINK": 0.0,
+        "LTC": 21.53763806040977,
+        "NEAR": -37.905003873325434,
+        "SUI": -66.31771668000003,
+        "UNI": 0.0,
+        "VVV": 5.589614870055783,
+        "WLD": -2.127591260796706,
+        "XRP": -6.313259558174923,
+        "ZEC": 112.20503697909808
+      }
+    },
+    "long-prints": {
+      "net": 74.79435591135352,
+      "stressed": 74.13851581135353,
+      "daily_ci": {
+        "3": [
+          -1.295284411805845,
+          2.570804516341555
+        ],
+        "28": [
+          -1.410910005174657,
+          3.3497780370319266
+        ]
+      },
+      "closeout": {
+        "AAVE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.0113028,
+          "extra": 0.0047095,
+          "reserve": 0.0,
+          "net_change": -0.04730280000000048,
+          "stressed_change": -0.052012300000000476,
+          "starting_lots": 10,
+          "last_fill_minutes": 40.11277508338292
+        },
+        "ADA": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.025383959999999997,
+          "extra": 0.01057665,
+          "reserve": 0.0,
+          "net_change": -0.11473396000000173,
+          "stressed_change": -0.12531061000000174,
+          "starting_lots": 143,
+          "last_fill_minutes": 11.513428898652394
+        },
+        "BNB": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.01590912,
+          "extra": 0.0066288,
+          "reserve": 0.0,
+          "net_change": -0.04710911999999923,
+          "stressed_change": -0.053737919999999224,
+          "starting_lots": 24,
+          "last_fill_minutes": 2.1157474835713703
+        },
+        "LINK": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.022257599999999995,
+          "extra": 0.009274,
+          "reserve": 0.0,
+          "net_change": -0.08315760000000016,
+          "stressed_change": -0.09243160000000017,
+          "starting_lots": 2,
+          "last_fill_minutes": 6.838318884372711
+        },
+        "LTC": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.026239199999999997,
+          "extra": 0.010933,
+          "reserve": 0.0,
+          "net_change": -0.1659891999999967,
+          "stressed_change": -0.1769221999999967,
+          "starting_lots": 5,
+          "last_fill_minutes": 26.621445365746816
+        },
+        "NEAR": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.021924,
+          "extra": 0.009135,
+          "reserve": 0.0,
+          "net_change": -0.10412400000000027,
+          "stressed_change": -0.11325900000000028,
+          "starting_lots": 6,
+          "last_fill_minutes": 2.7086451649665833
+        },
+        "SUI": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.02390976,
+          "extra": 0.009962400000000001,
+          "reserve": 0.0,
+          "net_change": -0.13580976000000033,
+          "stressed_change": -0.14577216000000034,
+          "starting_lots": 3,
+          "last_fill_minutes": 9.142288466294607
+        },
+        "WLD": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.022166759999999997,
+          "extra": 0.00923615,
+          "reserve": 0.0,
+          "net_change": -0.15306675999999841,
+          "stressed_change": -0.1623029099999984,
+          "starting_lots": 77,
+          "last_fill_minutes": 17.8192790667216
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": 0.0,
+        "mean": 315.3181104895105,
+        "maximum": 474.5861499999999
+      },
+      "stressed_pnl_by_coin": {
+        "AAVE": -5.79974275942507,
+        "ADA": -2.37158597685363,
+        "BCH": 3.888437803993042,
+        "BNB": -6.429355677420486,
+        "BTC": 2.6482549435393494,
+        "DOGE": -1.1610900144026153,
+        "ETH": 3.3970012015554305,
+        "HYPE": 4.35766615603132,
+        "LINK": 8.763786285840412,
+        "LTC": 3.8040161325075883,
+        "NEAR": 19.05971037201055,
+        "SOL": 4.316084119302864,
+        "SUI": 4.669090709919672,
+        "UNI": 0.0,
+        "VVV": 10.549468043467265,
+        "WLD": -3.387426128897884,
+        "XRP": 2.984985640133072,
+        "ZEC": 24.849214960052613
+      }
+    },
+    "inverse-prints": {
+      "net": -62.086673411018076,
+      "stressed": -64.20391186101807,
+      "daily_ci": {
+        "3": [
+          -1.7343403583238595,
+          0.6314906624488887
+        ],
+        "28": [
+          -1.220640287388338,
+          -0.040097945130654934
+        ]
+      },
+      "closeout": {
+        "ADA": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.00426384,
+          "extra": 0.0017766000000000001,
+          "reserve": 0.0,
+          "net_change": -0.01626384000000034,
+          "stressed_change": -0.01804044000000034,
+          "starting_lots": 24,
+          "last_fill_minutes": 11.513428898652394
+        },
+        "HYPE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.08953596,
+          "extra": 0.03730665,
+          "reserve": 0.0,
+          "net_change": -0.05503596000000047,
+          "stressed_change": -0.09234261000000046,
+          "starting_lots": -12,
+          "last_fill_minutes": 13.764628585179647
+        },
+        "NEAR": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.10596599999999998,
+          "extra": 0.0441525,
+          "reserve": 0.0,
+          "net_change": -0.5032660000000013,
+          "stressed_change": -0.5474185000000014,
+          "starting_lots": 29,
+          "last_fill_minutes": 2.7086451649665833
+        },
+        "SUI": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.06375936,
+          "extra": 0.0265664,
+          "reserve": 0.0,
+          "net_change": -0.3621593600000009,
+          "stressed_change": -0.38872576000000086,
+          "starting_lots": 8,
+          "last_fill_minutes": 9.142288466294607
+        },
+        "WLD": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.019287959999999996,
+          "extra": 0.00803665,
+          "reserve": 0.0,
+          "net_change": -0.1331879599999986,
+          "stressed_change": -0.1412246099999986,
+          "starting_lots": 67,
+          "last_fill_minutes": 17.8192790667216
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -260.98345000000006,
+        "mean": 38.863332867132875,
+        "maximum": 343.2326
+      },
+      "stressed_pnl_by_coin": {
+        "ADA": -1.7598473565097594,
+        "BCH": -6.63665795235149,
+        "BNB": 0.0,
+        "BTC": 4.821611602026152,
+        "DOGE": 15.547410340000022,
+        "ETH": -32.27484649768851,
+        "HYPE": 6.835766794399803,
+        "LINK": 0.0,
+        "LTC": -6.682094180409752,
+        "NEAR": 15.578379719366682,
+        "SUI": 4.416246593213056,
+        "UNI": 0.0,
+        "VVV": -38.51855978548193,
+        "WLD": -1.6382055206958868,
+        "XRP": -27.099065848637224,
+        "ZEC": 3.2059502317508395
+      }
+    },
+    "selected-prints15": {
+      "net": 209.84743003799696,
+      "stressed": 208.04960153799695,
+      "daily_ci": {
+        "3": [
+          -0.17987890141853533,
+          3.312758570615445
+        ],
+        "28": [
+          0.2339223636720909,
+          2.969878182734335
+        ]
+      },
+      "closeout": {
+        "ADA": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.07960176,
+          "extra": 0.0331674,
+          "reserve": 0.0,
+          "net_change": -0.012551759999994971,
+          "stressed_change": -0.04571915999999497,
+          "starting_lots": -447,
+          "last_fill_minutes": 2.4763797998428343
+        },
+        "BCH": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.09817704,
+          "extra": 0.0409071,
+          "reserve": 0.0,
+          "net_change": -0.06307704000000053,
+          "stressed_change": -0.10398414000000053,
+          "starting_lots": -39,
+          "last_fill_minutes": 8.391528117656708
+        },
+        "LTC": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.1154328,
+          "extra": 0.048097,
+          "reserve": 0.0,
+          "net_change": -0.7467327999999898,
+          "stressed_change": -0.7948297999999898,
+          "starting_lots": 22,
+          "last_fill_minutes": 36.29044346809387
+        },
+        "NEAR": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.10220183999999999,
+          "extra": 0.0425841,
+          "reserve": 0.0,
+          "net_change": 0.3731981600000005,
+          "stressed_change": 0.3306140600000005,
+          "starting_lots": -28,
+          "last_fill_minutes": 23.846498918533324
+        },
+        "SUI": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11226539999999999,
+          "extra": 0.046777250000000006,
+          "reserve": 0.0,
+          "net_change": -0.16216539999999205,
+          "stressed_change": -0.20894264999999207,
+          "starting_lots": -14,
+          "last_fill_minutes": 88.88222374916077
+        },
+        "WLD": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.08001768,
+          "extra": 0.0333407,
+          "reserve": 0.0,
+          "net_change": 0.1617823199999956,
+          "stressed_change": 0.1284416199999956,
+          "starting_lots": -277,
+          "last_fill_minutes": 9.147776333491008
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -306.0718,
+        "mean": -20.359467132867135,
+        "maximum": 291.77515000000005
+      },
+      "stressed_pnl_by_coin": {
+        "ADA": 32.01037544999425,
+        "BCH": 17.275039071512786,
+        "BNB": 0.0,
+        "BTC": -6.136456572026147,
+        "DOGE": -1.9362707128313654,
+        "ETH": 29.93155813053911,
+        "HYPE": 2.313668366339686,
+        "LINK": 0.0,
+        "LTC": -2.65067398522946,
+        "NEAR": -32.00666830936129,
+        "SUI": 5.32824010007628,
+        "UNI": 0.0,
+        "VVV": 0.0,
+        "WLD": -2.127591260796706,
+        "XRP": 24.66909911534983,
+        "ZEC": 141.37928214443014
+      }
+    },
+    "selected-gated-quote": {
+      "net": 98.1749185729887,
+      "stressed": 96.20582162298871,
+      "daily_ci": {
+        "3": [
+          -0.7751397436057794,
+          2.223778595367493
+        ],
+        "28": [
+          -0.965609877330926,
+          2.3622771574614263
+        ]
+      },
+      "closeout": {
+        "BCH": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.07554348,
+          "extra": 0.03147645,
+          "reserve": 0.0,
+          "net_change": -0.06744348000000155,
+          "stressed_change": -0.09891993000000156,
+          "starting_lots": -30,
+          "last_fill_minutes": 8.391528117656708
+        },
+        "NEAR": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.08761991999999999,
+          "extra": 0.036508299999999994,
+          "reserve": 0.0,
+          "net_change": 0.3045800800000008,
+          "stressed_change": 0.2680717800000008,
+          "starting_lots": -24,
+          "last_fill_minutes": 23.846498918533324
+        },
+        "WLD": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.08001768,
+          "extra": 0.0333407,
+          "reserve": 0.0,
+          "net_change": 0.1617823199999956,
+          "stressed_change": 0.1284416199999956,
+          "starting_lots": -277,
+          "last_fill_minutes": 9.147776333491008
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -231.93319999999997,
+        "mean": -25.149634265734257,
+        "maximum": 239.5686
+      },
+      "stressed_pnl_by_coin": {
+        "ADA": 32.8164639774942,
+        "BCH": 14.286969581303014,
+        "BNB": 0.0,
+        "BTC": -6.17111024202614,
+        "DOGE": -2.284692812831371,
+        "ETH": 29.826685237688487,
+        "HYPE": 1.13773344409397,
+        "LINK": 0.0,
+        "LTC": 21.152948480409766,
+        "NEAR": -37.53573956332542,
+        "SUI": -66.16246004,
+        "UNI": 0.0,
+        "VVV": 5.674358690055781,
+        "WLD": -2.4594261807966973,
+        "XRP": -6.369432178174911,
+        "ZEC": 112.29352322909807
+      }
+    },
+    "selected-gated-prints": {
+      "net": 3.3529974891607988,
+      "stressed": 1.9526094391607975,
+      "daily_ci": {
+        "3": [
+          -1.5105877720443566,
+          1.3355244959733705
+        ],
+        "28": [
+          -2.1277628960688353,
+          1.9601481144986659
+        ]
+      },
+      "closeout": {
+        "NEAR": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.025577999999999997,
+          "extra": 0.010657499999999999,
+          "reserve": 0.0,
+          "net_change": -0.12147800000000031,
+          "stressed_change": -0.1321355000000003,
+          "starting_lots": 7,
+          "last_fill_minutes": 2.7086451649665833
+        },
+        "SUI": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.096219,
+          "extra": 0.04009125,
+          "reserve": 0.0,
+          "net_change": -0.13191899999999318,
+          "stressed_change": -0.17201024999999318,
+          "starting_lots": -12,
+          "last_fill_minutes": 88.88222374916077
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -237.05414999999988,
+        "mean": -7.659277972027974,
+        "maximum": 182.5494
+      },
+      "stressed_pnl_by_coin": {
+        "ADA": 0.0,
+        "BCH": 0.010549705511096616,
+        "BNB": 0.0,
+        "BTC": -6.173514322026135,
+        "DOGE": -12.950590375361552,
+        "ETH": 33.215042247688494,
+        "HYPE": -15.303523927368186,
+        "LINK": 0.0,
+        "LTC": 0.0,
+        "NEAR": -176.80714711360503,
+        "SUI": 17.619588518636814,
+        "UNI": 0.0,
+        "VVV": 0.0,
+        "WLD": 0.0,
+        "XRP": 4.237812366449254,
+        "ZEC": 158.10439233923609
+      }
+    },
+    "2026_spot_bridge": {
+      "net": 129.71866936395338,
+      "mean": 0.6936827238714085,
+      "turnover": 8930.345207718712,
+      "drawdown": 172.12387347156556
+    }
+  },
+  "momentum_launch_exit": {
+    "selected-prints": {
+      "net": 21.136264435767174,
+      "stressed": 20.741621235767173,
+      "daily_ci": {
+        "3": [
+          -0.362327790065458,
+          1.518418999716497
+        ],
+        "28": [
+          0.05157317786945302,
+          0.6714160813743368
+        ]
+      },
+      "closeout": {
+        "HYPE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11918255999999998,
+          "extra": 0.0496594,
+          "reserve": 0.0,
+          "net_change": -0.3277825599999988,
+          "stressed_change": -0.3774419599999988,
+          "starting_lots": 14,
+          "last_fill_minutes": 2.0995431661605837
+        },
+        "SOL": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11825099999999998,
+          "extra": 0.04927125,
+          "reserve": 0.0,
+          "net_change": -0.3165510000000086,
+          "stressed_change": -0.36582225000000856,
+          "starting_lots": 12,
+          "last_fill_minutes": 21.298240983486174
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -96.21419999999999,
+        "mean": 44.64410138888889,
+        "maximum": 198.2682
+      },
+      "stressed_pnl_by_coin": {
+        "BCH": -1.667483939999999,
+        "BTC": 2.5956980137089576,
+        "ETH": 0.0,
+        "HYPE": 4.468752428501721,
+        "LINK": 0.0,
+        "SOL": 11.09877860285845,
+        "SUI": 4.245876130698021,
+        "XRP": 0.0,
+        "ZEC": 0.0
+      }
+    },
+    "long-prints": {
+      "net": 13.892395602641344,
+      "stressed": 13.501088452641344,
+      "daily_ci": {
+        "3": [
+          -1.1337750234664081,
+          2.001121532891484
+        ],
+        "28": [
+          -0.6139071298711155,
+          0.5614117215562626
+        ]
+      },
+      "closeout": {
+        "HYPE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.0425652,
+          "extra": 0.0177355,
+          "reserve": 0.0,
+          "net_change": -0.11706519999999956,
+          "stressed_change": -0.13480069999999955,
+          "starting_lots": 5,
+          "last_fill_minutes": 2.0995431661605837
+        },
+        "SOL": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.03948288,
+          "extra": 0.0164512,
+          "reserve": 0.0,
+          "net_change": -0.05068288000000232,
+          "stressed_change": -0.06713408000000232,
+          "starting_lots": 4,
+          "last_fill_minutes": 13.544896733760833
+        },
+        "ZEC": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.043576319999999995,
+          "extra": 0.0181568,
+          "reserve": 0.0,
+          "net_change": -0.05477631999999521,
+          "stressed_change": -0.07293311999999522,
+          "starting_lots": 8,
+          "last_fill_minutes": 3.675278735160828
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": 0.0,
+        "mean": 154.10428472222227,
+        "maximum": 258.6639
+      },
+      "stressed_pnl_by_coin": {
+        "BCH": 0.0,
+        "BTC": 1.1940425898449376,
+        "DOGE": -0.627950966216199,
+        "ETH": 2.609095658186135,
+        "HYPE": 1.595983010179191,
+        "LINK": 0.0,
+        "LTC": -0.2703532390654731,
+        "NEAR": 0.0,
+        "SOL": 4.333228143407099,
+        "SUI": 0.0,
+        "XRP": -1.471778589362442,
+        "ZEC": 6.138821845668115
+      }
+    },
+    "inverse-prints": {
+      "net": -4.482483296120785,
+      "stressed": -4.990309096120786,
+      "daily_ci": {
+        "3": [
+          -1.047252378902509,
+          1.0014518589234338
+        ],
+        "28": [
+          -0.2594843618033125,
+          0.08619771374005868
+        ]
+      },
+      "closeout": {
+        "HYPE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11940959999999998,
+          "extra": 0.04975399999999999,
+          "reserve": 0.0,
+          "net_change": -0.10000960000000256,
+          "stressed_change": -0.14976360000000255,
+          "starting_lots": -14,
+          "last_fill_minutes": 5.249188216527303
+        },
+        "ZEC": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.14162303999999998,
+          "extra": 0.0590096,
+          "reserve": 0.0,
+          "net_change": -0.17802303999998442,
+          "stressed_change": -0.23703263999998442,
+          "starting_lots": 26,
+          "last_fill_minutes": 3.675278735160828
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -189.90044999999998,
+        "mean": -70.39330277777778,
+        "maximum": 18.528199999999984
+      },
+      "stressed_pnl_by_coin": {
+        "BCH": 0.0,
+        "BTC": -3.28663161370894,
+        "ETH": 1.071498708416774,
+        "HYPE": -10.660419696391521,
+        "LINK": 0.0,
+        "SOL": -12.065927492858462,
+        "SUI": 0.0,
+        "XRP": 0.0,
+        "ZEC": 19.951170998421375
+      }
+    },
+    "selected-gated-quote": {
+      "net": 20.919734835767144,
+      "stressed": 20.525287635767146,
+      "daily_ci": {
+        "3": [
+          -0.4003257479297624,
+          1.5153324809620348
+        ],
+        "28": [
+          0.049328322036118206,
+          0.684002386959945
+        ]
+      },
+      "closeout": {
+        "HYPE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11918255999999998,
+          "extra": 0.0496594,
+          "reserve": 0.0,
+          "net_change": -0.3277825599999988,
+          "stressed_change": -0.3774419599999988,
+          "starting_lots": 14,
+          "last_fill_minutes": 2.0995431661605837
+        },
+        "SOL": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11825099999999998,
+          "extra": 0.04927125,
+          "reserve": 0.0,
+          "net_change": -0.3165510000000086,
+          "stressed_change": -0.36582225000000856,
+          "starting_lots": 12,
+          "last_fill_minutes": 21.298240983486174
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": -96.21419999999999,
+        "mean": 44.64410138888889,
+        "maximum": 198.2682
+      },
+      "stressed_pnl_by_coin": {
+        "BCH": -1.6707783299999994,
+        "BTC": 2.5841672137089287,
+        "ETH": 0.0,
+        "HYPE": 4.39162152850172,
+        "LINK": 0.0,
+        "SOL": 11.131333852858466,
+        "SUI": 4.0889433706980185,
+        "XRP": 0.0,
+        "ZEC": 0.0
+      }
+    },
+    "selected-gated-prints": {
+      "net": 16.69010110506909,
+      "stressed": 16.38868680506909,
+      "daily_ci": {
+        "3": [
+          -0.7133064423991703,
+          1.6973854861677873
+        ],
+        "28": [
+          -0.31075384671214157,
+          0.5676184157116843
+        ]
+      },
+      "closeout": {
+        "HYPE": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11918255999999998,
+          "extra": 0.0496594,
+          "reserve": 0.0,
+          "net_change": -0.3277825599999988,
+          "stressed_change": -0.3774419599999988,
+          "starting_lots": 14,
+          "last_fill_minutes": 2.0995431661605837
+        },
+        "SOL": {
+          "remaining": 0,
+          "funding": 0.0,
+          "fees": 0.11825099999999998,
+          "extra": 0.04927125,
+          "reserve": 0.0,
+          "net_change": -0.3165510000000086,
+          "stressed_change": -0.36582225000000856,
+          "starting_lots": 12,
+          "last_fill_minutes": 21.298240983486174
+        }
+      },
+      "daily_net_exposure": {
+        "minimum": 0.0,
+        "mean": 95.33143472222223,
+        "maximum": 199.82370000000003
+      },
+      "stressed_pnl_by_coin": {
+        "BCH": -1.6776665999999993,
+        "BTC": 2.5841672137089287,
+        "ETH": 0.0,
+        "HYPE": 4.386012008501713,
+        "LINK": 0.0,
+        "SOL": 11.096174182858453,
+        "SUI": 0.0,
+        "XRP": 0.0,
+        "ZEC": 0.0
+      }
+    }
+  },
+  "passive_quote": {
+    "diagnostic": {
+      "scheduled": 664,
+      "valid_decision_books": 664,
+      "quotes_posted": 0,
+      "through": {
+        "fills": 0,
+        "net": 0,
+        "stress": 0
+      },
+      "touch": {
+        "fills": 0,
+        "net": 0,
+        "stress": 0
+      }
+    },
+    "confirmation": {
+      "scheduled": 1704,
+      "valid_decision_books": 1704,
+      "quotes_posted": 0,
+      "through": {
+        "fills": 0,
+        "net": 0,
+        "stress": 0
+      },
+      "touch": {
+        "fills": 0,
+        "net": 0,
+        "stress": 0
+      }
+    },
+    "january": {
+      "scheduled": 186,
+      "valid_decision_books": 186,
+      "quotes_posted": 92,
+      "through": {
+        "fills": 83,
+        "paired": 10,
+        "single": 63,
+        "paired_stress": 0.7306,
+        "single_stress": -1.3402999999999996,
+        "net": 0.22029999999999925,
+        "stress": -0.6096999999999999,
+        "whole_cent_stress": -1.120000000000001,
+        "daily_mean_ci": [
+          -0.25122467741935484,
+          0.23568741935483872
+        ]
+      },
+      "touch": {
+        "fills": 91,
+        "paired": 14,
+        "single": 63,
+        "paired_stress": 1.0522999999999998,
+        "single_stress": -3.991,
+        "net": -2.0287,
+        "stress": -2.9387000000000003,
+        "whole_cent_stress": -3.5000000000000027,
+        "daily_mean_ci": [
+          -0.32528000000000007,
+          0.16359225806451602
+        ]
+      }
+    }
+  },
+  "passive_trade": {
+    "diagnostic": {
+      "scheduled": 42,
+      "valid_decision_books": 42,
+      "quotes_posted": 30,
+      "through": {
+        "fills": 29,
+        "paired": 4,
+        "single": 21,
+        "paired_stress": 0.3266,
+        "single_stress": 0.15899999999999997,
+        "net": 0.7756000000000001,
+        "stress": 0.4856000000000002,
+        "whole_cent_stress": 0.3099999999999997,
+        "daily_mean_ci": [
+          -0.21002857142857145,
+          0.5285000000000001
+        ]
+      },
+      "touch": {
+        "fills": 34,
+        "paired": 7,
+        "single": 20,
+        "paired_stress": 0.5747,
+        "single_stress": -0.33659999999999984,
+        "net": 0.5781000000000001,
+        "stress": 0.23810000000000037,
+        "whole_cent_stress": 0.02999999999999947,
+        "daily_mean_ci": [
+          -0.19444285714285708,
+          0.3748
+        ]
+      }
+    },
+    "confirmation": {
+      "scheduled": 108,
+      "valid_decision_books": 108,
+      "quotes_posted": 55,
+      "through": {
+        "fills": 67,
+        "paired": 12,
+        "single": 43,
+        "paired_stress": 0.9853000000000001,
+        "single_stress": -4.686200000000001,
+        "net": -3.0309000000000004,
+        "stress": -3.7009000000000007,
+        "whole_cent_stress": -4.11,
+        "daily_mean_ci": [
+          -0.4650726388888889,
+          0.061934861111110746
+        ]
+      },
+      "touch": {
+        "fills": 72,
+        "paired": 17,
+        "single": 38,
+        "paired_stress": 1.3955999999999997,
+        "single_stress": -2.7852000000000006,
+        "net": -0.6696000000000004,
+        "stress": -1.3896000000000013,
+        "whole_cent_stress": -1.8300000000000012,
+        "daily_mean_ci": [
+          -0.28746736111111115,
+          0.17220458333333322
+        ]
+      }
+    },
+    "january": {
+      "scheduled": 186,
+      "valid_decision_books": 186,
+      "quotes_posted": 113,
+      "through": {
+        "fills": 107,
+        "paired": 10,
+        "single": 87,
+        "paired_stress": 0.8208999999999999,
+        "single_stress": -5.818600000000003,
+        "net": -3.9276999999999997,
+        "stress": -4.997700000000002,
+        "whole_cent_stress": -5.660000000000001,
+        "daily_mean_ci": [
+          -0.33600370967741944,
+          0.08566016129032201
+        ]
+      },
+      "touch": {
+        "fills": 121,
+        "paired": 19,
+        "single": 83,
+        "paired_stress": 1.5646999999999998,
+        "single_stress": -5.8945000000000025,
+        "net": -3.1198,
+        "stress": -4.329800000000002,
+        "whole_cent_stress": -5.080000000000003,
+        "daily_mean_ci": [
+          -0.30021387096774205,
+          0.09066725806451605
+        ]
+      }
+    }
+  },
+  "fresh_pairs": {
+    "baskets": 6,
+    "fully_displayed": 6,
+    "perps_with_spot": 18,
+    "matched_lots": 11
+  },
+  "momentum_depth": {
+    "book": {
+      "ZEC": 14,
+      "WLD": 414,
+      "LINK": 10,
+      "VVV": 38
+    },
+    "trade_window": {
+      "ZEC": 14,
+      "WLD": 0,
+      "LINK": 0,
+      "VVV": 4
+    },
+    "target": {
+      "ZEC": -14,
+      "WLD": -414,
+      "LINK": 10,
+      "VVV": 38
+    }
+  },
+  "prospective_gated_lots": {
+    "VVV": 8
+  }
+}

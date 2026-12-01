@@ -1,6 +1,7 @@
 import os
 
 KALSHI_ENV = os.getenv("KALSHI_ENV", "demo").lower()
+KALSHI_SIGN_PUBLIC_READS = os.getenv("KALSHI_SIGN_PUBLIC_READS") == "1"
 
 # Optional overrides (must include /trade-api/v2 for REST).
 _DEFAULT_PROD_API = "https://external-api.kalshi.com/trade-api/v2"

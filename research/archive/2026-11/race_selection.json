@@ -1,0 +1,71 @@
+{
+  "winner": {
+    "rule": {
+      "model": "perp",
+      "mix": 0.5,
+      "h": 10,
+      "edge": 0.08,
+      "spread": 0.1
+    },
+    "folds": [
+      {
+        "signals": 56,
+        "fills": 27,
+        "fees": 0.2908,
+        "net": 0.5291999999999999,
+        "stress": 0.2591999999999999,
+        "drawdown": 2.3067,
+        "days": 14,
+        "positive_days": 4,
+        "stressed_daily_ci": [
+          -0.3910214285714287,
+          0.28949410714285656
+        ],
+        "mean_stress": 0.0185142857142857
+      },
+      {
+        "signals": 158,
+        "fills": 77,
+        "fees": 0.7888000000000001,
+        "net": -2.1188,
+        "stress": -2.8888000000000003,
+        "drawdown": 4.510199999999999,
+        "days": 17,
+        "positive_days": 5,
+        "stressed_daily_ci": [
+          -0.40828161764705884,
+          0.022215588235293973
+        ],
+        "mean_stress": -0.16992941176470588
+      },
+      {
+        "signals": 16,
+        "fills": 12,
+        "fees": 0.1689,
+        "net": 0.15110000000000007,
+        "stress": 0.03109999999999996,
+        "drawdown": 1.3675,
+        "days": 8,
+        "positive_days": 3,
+        "stressed_daily_ci": [
+          -0.08405,
+          0.2306375
+        ],
+        "mean_stress": 0.003887500000000002
+      }
+    ],
+    "worst": -0.16992941176470588,
+    "fills": 12,
+    "total": -2.5985000000000005
+  },
+  "trials": 108,
+  "qualified": 43,
+  "coverage": {
+    "events_with_bars": 3696,
+    "eligible_by_h": {
+      "3": 558,
+      "5": 1958,
+      "10": 3132
+    }
+  }
+}

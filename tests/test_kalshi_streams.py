@@ -181,7 +181,8 @@ def test_gold_recorder_subscribes_to_market_without_cf(monkeypatch):
             await until(lambda: streamer.live_book is not None and streamer.live_book.initialized)
             channels = [cmd["params"]["channels"][0] for cmd in ws.sent
                         if cmd["cmd"] == "subscribe"]
-            assert channels == ["market_lifecycle_v2", "orderbook_delta", "trade"]
+            assert channels == ["pyth_value", "market_lifecycle_v2", "orderbook_delta", "trade"]
+            assert ws.sent[0]["params"]["underlying_tickers"] == ["Metal.XAU/USD"]
         finally:
             task.cancel()
             await asyncio.gather(task, return_exceptions=True)

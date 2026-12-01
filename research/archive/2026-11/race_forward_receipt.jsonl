@@ -1,0 +1,2 @@
+{"received": 1795752767.567627, "event": "registered", "clock": 1795753200, "close": 1795753800, "rule": {"model": "perp", "mix": 0.5, "h": 10, "edge": 0.08, "spread": 0.1}, "selection_sha256": "838aa38d0769ec9782dc621073a3b885734021857c3a61e9db2924a4c37dfc65"}
+{"received": 1795753201.1291351, "event": "ineligible_book", "ticker": "KXCRYPTOLEAD15M-26NOV262330-XRP"}

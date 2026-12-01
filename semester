@@ -1,0 +1,29 @@
+#!/bin/sh
+# Start from the checkout so existing cached-data and private-key paths resolve.
+set -eu
+cd "$(dirname "$0")"
+export PYTHONPATH="src:research"
+export KALSHI_ENV=prod
+case "${1-} ${2-}" in
+    'paper '*|'model '*|'skew paper'|'research perps')
+        python3 research/reference_data.py --seed >/dev/null ;;
+esac
+module=semester
+case "${1-}" in paper|status|strategy|report|verify) module=club ;; esac
+if [ "${1-}" = research ] && [ "${2-}" = portfolio ]; then
+    module=validation.crypto_perps
+    shift 2
+elif [ "${1-}" = research ] && [ "${2-}" = checks ]; then
+    module=validation.replay
+    shift 2
+elif [ "${1-}" = model ]; then
+    module=learned_targets
+    shift
+elif [ "${1-}" = skew ]; then
+    module=skew_paper
+    shift
+fi
+if [ -f .env ]; then
+    exec uv run --locked --with-requirements research/panel-requirements.txt --env-file .env python -m "$module" "$@"
+fi
+exec uv run --locked --with-requirements research/panel-requirements.txt python -m "$module" "$@"

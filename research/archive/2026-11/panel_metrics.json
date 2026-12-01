@@ -1,0 +1,1209 @@
+{
+  "archive": {
+    "sampled_trade_check": {
+      "minutes": 16,
+      "matching": 16,
+      "exchange_prints": 738,
+      "differences": []
+    },
+    "official_terms": {
+      "markets": 269025,
+      "first_open": 1765403100,
+      "latest_close": 1795748400
+    },
+    "quoted_markets": {
+      "distinct_bars": 2109497,
+      "markets": 140706,
+      "first_bar": 1784850360,
+      "last_bar": 1795737600
+    },
+    "trade_tape": {
+      "active_minutes": 3841797,
+      "public_prints": 835421837,
+      "contracts": 48550635689.79155,
+      "markets": 265024,
+      "first_bar": 1765404900,
+      "last_bar": 1795564800
+    },
+    "overlap": {
+      "matched": 243379,
+      "quote_mismatches": 0,
+      "settlement_mismatches": 0,
+      "volume_mismatches": 0
+    },
+    "spot_and_perp_reference": {
+      "bars": 7274880,
+      "first_bar": 1759276860,
+      "last_bar": 1795651200
+    },
+    "kalshi_perps": {
+      "bars": 2806249,
+      "first_bar": 1780495320,
+      "last_bar": 1795737600
+    },
+    "tick_archive": {
+      "kalshi": 4607079,
+      "brti": 5118715,
+      "spot": 44743044,
+      "clock_offsets": 1155
+    },
+    "sampled_exchange_check": {
+      "bars": 660,
+      "quote_differences": 0,
+      "missing_in_mirror": 0
+    },
+    "quote_days": 81,
+    "official_days": 61,
+    "tape_days": 350,
+    "assembled_at": "2026-11-27T03:31:15.327827+00:00"
+  },
+  "local_partition_manifests": {
+    "terms": {
+      "files": 19,
+      "manifest_sha256": "26dded7aab79132fcd2d6c8841e46cb4a21c3529da984491e01592013283f1a2"
+    },
+    "mirror": {
+      "files": 167,
+      "manifest_sha256": "70e5baf320de157ab55925ef40fb2a92abe41178b602bf5af080e23d5e162359"
+    },
+    "ticks": {
+      "files": 242,
+      "manifest_sha256": "9d9651b3351284ae00461b124826676e7632893a26508c9f1507bf7682c9ae49"
+    },
+    "official": {
+      "files": 61,
+      "manifest_sha256": "0ef829bd323ef3aa7fbd7eb02d77c29ef86e789dcb9d5d6f3e4ab56ae9cb08a7"
+    },
+    "flow": {
+      "files": 350,
+      "manifest_sha256": "928f3970ddd303f9887b8ad3a0dec6c2fb76a10bbcc54977401945d351fc2c05"
+    },
+    "underlying": {
+      "files": 456,
+      "manifest_sha256": "871030754948794ec364c82fe0d8c3f56e94b26093dcc961f2388f4b512522b0"
+    },
+    "perps": {
+      "files": 16,
+      "manifest_sha256": "df00fc7dd08fdbc1bb7f46609a5c247681ca6e81c18e8813cefbc213a1c6eb0a"
+    },
+    "funding": {
+      "files": 16,
+      "manifest_sha256": "d2fbadf398b185d4be80bd3a111f0de9dea9d2f6f2ea1a5e6ce9be69be3d1814"
+    },
+    "verticals": {
+      "files": 56,
+      "manifest_sha256": "302aaabfdec159fb2a3a9daa588ff12b9d4ff72ddb160d8b6132cbd9bdd94073"
+    },
+    "arrival_prints": {
+      "files": 24,
+      "manifest_sha256": "d1555e468f5518b90b78f2116ca4b029f53177d6d03bd15fc4b437629ffa60f6"
+    },
+    "exchange_arrivals": {
+      "files": 26,
+      "manifest_sha256": "3686bf39c32a547a19cc573277386e87ef37ebab9062c049f34a9241406f4981"
+    }
+  },
+  "features": {
+    "decisions": 1064583,
+    "tickers": 267738,
+    "assets": 16,
+    "nonmissing": {
+      "mid": 559756,
+      "basis_digital": 925003,
+      "tape_last": 1034084,
+      "u3": 966238
+    }
+  },
+  "validation_folds": [
+    {
+      "method": "bucket",
+      "h": 10,
+      "entry": "cross",
+      "exit": "settle",
+      "edge": 0.01,
+      "spread": 0.02,
+      "volume": 0,
+      "direction": "both",
+      "signals": 81,
+      "entries": 81,
+      "net": 4.0419,
+      "stress_per_day": 0.21546,
+      "fold": 1
+    },
+    {
+      "method": "bucket",
+      "h": 10,
+      "entry": "cross",
+      "exit": "settle",
+      "edge": 0.01,
+      "spread": 0.02,
+      "volume": 0,
+      "direction": "both",
+      "signals": 406,
+      "entries": 406,
+      "net": 6.4779000000000035,
+      "stress_per_day": 0.16119333333333358,
+      "fold": 2
+    },
+    {
+      "method": "bucket",
+      "h": 10,
+      "entry": "cross",
+      "exit": "settle",
+      "edge": 0.01,
+      "spread": 0.02,
+      "volume": 0,
+      "direction": "both",
+      "signals": 542,
+      "entries": 542,
+      "net": 14.161900000000005,
+      "stress_per_day": 0.2819967741935485,
+      "fold": 3
+    }
+  ],
+  "best_per_family": [
+    {
+      "method": "bucket",
+      "worst": 0.1611933333333335,
+      "min_entries": 81,
+      "validation_net": 24.681700000000006
+    },
+    {
+      "method": "direct-tree",
+      "worst": 0.114541935483871,
+      "min_entries": 259,
+      "validation_net": 21.38480000000001
+    },
+    {
+      "method": "direct-ridge",
+      "worst": 0.0896322580645161,
+      "min_entries": 26,
+      "validation_net": 8.4231
+    },
+    {
+      "method": "tree-full-2",
+      "worst": 0.0888516129032258,
+      "min_entries": 102,
+      "validation_net": 15.261100000000004
+    },
+    {
+      "method": "tree-full-4",
+      "worst": 0.0633799999999999,
+      "min_entries": 42,
+      "validation_net": 7.7028
+    },
+    {
+      "method": "ridge-full",
+      "worst": 0.0161533333333333,
+      "min_entries": 26,
+      "validation_net": 4.295000000000002
+    },
+    {
+      "method": "ridge-full-strong",
+      "worst": 0.0160967741935483,
+      "min_entries": 22,
+      "validation_net": 4.209300000000001
+    },
+    {
+      "method": "tree-tape",
+      "worst": 0.0131774193548386,
+      "min_entries": 57,
+      "validation_net": 9.352
+    },
+    {
+      "method": "ridge-quote",
+      "worst": -0.0668258064516128,
+      "min_entries": 142,
+      "validation_net": 4.913200000000006
+    },
+    {
+      "method": "tree-quote",
+      "worst": -0.1208133333333332,
+      "min_entries": 47,
+      "validation_net": -0.4452999999999987
+    },
+    {
+      "method": "digital",
+      "worst": -0.4213903225806453,
+      "min_entries": 188,
+      "validation_net": -1.422600000000001
+    },
+    {
+      "method": "reversion",
+      "worst": -0.70181935483871,
+      "min_entries": 554,
+      "validation_net": 2.1365999999999783
+    }
+  ],
+  "validation_forecasts": [
+    {
+      "method": "market",
+      "n": 26981,
+      "brier": 0.1346622559071092,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4147541652138051,
+      "fold": 1
+    },
+    {
+      "method": "bucket",
+      "n": 26981,
+      "brier": 0.1345506683015058,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4142000457972154,
+      "fold": 1
+    },
+    {
+      "method": "reversion",
+      "n": 26981,
+      "brier": 0.1448873063944011,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4462813252202648,
+      "fold": 1
+    },
+    {
+      "method": "digital",
+      "n": 26981,
+      "brier": 0.1377443616940965,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4241119441215376,
+      "fold": 1
+    },
+    {
+      "method": "ridge-quote",
+      "n": 26981,
+      "brier": 0.1348152200472866,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4159288576552881,
+      "fold": 1
+    },
+    {
+      "method": "ridge-full",
+      "n": 26981,
+      "brier": 0.1347696092309673,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4159032294605069,
+      "fold": 1
+    },
+    {
+      "method": "ridge-full-strong",
+      "n": 26981,
+      "brier": 0.1347302902504853,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4155686201726511,
+      "fold": 1
+    },
+    {
+      "method": "tree-quote",
+      "n": 26981,
+      "brier": 0.1348104798399285,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4157244837201778,
+      "fold": 1
+    },
+    {
+      "method": "tree-full-2",
+      "n": 26981,
+      "brier": 0.134300526762812,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4138540136716485,
+      "fold": 1
+    },
+    {
+      "method": "tree-full-4",
+      "n": 26981,
+      "brier": 0.1344374146669431,
+      "midpoint_brier": 0.1346622559071092,
+      "log_loss": 0.4149898441809149,
+      "fold": 1
+    },
+    {
+      "method": "tree-tape",
+      "n": 26944,
+      "brier": 0.1350664397089958,
+      "midpoint_brier": 0.1346004478220924,
+      "log_loss": 0.4159855601044176,
+      "fold": 1
+    },
+    {
+      "method": "market",
+      "n": 26953,
+      "brier": 0.1295916214185306,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.3998018092960074,
+      "fold": 2
+    },
+    {
+      "method": "bucket",
+      "n": 26953,
+      "brier": 0.1295882365373887,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.3994951209389858,
+      "fold": 2
+    },
+    {
+      "method": "reversion",
+      "n": 26953,
+      "brier": 0.1401995607144515,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.4327703589887836,
+      "fold": 2
+    },
+    {
+      "method": "digital",
+      "n": 26953,
+      "brier": 0.1330805613928602,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.4110655353416468,
+      "fold": 2
+    },
+    {
+      "method": "ridge-quote",
+      "n": 26953,
+      "brier": 0.1296388010481837,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.4003840871272787,
+      "fold": 2
+    },
+    {
+      "method": "ridge-full",
+      "n": 26953,
+      "brier": 0.1295993603262525,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.4007912451631808,
+      "fold": 2
+    },
+    {
+      "method": "ridge-full-strong",
+      "n": 26953,
+      "brier": 0.1295644618165953,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.400671514634939,
+      "fold": 2
+    },
+    {
+      "method": "tree-quote",
+      "n": 26953,
+      "brier": 0.1295832263959109,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.4000830170509881,
+      "fold": 2
+    },
+    {
+      "method": "tree-full-2",
+      "n": 26953,
+      "brier": 0.1294123783888344,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.3995719543559723,
+      "fold": 2
+    },
+    {
+      "method": "tree-full-4",
+      "n": 26953,
+      "brier": 0.1294150137233797,
+      "midpoint_brier": 0.1295916214185306,
+      "log_loss": 0.40103379210744,
+      "fold": 2
+    },
+    {
+      "method": "tree-tape",
+      "n": 26952,
+      "brier": 0.129804789826295,
+      "midpoint_brier": 0.1295964295727079,
+      "log_loss": 0.4003498127873923,
+      "fold": 2
+    },
+    {
+      "method": "market",
+      "n": 54529,
+      "brier": 0.1377312368002956,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4201922812920647,
+      "fold": 3
+    },
+    {
+      "method": "bucket",
+      "n": 54529,
+      "brier": 0.1377545983652282,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4201985660622633,
+      "fold": 3
+    },
+    {
+      "method": "reversion",
+      "n": 54529,
+      "brier": 0.1478255623302293,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4508872070614458,
+      "fold": 3
+    },
+    {
+      "method": "digital",
+      "n": 54529,
+      "brier": 0.1417396544441746,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4331524461820388,
+      "fold": 3
+    },
+    {
+      "method": "ridge-quote",
+      "n": 54529,
+      "brier": 0.1377239886084684,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4212684513884086,
+      "fold": 3
+    },
+    {
+      "method": "ridge-full",
+      "n": 54529,
+      "brier": 0.1377915054087501,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4222860639702227,
+      "fold": 3
+    },
+    {
+      "method": "ridge-full-strong",
+      "n": 54529,
+      "brier": 0.1377354402035541,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4219464197335821,
+      "fold": 3
+    },
+    {
+      "method": "tree-quote",
+      "n": 54529,
+      "brier": 0.1377571325571742,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4206415385690265,
+      "fold": 3
+    },
+    {
+      "method": "tree-full-2",
+      "n": 54529,
+      "brier": 0.1376028551163282,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4203468828043522,
+      "fold": 3
+    },
+    {
+      "method": "tree-full-4",
+      "n": 54529,
+      "brier": 0.1376003621024115,
+      "midpoint_brier": 0.1377312368002956,
+      "log_loss": 0.4211567737138424,
+      "fold": 3
+    },
+    {
+      "method": "tree-tape",
+      "n": 54527,
+      "brier": 0.1379343109244907,
+      "midpoint_brier": 0.137732897380694,
+      "log_loss": 0.4214491448115755,
+      "fold": 3
+    }
+  ],
+  "selection": {
+    "policy": {
+      "method": "bucket",
+      "h": 10,
+      "entry": "cross",
+      "exit": "settle",
+      "edge": 0.01,
+      "spread": 0.02,
+      "volume": 0,
+      "direction": "both",
+      "worst": 0.16119333333333358,
+      "avg": 0.21955003584229404,
+      "min_entries": 81,
+      "validation_entries": 1029,
+      "validation_net": 24.681700000000006
+    },
+    "trials": 13104,
+    "activity_qualified": 7310,
+    "methods": [
+      "market",
+      "bucket",
+      "reversion",
+      "digital",
+      "ridge-quote",
+      "ridge-full",
+      "ridge-full-strong",
+      "tree-quote",
+      "tree-full-2",
+      "tree-full-4",
+      "tree-tape",
+      "direct-ridge",
+      "direct-tree"
+    ],
+    "all_validation_folds_positive": 62,
+    "model_sha256": "beb2e72d459338af885e05ed2893702cbf592c0a14589e9fbb9c6f2d522eb381",
+    "train_label_cutoff": 1793491200,
+    "validation_folds": [
+      [
+        1788220800,
+        1789516800
+      ],
+      [
+        1789516800,
+        1790812800
+      ],
+      [
+        1790812800,
+        1793491200
+      ]
+    ]
+  },
+  "holdout": {
+    "primary_1m": {
+      "signals": 365,
+      "entries": 365,
+      "missing_entry": 0,
+      "missing_exit": 0,
+      "net": 0.8501,
+      "gross": 2.825,
+      "fees": 1.9749,
+      "stressed": -2.7999,
+      "drawdown": 5.4991,
+      "positive_days": 14,
+      "active_days": 26,
+      "days": 26,
+      "daily_mean_ci": [
+        [
+          -0.3489,
+          0.3171
+        ],
+        [
+          -0.4832,
+          0.1747
+        ]
+      ],
+      "per_asset": {
+        "COPPER": {
+          "signals": 51,
+          "entries": 51,
+          "net": -1.1478,
+          "stressed": -1.6578
+        },
+        "DOGE": {
+          "signals": 68,
+          "entries": 68,
+          "net": 0.1644,
+          "stressed": -0.5156
+        },
+        "HYPE": {
+          "signals": 81,
+          "entries": 81,
+          "net": 0.6999,
+          "stressed": -0.1101
+        },
+        "NEAR": {
+          "signals": 86,
+          "entries": 86,
+          "net": 0.6151,
+          "stressed": -0.2449
+        },
+        "ZEC": {
+          "signals": 79,
+          "entries": 79,
+          "net": 0.5185,
+          "stressed": -0.2715
+        }
+      }
+    },
+    "other_1m": {
+      "signals": 1244,
+      "entries": 1244,
+      "missing_entry": 0,
+      "missing_exit": 0,
+      "net": -17.0464,
+      "gross": -6.679,
+      "fees": 10.3674,
+      "stressed": -29.4864,
+      "drawdown": 26.3211,
+      "positive_days": 11,
+      "active_days": 26,
+      "days": 26,
+      "daily_mean_ci": [
+        [
+          -1.6012,
+          0.4218
+        ],
+        [
+          -2.1156,
+          -0.0274
+        ]
+      ],
+      "per_asset": {
+        "BNB": {
+          "signals": 82,
+          "entries": 82,
+          "net": -1.457,
+          "stressed": -2.277
+        },
+        "BTC": {
+          "signals": 78,
+          "entries": 78,
+          "net": 1.7242,
+          "stressed": 0.9442
+        },
+        "ETH": {
+          "signals": 99,
+          "entries": 99,
+          "net": -0.0081,
+          "stressed": -0.9981
+        },
+        "GOLD": {
+          "signals": 210,
+          "entries": 210,
+          "net": -1.2119,
+          "stressed": -3.3119
+        },
+        "NATGAS": {
+          "signals": 84,
+          "entries": 84,
+          "net": 1.9668,
+          "stressed": 1.1268
+        },
+        "PALLADIUM": {
+          "signals": 39,
+          "entries": 39,
+          "net": -4.3953,
+          "stressed": -4.7853
+        },
+        "PLATINUM": {
+          "signals": 46,
+          "entries": 46,
+          "net": -3.3306,
+          "stressed": -3.7906
+        },
+        "SILVER": {
+          "signals": 199,
+          "entries": 199,
+          "net": -9.7277,
+          "stressed": -11.7177
+        },
+        "SOL": {
+          "signals": 95,
+          "entries": 95,
+          "net": 0.2142,
+          "stressed": -0.7358
+        },
+        "WTI": {
+          "signals": 209,
+          "entries": 209,
+          "net": 0.289,
+          "stressed": -1.801
+        },
+        "XRP": {
+          "signals": 103,
+          "entries": 103,
+          "net": -1.11,
+          "stressed": -2.14
+        }
+      }
+    },
+    "primary_2m": {
+      "signals": 365,
+      "entries": 365,
+      "missing_entry": 0,
+      "missing_exit": 0,
+      "net": 1.9883,
+      "gross": 3.949,
+      "fees": 1.9607,
+      "stressed": -1.6617,
+      "drawdown": 4.1933,
+      "positive_days": 15,
+      "active_days": 26,
+      "days": 26,
+      "daily_mean_ci": [
+        [
+          -0.2913,
+          0.3553
+        ],
+        [
+          -0.4327,
+          0.2109
+        ]
+      ],
+      "per_asset": {
+        "COPPER": {
+          "signals": 51,
+          "entries": 51,
+          "net": -0.8104,
+          "stressed": -1.3204
+        },
+        "DOGE": {
+          "signals": 68,
+          "entries": 68,
+          "net": 0.1529,
+          "stressed": -0.5271
+        },
+        "HYPE": {
+          "signals": 81,
+          "entries": 81,
+          "net": 0.5643,
+          "stressed": -0.2457
+        },
+        "NEAR": {
+          "signals": 86,
+          "entries": 86,
+          "net": 1.502,
+          "stressed": 0.642
+        },
+        "ZEC": {
+          "signals": 79,
+          "entries": 79,
+          "net": 0.5795,
+          "stressed": -0.2105
+        }
+      }
+    },
+    "other_2m": {
+      "signals": 1244,
+      "entries": 1244,
+      "missing_entry": 0,
+      "missing_exit": 0,
+      "net": -13.3489,
+      "gross": -3.521,
+      "fees": 9.8279,
+      "stressed": -25.7889,
+      "drawdown": 22.0984,
+      "positive_days": 12,
+      "active_days": 26,
+      "days": 26,
+      "daily_mean_ci": [
+        [
+          -1.3699,
+          0.3871
+        ],
+        [
+          -1.8895,
+          -0.0588
+        ]
+      ],
+      "per_asset": {
+        "BNB": {
+          "signals": 82,
+          "entries": 82,
+          "net": -1.5472,
+          "stressed": -2.3672
+        },
+        "BTC": {
+          "signals": 78,
+          "entries": 78,
+          "net": 2.0372,
+          "stressed": 1.2572
+        },
+        "ETH": {
+          "signals": 99,
+          "entries": 99,
+          "net": 0.0242,
+          "stressed": -0.9658
+        },
+        "GOLD": {
+          "signals": 210,
+          "entries": 210,
+          "net": 0.0415,
+          "stressed": -2.0585
+        },
+        "NATGAS": {
+          "signals": 84,
+          "entries": 84,
+          "net": 0.9013,
+          "stressed": 0.0613
+        },
+        "PALLADIUM": {
+          "signals": 39,
+          "entries": 39,
+          "net": -3.8041,
+          "stressed": -4.1941
+        },
+        "PLATINUM": {
+          "signals": 46,
+          "entries": 46,
+          "net": -2.0009,
+          "stressed": -2.4609
+        },
+        "SILVER": {
+          "signals": 199,
+          "entries": 199,
+          "net": -11.5357,
+          "stressed": -13.5257
+        },
+        "SOL": {
+          "signals": 95,
+          "entries": 95,
+          "net": 0.8217,
+          "stressed": -0.1283
+        },
+        "WTI": {
+          "signals": 209,
+          "entries": 209,
+          "net": 2.4536,
+          "stressed": 0.3636
+        },
+        "XRP": {
+          "signals": 103,
+          "entries": 103,
+          "net": -0.7405,
+          "stressed": -1.7705
+        }
+      }
+    },
+    "primary_eligible": 11546,
+    "forecasts": {
+      "candidate": {
+        "n": 11546,
+        "brier": 0.189771176559873,
+        "log_loss": 0.5592954847166557
+      },
+      "midpoint": {
+        "n": 11546,
+        "brier": 0.1896863619337602,
+        "log_loss": 0.5587951664726716
+      }
+    }
+  },
+  "primary_daily_dollars": {
+    "2026-11-01": {
+      "net": 0.7916,
+      "fees": 0.0554,
+      "stress": 0.6616
+    },
+    "2026-11-02": {
+      "net": -0.8585,
+      "fees": 0.1145,
+      "stress": -1.0385
+    },
+    "2026-11-03": {
+      "net": 1.6269,
+      "fees": 0.1561,
+      "stress": 1.4169
+    },
+    "2026-11-04": {
+      "net": 0.8875,
+      "fees": 0.1185,
+      "stress": 0.6575
+    },
+    "2026-11-05": {
+      "net": -2.1935,
+      "fees": 0.1185,
+      "stress": -2.3935
+    },
+    "2026-11-06": {
+      "net": -0.981,
+      "fees": 0.063,
+      "stress": -1.101
+    },
+    "2026-11-07": {
+      "net": -0.4177,
+      "fees": 0.0407,
+      "stress": -0.5177
+    },
+    "2026-11-08": {
+      "net": 0.4241,
+      "fees": 0.0299,
+      "stress": 0.3441
+    },
+    "2026-11-09": {
+      "net": 1.7494,
+      "fees": 0.1146,
+      "stress": 1.5494
+    },
+    "2026-11-10": {
+      "net": -1.2484,
+      "fees": 0.0534,
+      "stress": -1.3984
+    },
+    "2026-11-11": {
+      "net": -1.1277,
+      "fees": 0.1077,
+      "stress": -1.2877
+    },
+    "2026-11-12": {
+      "net": 0.9346,
+      "fees": 0.0624,
+      "stress": 0.8046
+    },
+    "2026-11-13": {
+      "net": 0.3674,
+      "fees": 0.0856,
+      "stress": 0.2174
+    },
+    "2026-11-14": {
+      "net": 0.877,
+      "fees": 0.06,
+      "stress": 0.737
+    },
+    "2026-11-15": {
+      "net": -0.9698,
+      "fees": 0.0558,
+      "stress": -1.0298
+    },
+    "2026-11-16": {
+      "net": 1.3391,
+      "fees": 0.1309,
+      "stress": 1.1291
+    },
+    "2026-11-17": {
+      "net": -1.2881,
+      "fees": 0.0461,
+      "stress": -1.3681
+    },
+    "2026-11-18": {
+      "net": 0.7291,
+      "fees": 0.0509,
+      "stress": 0.5891
+    },
+    "2026-11-19": {
+      "net": -0.0877,
+      "fees": 0.1217,
+      "stress": -0.2777
+    },
+    "2026-11-20": {
+      "net": -1.0196,
+      "fees": 0.0566,
+      "stress": -1.1396
+    },
+    "2026-11-21": {
+      "net": 0.2701,
+      "fees": 0.0179,
+      "stress": 0.2301
+    },
+    "2026-11-22": {
+      "net": -0.3879,
+      "fees": 0.0399,
+      "stress": -0.4679
+    },
+    "2026-11-23": {
+      "net": -1.6064,
+      "fees": 0.0844,
+      "stress": -1.7364
+    },
+    "2026-11-24": {
+      "net": 1.3814,
+      "fees": 0.0916,
+      "stress": 1.2114
+    },
+    "2026-11-25": {
+      "net": 0.5348,
+      "fees": 0.0382,
+      "stress": 0.4248
+    },
+    "2026-11-26": {
+      "net": 1.1234,
+      "fees": 0.0606,
+      "stress": 0.9834
+    }
+  },
+  "print_archive": {
+    "signals": 340,
+    "entries": 209,
+    "missing_entry": 131,
+    "missing_exit": 0,
+    "net": 1.0287,
+    "gross": 2.054,
+    "fees": 1.0253,
+    "stressed": -1.0613,
+    "drawdown": 2.8208,
+    "positive_days": 15,
+    "active_days": 24,
+    "days": 24,
+    "daily_mean_ci": [
+      [
+        -0.2328,
+        0.2618
+      ],
+      [
+        -0.3231,
+        0.171
+      ]
+    ],
+    "per_asset": {
+      "COPPER": {
+        "signals": 46,
+        "entries": 23,
+        "net": -1.4967,
+        "stressed": -1.7267
+      },
+      "DOGE": {
+        "signals": 62,
+        "entries": 49,
+        "net": 0.4454,
+        "stressed": -0.0446
+      },
+      "HYPE": {
+        "signals": 76,
+        "entries": 43,
+        "net": -0.514,
+        "stressed": -0.944
+      },
+      "NEAR": {
+        "signals": 82,
+        "entries": 48,
+        "net": 1.354,
+        "stressed": 0.874
+      },
+      "ZEC": {
+        "signals": 74,
+        "entries": 46,
+        "net": 1.24,
+        "stressed": 0.78
+      }
+    }
+  },
+  "official_transactions": {
+    "signals": 365,
+    "entries": 223,
+    "missing_entry": 142,
+    "missing_exit": 0,
+    "net": 1.7059,
+    "gross": 2.779,
+    "fees": 1.0731,
+    "stressed": -0.5241,
+    "drawdown": 2.8208,
+    "positive_days": 17,
+    "active_days": 26,
+    "days": 26,
+    "daily_mean_ci": [
+      [
+        -0.2121,
+        0.2671
+      ],
+      [
+        -0.2981,
+        0.1803
+      ]
+    ],
+    "per_asset": {
+      "COPPER": {
+        "signals": 51,
+        "entries": 24,
+        "net": -1.4781,
+        "stressed": -1.7181
+      },
+      "DOGE": {
+        "signals": 68,
+        "entries": 53,
+        "net": 0.7543,
+        "stressed": 0.2243
+      },
+      "HYPE": {
+        "signals": 81,
+        "entries": 46,
+        "net": -0.4209,
+        "stressed": -0.8809
+      },
+      "NEAR": {
+        "signals": 86,
+        "entries": 51,
+        "net": 1.4228,
+        "stressed": 0.9128
+      },
+      "ZEC": {
+        "signals": 79,
+        "entries": 49,
+        "net": 1.4278,
+        "stressed": 0.9378
+      }
+    }
+  },
+  "both_trade_sources": {
+    "overlapping_signals": 340,
+    "identical_price_or_absence": 340
+  },
+  "fresh_depth": {
+    "fresh_1s": {
+      "covered_sides": 70,
+      "eligible_sides": 70,
+      "tickers": 10,
+      "mean_abs_error_cents": 0.1421428571428582,
+      "max_abs_error_cents": 2.0000000000000018,
+      "candle_limit_pass": 36,
+      "book_limit_pass": 36,
+      "disagreements": 0
+    },
+    "fresh_2s": {
+      "covered_sides": 70,
+      "eligible_sides": 70,
+      "tickers": 10,
+      "mean_abs_error_cents": 0.1421428571428582,
+      "max_abs_error_cents": 2.0000000000000018,
+      "candle_limit_pass": 36,
+      "book_limit_pass": 36,
+      "disagreements": 0
+    }
+  },
+  "verticals": {
+    "selection": {
+      "events": 657,
+      "comparable_event_minutes": 10489,
+      "signals": 0,
+      "net": 0
+    },
+    "confirmation": {
+      "events": 656,
+      "comparable_event_minutes": 10494,
+      "signals": 0,
+      "net": 0
+    }
+  },
+  "perps_relative_value": {
+    "coins": [
+      "ADA",
+      "BCH",
+      "BNB",
+      "BTC",
+      "DOGE",
+      "ETH",
+      "HYPE",
+      "NEAR",
+      "SOL",
+      "XRP",
+      "ZEC"
+    ],
+    "calibration": {
+      "eligible_hours": 1428,
+      "max_gap_bps": 22.575961243362258,
+      "days": 61,
+      "signals": 0,
+      "filled_legs": 0,
+      "orphans": 0,
+      "missing_exits": 0,
+      "funding_events": 0,
+      "gross_dollars": 0.0,
+      "fees_dollars": 0.0,
+      "net_dollars": 0.0,
+      "stress_dollars": 0.0,
+      "external_directional_dollars": 0.0,
+      "net_after_directional_attribution": 0.0,
+      "active_days": 0,
+      "positive_stressed_days": 0,
+      "stressed_daily_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "confirmation": {
+      "eligible_hours": 589,
+      "max_gap_bps": 8.03292903113636,
+      "days": 26,
+      "signals": 0,
+      "filled_legs": 0,
+      "orphans": 0,
+      "missing_exits": 0,
+      "funding_events": 0,
+      "gross_dollars": 0.0,
+      "fees_dollars": 0.0,
+      "net_dollars": 0.0,
+      "stress_dollars": 0.0,
+      "external_directional_dollars": 0.0,
+      "net_after_directional_attribution": 0.0,
+      "active_days": 0,
+      "positive_stressed_days": 0,
+      "stressed_daily_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

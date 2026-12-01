@@ -1,0 +1,9 @@
+{"received": 1795750433.6152792, "event": "registered", "decision": 1795750500, "close": 1795751100}
+{"received": 1795750501.1275709, "event": "decision", "ticker": "KXHYPE15M-26NOV262245-45", "side": "yes", "signal": false, "bid": 0.7, "ask": 0.71, "prob": 0.7098825574421138, "edge": -0.014617421100214066}
+{"received": 1795750501.128046, "event": "decision", "ticker": "KXDOGE15M-26NOV262245-45", "side": "no", "signal": false, "bid": 0.47, "ask": 0.48, "prob": 0.4692375144386067, "edge": -0.016737485828377238}
+{"received": 1795750501.1284108, "event": "decision", "ticker": "KXZEC15M-26NOV262245-45", "side": "no", "signal": false, "bid": 0.3, "ask": 0.31, "prob": 0.29905094660202813, "edge": -0.013750934681099178}
+{"received": 1795750501.1286988, "event": "decision", "ticker": "KXCOPPER15M-26NOV262245-45", "side": "no", "signal": true, "bid": 0.36, "ask": 0.37, "prob": 0.32612047287616397, "edge": 0.017679541428950778}
+{"received": 1795750501.12896, "event": "decision", "ticker": "KXNEAR15M-26NOV262245-45", "side": "no", "signal": false, "bid": 0.47, "ask": 0.48, "prob": 0.4692375144386067, "edge": -0.016737485828377238}
+{"received": 1795750560.129571, "event": "paper_entry", "ticker": "KXCOPPER15M-26NOV262245-45", "side": "no", "price": 0.72}
+{"received": 1795751125.571897, "event": "settlement", "ticker": "KXCOPPER15M-26NOV262245-45", "result": "no", "net": 0.26580000000000004}
+{"received": 1795751125.571998, "event": "complete", "entries": 1, "net": 0.26580000000000004, "pending": []}

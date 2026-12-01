@@ -1,0 +1,325 @@
+{
+  "best_gross_floor_usd": "0.0200",
+  "best_stressed_floor_usd": "-0.0214",
+  "covered_games": 30,
+  "covered_team_pairs": 60,
+  "eligible_pair_minutes": 7711,
+  "fee": "7% quadratic; round position cost plus fee up to $0.0001 per leg",
+  "first_candidates": [],
+  "from": "2026-11-21T00:00:00Z",
+  "games": 30,
+  "games_sha256": "39c33216f61a98892ae5f4e410354475d1048a4566240594d3ebcc73d1c18bf9",
+  "gross_positive_pair_minutes": 4,
+  "net_positive_pair_minutes": 0,
+  "post_fee_positive_pair_minutes": 0,
+  "prospective_fills": 0,
+  "qualifying_games": 0,
+  "realized_pnl_usd": null,
+  "schedule_sha256": "006117171e37f3db39a179281558204255c26b97196b13b64e6e22d30f0007cc",
+  "status": "no_go",
+  "stress_usd_per_pair": "0.02",
+  "through": "2026-11-24T01:30:00Z",
+  "unit": "one contract per leg",
+  "games_screen": [
+    {
+      "event": "KXNBAGAME-26NOV20CHAATL",
+      "start": "2026-11-21T00:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 237,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0214"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20INDCLE",
+      "start": "2026-11-21T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 206,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0214"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20ORLBKN",
+      "start": "2026-11-21T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 285,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0454"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20TORDET",
+      "start": "2026-11-21T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 301,
+      "raw_positive": 1,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0441"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20NOPOKC",
+      "start": "2026-11-21T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 266,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0428"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20WASCHI",
+      "start": "2026-11-21T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 282,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0214"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20PHXUTA",
+      "start": "2026-11-21T02:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 261,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0348"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20HOUDEN",
+      "start": "2026-11-21T03:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 304,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0348"
+    },
+    {
+      "event": "KXNBAGAME-26NOV20SACLAL",
+      "start": "2026-11-21T03:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 276,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0254"
+    },
+    {
+      "event": "KXNBAGAME-26NOV21MILPHI",
+      "start": "2026-11-21T18:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 284,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV21PORNYK",
+      "start": "2026-11-22T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 276,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0374"
+    },
+    {
+      "event": "KXNBAGAME-26NOV21LACDAL",
+      "start": "2026-11-22T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 258,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0455"
+    },
+    {
+      "event": "KXNBAGAME-26NOV21MEMMIN",
+      "start": "2026-11-22T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 205,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0214"
+    },
+    {
+      "event": "KXNBAGAME-26NOV21NOPSAS",
+      "start": "2026-11-22T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 159,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0280"
+    },
+    {
+      "event": "KXNBAGAME-26NOV21BOSSAC",
+      "start": "2026-11-22T03:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 299,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0292"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22DETATL",
+      "start": "2026-11-22T20:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 264,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0386"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22OKCMIA",
+      "start": "2026-11-22T23:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 223,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0254"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22DALUTA",
+      "start": "2026-11-23T00:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 231,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22DENCHI",
+      "start": "2026-11-23T00:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 284,
+      "raw_positive": 1,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0316"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22ORLWAS",
+      "start": "2026-11-23T00:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 215,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22INDNYK",
+      "start": "2026-11-23T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 261,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV22BOSGSW",
+      "start": "2026-11-23T01:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 289,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0475"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23MEMCHA",
+      "start": "2026-11-24T00:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 271,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23PORPHI",
+      "start": "2026-11-24T00:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 256,
+      "raw_positive": 1,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0304"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23BKNMIN",
+      "start": "2026-11-24T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 171,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23MILTOR",
+      "start": "2026-11-24T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 281,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0321"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23OKCIND",
+      "start": "2026-11-24T00:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 275,
+      "raw_positive": 1,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0449"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23CLECHI",
+      "start": "2026-11-24T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 252,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0386"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23PHXNOP",
+      "start": "2026-11-24T01:00:00Z",
+      "pairs": 2,
+      "pair_minutes": 303,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0268"
+    },
+    {
+      "event": "KXNBAGAME-26NOV23LACHOU",
+      "start": "2026-11-24T01:30:00Z",
+      "pairs": 2,
+      "pair_minutes": 236,
+      "raw_positive": 0,
+      "post_fee_positive": 0,
+      "net_positive": 0,
+      "best_stressed_floor_usd": "-0.0292"
+    }
+  ]
+}

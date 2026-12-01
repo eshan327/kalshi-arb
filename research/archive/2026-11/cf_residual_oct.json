@@ -1,0 +1,22 @@
+{
+  "features": [
+    "intercept",
+    "market_confidence",
+    "cf_disagreement",
+    "cf_when_quote_stable"
+  ],
+  "coefficients": [
+    -0.003306427720770367,
+    0.1400754231226746,
+    0.02741275227735227,
+    -0.00032960110918424563
+  ],
+  "ridge": 25.0,
+  "train_rows": 1416,
+  "last_train_settlement": 1791589503.66064,
+  "training_sources": [
+    "oct-fair-quotes-ETH",
+    "oct-fair-quotes-SOL",
+    "oct-fair-quotes-XRP"
+  ]
+}

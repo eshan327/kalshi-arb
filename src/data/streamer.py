@@ -98,7 +98,7 @@ async def _session(profile, capture_path: str | None = None) -> None:
         subscriptions: dict[str, int] = {}
         pending: dict[int, tuple[str, float]] = {}
         sequences: dict[int, int] = {}
-        optional = {"cfbenchmarks_value_5hz", "market_lifecycle_v2", "trade"}
+        optional = {"pyth_value", "cfbenchmarks_value_5hz", "market_lifecycle_v2", "trade"}
 
         async def subscribe(channel, **params):
             cid = await command(ws, "subscribe", channels=[channel], **params)
@@ -106,6 +106,9 @@ async def _session(profile, capture_path: str | None = None) -> None:
 
         if profile.index_id:
             await subscribe("cfbenchmarks_value", index_ids=[profile.index_id])
+        pyth_symbol = {"GOLD": "Metal.XAU/USD", "SILVER": "Metal.XAG/USD"}.get(profile.asset)
+        if pyth_symbol:
+            await subscribe("pyth_value", underlying_tickers=[pyth_symbol])
         if profile.high_frequency:
             await subscribe("cfbenchmarks_value_5hz", index_ids=[profile.index_id])
         await subscribe("market_lifecycle_v2")
@@ -196,7 +199,7 @@ async def _session(profile, capture_path: str | None = None) -> None:
                 kind, msg = data.get("type"), data.get("msg", {})
                 if not isinstance(msg, dict):
                     raise ValueError("Invalid WebSocket payload")
-                if kind in {"orderbook_snapshot", "orderbook_delta", "cfbenchmarks_value", "cfbenchmarks_value_5hz", "market_lifecycle_v2", "trade"}:
+                if kind in {"orderbook_snapshot", "orderbook_delta", "cfbenchmarks_value", "cfbenchmarks_value_5hz", "pyth_value", "market_lifecycle_v2", "trade"}:
                     capture.record(data)
                 if kind == "subscribed":
                     channel, sid = msg["channel"], msg["sid"]

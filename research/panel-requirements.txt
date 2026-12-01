@@ -1,0 +1,6 @@
+pandas==2.3.3
+scikit-learn==1.7.2
+pyarrow==21.0.0
+numpy==2.3.5
+threadpoolctl==3.6.0
+duckdb==1.4.3

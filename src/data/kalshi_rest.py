@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 
 import requests
 
-from core.config import API_BASE_URL
+from core.config import API_BASE_URL, KALSHI_SIGN_PUBLIC_READS
 from core.auth import get_api_auth_headers
 
 HTTP_TIMEOUT_SEC = 10.0
@@ -21,8 +21,15 @@ _public_session = requests.Session()
 def _get_json(
     url: str, *, authenticated: bool = False, params: dict[str, Any] | None = None
 ) -> dict[str, Any]:
-    """GET Kalshi data with conservative pacing and freshly signed 429 retries."""
+    """GET Kalshi data with conservative pacing and freshly signed, bounded retries for transient read failures."""
     global _public_last_request_monotonic
+    endpoint = urlparse(url)
+    if KALSHI_SIGN_PUBLIC_READS and not authenticated:
+        official = {"external-api.kalshi.com", "external-api.demo.kalshi.co"}
+        if (endpoint.scheme != "https" or endpoint.netloc not in official
+                or not endpoint.path.startswith("/trade-api/v2/")):
+            raise ValueError("Signed public reads require an official Kalshi API endpoint")
+        authenticated = True
     for attempt in range(PUBLIC_MAX_RETRIES + 1):
         with _public_lock:
             now = time.monotonic()
@@ -30,20 +37,28 @@ def _get_json(
             if wait > 0:
                 time.sleep(wait)
             # ponytail: shared read pacing; split by exchange if throughput matters.
-            headers = get_api_auth_headers("GET", urlparse(url).path) if authenticated else {}
-            response = _public_session.get(
-                url, params=params, headers=headers, timeout=HTTP_TIMEOUT_SEC
-            )
-            _public_last_request_monotonic = time.monotonic()
+            headers = get_api_auth_headers("GET", endpoint.path) if authenticated else {}
+            try:
+                response = _public_session.get(
+                    url, params=params, headers=headers, timeout=HTTP_TIMEOUT_SEC, allow_redirects=not authenticated
+                )
+            except (requests.Timeout, requests.ConnectionError):
+                if attempt == PUBLIC_MAX_RETRIES:
+                    raise
+                response = None
+            finally:
+                _public_last_request_monotonic = time.monotonic()
 
-        if response.status_code != 429:
+        if response is not None and response.status_code not in {408, 429, 500, 502, 503, 504}:
             response.raise_for_status()
+            if authenticated and 300 <= response.status_code < 400:
+                raise ValueError("Unexpected redirect on a signed GET")
             return response.json()
 
         if attempt >= PUBLIC_MAX_RETRIES:
             response.raise_for_status()
 
-        retry_after = response.headers.get("Retry-After")
+        retry_after = response.headers.get("Retry-After") if response is not None else None
         try:
             delay = float(retry_after) if retry_after is not None else 0.0
         except ValueError:
@@ -137,6 +152,13 @@ def get_historical_cutoff() -> dict[str, str]:
     return _get_json(f"{API_BASE_URL}/historical/cutoff")
 
 
+def candle_close(candle: dict, side: str):
+    """Read a dollar close from recent or archived Kalshi event-contract bars."""
+    values = candle.get(side) or {}
+    recent = values.get("close_dollars")
+    return recent if recent is not None else values.get("close")
+
+
 def get_market_candlesticks(
     series_ticker: str, ticker: str, *, start_ts: int, end_ts: int, archived: bool
 ) -> list[dict[str, Any]]:
@@ -149,6 +171,18 @@ def get_market_candlesticks(
     if payload.get("ticker") != ticker or not isinstance(payload.get("candlesticks"), list):
         raise ValueError(f"Invalid candlesticks for {ticker}")
     return payload["candlesticks"]
+
+
+def get_batch_candlesticks(tickers: list[str], start_ts: int, end_ts: int) -> dict:
+    """Read a live-tier batch. Kalshi may include post-close bars in a shared window."""
+    payload = _get_json(f"{API_BASE_URL}/markets/candlesticks", params={
+        "market_tickers": ",".join(tickers), "start_ts": start_ts,
+        "end_ts": end_ts, "period_interval": 1,
+    })
+    groups = {row["market_ticker"]: row["candlesticks"] for row in payload["markets"]}
+    if len(groups) != len(payload["markets"]) or groups.keys() != set(tickers):
+        raise ValueError("Incomplete or unexpected Kalshi candle batch")
+    return groups
 
 
 def get_recent_index_values(index_id: str) -> list[dict]:

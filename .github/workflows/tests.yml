@@ -16,5 +16,7 @@ jobs:
           python-version: "3.11"
       - name: Install
         run: uv sync --locked
+      - name: Hydrate and verify research inputs from the original source
+        run: python3 research/reference_data.py
       - name: Test
-        run: uv run pytest -q
+        run: uv run --locked --with-requirements research/panel-requirements.txt pytest -q

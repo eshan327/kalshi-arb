@@ -1,0 +1,4986 @@
+{
+  "weekly": [
+    {
+      "weekday": "Monday",
+      "strategy": "carry",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 19,
+      "lots": 861,
+      "net": -49.72540901148603,
+      "stress": -53.189562411486,
+      "fees": 8.313968159999998,
+      "funding": 5.03655914851401,
+      "max_cohort_gross": 389.36850000000004,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "NEAR",
+      "ex_top": -72.53247230784648,
+      "weekly_ci": [
+        -7.02165654244755,
+        1.884998978237839
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "ADA": 0.0,
+        "BCH": 0.0,
+        "BNB": 0.0,
+        "BTC": -22.68410622685415,
+        "DOGE": 0.0,
+        "ETH": -9.435262574146062,
+        "HYPE": -0.5879692183433858,
+        "LINK": 0.0,
+        "LTC": 0.5940953044033036,
+        "NEAR": 19.342909896360457,
+        "SOL": -9.076529247186203,
+        "SUI": -3.6158346573371456,
+        "UNI": 0.0,
+        "VVV": -38.627090445481954,
+        "WLD": 0.0,
+        "XRP": -1.2832926093577948,
+        "ZEC": 12.183517366456924
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "carry",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 21,
+      "lots": 1056,
+      "net": -33.42404974862929,
+      "stress": -37.700521348629294,
+      "fees": 10.263531839999999,
+      "funding": 5.482682091370735,
+      "max_cohort_gross": 391.9115,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -66.70986994704052,
+      "weekly_ci": [
+        -6.449389134632452,
+        2.9978698525194294
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "ADA": 0.0,
+        "BCH": 11.777265579999996,
+        "BNB": 0.0,
+        "BTC": -21.603034656854167,
+        "DOGE": 0.0,
+        "ETH": -9.232119694146046,
+        "HYPE": -0.40601537834337953,
+        "LINK": 0.0,
+        "LTC": -6.811837145596693,
+        "NEAR": 11.313404693948133,
+        "SOL": -9.067506467186199,
+        "SUI": -3.004491965423888,
+        "UNI": 0.0,
+        "VVV": -38.81387230023839,
+        "WLD": -0.39364321384206885,
+        "XRP": -0.46801939935780545,
+        "ZEC": 29.00934859841121
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "combined",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 21,
+      "lots": 797,
+      "net": 55.01953865061472,
+      "stress": 52.15463145061473,
+      "fees": 6.875777279999999,
+      "funding": 2.9969159306147026,
+      "max_cohort_gross": 285.9808,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "NEAR",
+      "ex_top": 21.702749508854982,
+      "weekly_ci": [
+        -1.1482853716919204,
+        5.828011427320365
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "BCH": -0.42489949999999993,
+        "BTC": -7.693241886701017,
+        "DOGE": 0.5026728600000029,
+        "ETH": 29.234225725566997,
+        "HYPE": -5.4613820669110185,
+        "LINK": 0.0,
+        "LTC": 0.5940953044033036,
+        "NEAR": 30.451881941759748,
+        "SOL": -10.158847098525387,
+        "SUI": 9.013219742662852,
+        "UNI": 0.0,
+        "VVV": 0.0,
+        "WLD": 0.0,
+        "XRP": -3.4930484932316874,
+        "ZEC": 9.58995492159093
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "combined",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 23,
+      "lots": 1371,
+      "net": 35.13857865157281,
+      "stress": 30.798204051572814,
+      "fees": 10.416899039999999,
+      "funding": 3.7220776915728604,
+      "max_cohort_gross": 389.7635,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -42.091145330433804,
+      "weekly_ci": [
+        -3.9445917462869997,
+        6.614488169241745
+      ],
+      "by_coin": {
+        "AAVE": -1.6612281330006078,
+        "BCH": -1.5828768900000003,
+        "BTC": -7.199962776701065,
+        "DOGE": 0.15465685314829725,
+        "ETH": 25.997413135567008,
+        "HYPE": -4.77809480252114,
+        "LINK": 0.0,
+        "LTC": -8.984971817237847,
+        "NEAR": 30.402691859347428,
+        "SOL": -10.001295848525372,
+        "SUI": -19.82451581976226,
+        "UNI": 0.0,
+        "VVV": 5.5956144907376935,
+        "WLD": 0.0,
+        "XRP": -50.20857558148594,
+        "ZEC": 72.88934938200663
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "inverse",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 19,
+      "lots": 812,
+      "net": -12.799027758381865,
+      "stress": -15.564643708381858,
+      "fees": 6.63747828,
+      "funding": -0.13724947838194934,
+      "max_cohort_gross": 292.4748,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "NEAR",
+      "ex_top": -33.95775460718909,
+      "weekly_ci": [
+        -4.843306220252941,
+        3.509708400035841
+      ],
+      "by_coin": {
+        "ADA": 0.0,
+        "BCH": 0.0,
+        "BNB": 0.0,
+        "BTC": 1.4127856583172282,
+        "DOGE": -7.485706589999996,
+        "ETH": -32.88485040621744,
+        "HYPE": 14.905918823784258,
+        "LINK": 0.0,
+        "LTC": 2.403603930000012,
+        "NEAR": 18.393110898807233,
+        "SOL": 2.1280909346531782,
+        "SUI": 11.902656740000003,
+        "UNI": 0.0,
+        "VVV": -38.627090445481954,
+        "WLD": 0.0,
+        "XRP": -2.5950110501872112,
+        "ZEC": 14.881847797942825
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "inverse",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 24,
+      "lots": 1293,
+      "net": -31.458876689796178,
+      "stress": -35.45086083979619,
+      "fees": 9.580761959999998,
+      "funding": -0.1548147297962571,
+      "max_cohort_gross": 391.2033,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "SUI",
+      "ex_top": -78.30650411979616,
+      "weekly_ci": [
+        -5.721872946433065,
+        3.0799682407054436
+      ],
+      "by_coin": {
+        "ADA": -0.4813739048923529,
+        "BCH": 11.777265579999996,
+        "BNB": 0.0,
+        "BTC": 1.62077885831722,
+        "DOGE": -7.567367529999996,
+        "ETH": -32.131511664329636,
+        "HYPE": 6.42840592760572,
+        "LINK": 0.0,
+        "LTC": 2.485242480000008,
+        "NEAR": 1.3604530215883397,
+        "SOL": 2.1502285046531844,
+        "SUI": 42.85564327999999,
+        "UNI": 0.0,
+        "VVV": -38.357833485481954,
+        "WLD": -2.082658934065484,
+        "XRP": -2.4761895501872253,
+        "ZEC": -21.031943423003995
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "momentum",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 19,
+      "lots": 600,
+      "net": 64.06201829573511,
+      "stress": 61.84439049573511,
+      "fees": 5.322306719999999,
+      "funding": 0.3941250157350311,
+      "max_cohort_gross": 295.5225,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ETH",
+      "ex_top": 30.360027288046588,
+      "weekly_ci": [
+        -0.2934687435113357,
+        5.560780085203299
+      ],
+      "by_coin": {
+        "ADA": 0.0,
+        "BCH": -1.55200728,
+        "BNB": 0.0,
+        "BTC": -3.6661350783171875,
+        "DOGE": 5.826441420000006,
+        "ETH": 31.48436320768853,
+        "HYPE": -15.008694361834264,
+        "LINK": 0.0,
+        "LTC": 0.0,
+        "NEAR": 31.001132772189465,
+        "SOL": -3.0339107846531923,
+        "SUI": 12.629054399999998,
+        "UNI": 0.0,
+        "VVV": 0.0,
+        "WLD": 0.0,
+        "XRP": -6.564231732424381,
+        "ZEC": 10.728377933086144
+      }
+    },
+    {
+      "weekday": "Monday",
+      "strategy": "momentum",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 24,
+      "lots": 1974,
+      "net": 91.06524995551058,
+      "stress": 87.2308419055106,
+      "fees": 9.202579319999998,
+      "funding": -0.09667072448939748,
+      "max_cohort_gross": 391.1368,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": 13.21874282200875,
+      "weekly_ci": [
+        0.3853592463197353,
+        6.853948044148467
+      ],
+      "by_coin": {
+        "ADA": 15.352139677539867,
+        "BCH": -30.652841371475738,
+        "BNB": 0.0,
+        "BTC": -3.5869430283172026,
+        "DOGE": 6.18925716000001,
+        "ETH": 28.217692897688476,
+        "HYPE": -16.070801794795653,
+        "LINK": 0.0,
+        "LTC": -3.211961129999994,
+        "NEAR": 29.701479808726873,
+        "SOL": -2.840420734653182,
+        "SUI": -9.204741221018018,
+        "UNI": 0.0,
+        "VVV": 5.5956144907376935,
+        "WLD": 0.0,
+        "XRP": -6.269731932424383,
+        "ZEC": 74.01209908350184
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "carry",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 23,
+      "lots": 1299,
+      "net": -23.00175506855361,
+      "stress": -27.201335668553618,
+      "fees": 10.07899344,
+      "funding": 5.036438371446369,
+      "max_cohort_gross": 388.80740000000003,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -66.66759717143623,
+      "weekly_ci": [
+        -5.194356153989839,
+        3.4760513232526673
+      ],
+      "by_coin": {
+        "ADA": -2.049377089093771,
+        "BCH": -33.00680773598036,
+        "BNB": 0.0,
+        "BTC": -26.68131963066284,
+        "DOGE": 0.0,
+        "ETH": 7.432174655428826,
+        "HYPE": -12.357011602303622,
+        "LINK": 0.0,
+        "LTC": 0.6334461667308764,
+        "NEAR": 3.847249093469685,
+        "SOL": -12.881273433707312,
+        "SUI": -3.1476686000701424,
+        "UNI": -0.004311994794788149,
+        "VVV": 6.550635116573682,
+        "WLD": 0.0,
+        "XRP": 4.996667882973533,
+        "ZEC": 39.46626150288263
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "carry",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 24,
+      "lots": 2102,
+      "net": 33.44752835867645,
+      "stress": 28.141380708676483,
+      "fees": 12.73475436,
+      "funding": 6.324182718676536,
+      "max_cohort_gross": 390.4691,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -83.0006776776447,
+      "weekly_ci": [
+        -3.0512033309667976,
+        6.277266356479196
+      ],
+      "by_coin": {
+        "ADA": -7.29042239974795,
+        "BCH": -32.74555577598036,
+        "BNB": 0.0,
+        "BTC": -25.891310800662872,
+        "DOGE": 0.0,
+        "ETH": 7.732323945428833,
+        "HYPE": -14.379686010219261,
+        "LINK": 0.7778963841471455,
+        "LTC": -4.6256229354042935,
+        "NEAR": 3.842756743469673,
+        "SOL": -14.103843067267784,
+        "SUI": -2.634742060070134,
+        "UNI": -0.03426282479478863,
+        "VVV": -5.986396212156343,
+        "WLD": 4.104929422742708,
+        "XRP": 8.233257912870728,
+        "ZEC": 111.14205838632115
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "combined",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 21,
+      "lots": 895,
+      "net": 13.387960015855352,
+      "stress": 9.752975815855372,
+      "fees": 8.72396208,
+      "funding": 3.461722095855394,
+      "max_cohort_gross": 370.84569999999997,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -23.250392301687917,
+      "weekly_ci": [
+        -3.168196694455692,
+        5.101320783468934
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "BCH": -1.336384740000005,
+        "BNB": 0.0,
+        "BTC": -8.061922497162683,
+        "DOGE": 0.11589234999999859,
+        "ETH": 3.7254757058640533,
+        "HYPE": 0.693809668201486,
+        "LINK": 0.0,
+        "LTC": 0.7792035382065539,
+        "NEAR": 8.64470986238002,
+        "SOL": -11.693403352837919,
+        "SUI": -17.318200050000005,
+        "UNI": 0.0,
+        "VVV": -0.5767348842252383,
+        "WLD": 0.0,
+        "XRP": 1.7771620978858178,
+        "ZEC": 33.00336811754328
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "combined",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 24,
+      "lots": 1205,
+      "net": 35.255705999928686,
+      "stress": 30.57666609992868,
+      "fees": 11.229695759999998,
+      "funding": 4.833601759928772,
+      "max_cohort_gross": 391.0555,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -73.03170162321105,
+      "weekly_ci": [
+        -2.534531457837262,
+        6.207929856886139
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "BCH": -1.344502250000004,
+        "BNB": 0.7540066799999997,
+        "BTC": -7.478871687162725,
+        "DOGE": 0.09215205999999433,
+        "ETH": 3.889596225864077,
+        "HYPE": 1.1431643682014876,
+        "LINK": 0.5868060341471429,
+        "LTC": -2.0734338517934514,
+        "NEAR": 8.649996742380011,
+        "SOL": -11.228252392837947,
+        "SUI": -20.362248190000006,
+        "UNI": 6.2731018289755545,
+        "VVV": -13.425766732955248,
+        "WLD": 0.0,
+        "XRP": -38.507450458029936,
+        "ZEC": 103.60836772313974
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "inverse",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 21,
+      "lots": 919,
+      "net": 20.481610729133813,
+      "stress": 17.42052412913381,
+      "fees": 7.346607839999999,
+      "funding": 0.3180185691338402,
+      "max_cohort_gross": 296.1655,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "SUI",
+      "ex_top": -7.653226400796036,
+      "weekly_ci": [
+        -1.92243535285409,
+        2.950470590970987
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "ADA": 0.0,
+        "BCH": 6.034829353876441,
+        "BNB": 0.0,
+        "BTC": 17.49447481002284,
+        "DOGE": -3.2954456000000003,
+        "ETH": -29.590264307484365,
+        "HYPE": -6.32332407613093,
+        "LINK": -3.086935149999998,
+        "LTC": -0.14780939000000046,
+        "NEAR": -0.4352617787610465,
+        "SOL": -6.3296160400000225,
+        "SUI": 25.07375052992984,
+        "UNI": 0.0,
+        "VVV": 9.717401312375529,
+        "WLD": 0.0,
+        "XRP": 1.5581837442787565,
+        "ZEC": 6.7505407210267645
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "inverse",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 23,
+      "lots": 1135,
+      "net": 13.562181929635248,
+      "stress": 9.325380529635247,
+      "fees": 10.168323359999999,
+      "funding": -0.176494710364626,
+      "max_cohort_gross": 389.938,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -18.339346824939984,
+      "weekly_ci": [
+        -2.6401490167025377,
+        3.1644801097407993
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "ADA": 0.0,
+        "BCH": 5.979024383876443,
+        "BNB": 0.0,
+        "BTC": 17.67914192002285,
+        "DOGE": -15.540340528751427,
+        "ETH": -29.38642834748439,
+        "HYPE": -23.237882875224678,
+        "LINK": -3.0613918000000044,
+        "LTC": -2.6697914600000114,
+        "NEAR": 0.6741015060371409,
+        "SOL": -6.27091600000001,
+        "SUI": 25.835404599929856,
+        "UNI": 0.0,
+        "VVV": 9.991466432375518,
+        "WLD": 0.0,
+        "XRP": 1.6682653442787343,
+        "ZEC": 27.66472735457522
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "momentum",
+      "check": "print",
+      "weeks": 25,
+      "traded_weeks": 22,
+      "lots": 773,
+      "net": -1.6503580104571984,
+      "stress": -4.647323810457187,
+      "fees": 7.192717919999999,
+      "funding": 0.30175990954286214,
+      "max_cohort_gross": 296.06510000000003,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -40.43183081498043,
+      "weekly_ci": [
+        -3.953526554618893,
+        5.2184788248489165
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "ADA": 0.0,
+        "BCH": 0.6249134562824983,
+        "BNB": 0.0,
+        "BTC": -21.324844920022887,
+        "DOGE": 0.15724327000001564,
+        "ETH": 25.4812703774844,
+        "HYPE": -12.311787850466908,
+        "LINK": 0.0,
+        "LTC": 0.0,
+        "NEAR": -11.539109807619981,
+        "SOL": 7.7312729100000155,
+        "SUI": -24.242713713352156,
+        "UNI": 0.0,
+        "VVV": -1.7404928530066628,
+        "WLD": 0.0,
+        "XRP": -3.267581684278764,
+        "ZEC": 35.784507004523235
+      }
+    },
+    {
+      "weekday": "Wednesday",
+      "strategy": "momentum",
+      "check": "quote",
+      "weeks": 25,
+      "traded_weeks": 23,
+      "lots": 925,
+      "net": 5.19892496759892,
+      "stress": 1.326121367598926,
+      "fees": 9.294728639999999,
+      "funding": 0.29985360759898755,
+      "max_cohort_gross": 352.0188,
+      "residual": 0,
+      "funding_gap_legs": 0,
+      "top_asset": "ZEC",
+      "ex_top": -32.77426367022231,
+      "weekly_ci": [
+        -3.7314495301454467,
+        5.207632271187747
+      ],
+      "by_coin": {
+        "AAVE": 0.0,
+        "ADA": 0.0,
+        "BCH": 0.3731522662824992,
+        "BNB": 0.0,
+        "BTC": -20.852374300022884,
+        "DOGE": 3.3499325599999916,
+        "ETH": 25.80220279748438,
+        "HYPE": -11.446951888494539,
+        "LINK": 2.593752914147144,
+        "LTC": -2.874500159999999,
+        "NEAR": -5.4422024617711,
+        "SOL": 7.882715020000016,
+        "SUI": -28.121923165479593,
+        "UNI": 6.2731018289755545,
+        "VVV": -6.804891772026645,
+        "WLD": 0.0,
+        "XRP": -3.506277309317144,
+        "ZEC": 34.10038503782124
+      }
+    }
+  ],
+  "hourly": [
+    {
+      "start": "2026-10-26",
+      "coin": "BTC",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 10,
+      "fills": 1,
+      "net": 0.19829999999999998,
+      "stress": 0.18829999999999997,
+      "fees": 0.0117,
+      "ci": [
+        0.0,
+        0.053799999999999994
+      ],
+      "brier": null,
+      "market_brier": 0.19009475762195122
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "BTC",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 10,
+      "fills": 1,
+      "net": 0.19829999999999998,
+      "stress": 0.18829999999999997,
+      "fees": 0.0117,
+      "ci": [
+        0.0,
+        0.053799999999999994
+      ],
+      "brier": null,
+      "market_brier": 0.19009475762195122
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "BTC",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 10,
+      "fills": 1,
+      "net": 0.19829999999999998,
+      "stress": 0.18829999999999997,
+      "fees": 0.0117,
+      "ci": [
+        0.0,
+        0.053799999999999994
+      ],
+      "brier": null,
+      "market_brier": 0.19009475762195122
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "BTC",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.19009475762195122
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "BTC",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.19009475762195122
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "BTC",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.19009475762195122
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "ETH",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 9,
+      "fills": 3,
+      "net": 1.0866,
+      "stress": 1.0566,
+      "fees": 0.0324,
+      "ci": [
+        0.0,
+        0.41488571428571436
+      ],
+      "brier": null,
+      "market_brier": 0.18298305792682923
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "ETH",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 9,
+      "fills": 3,
+      "net": 1.0781,
+      "stress": 1.0481,
+      "fees": 0.0329,
+      "ci": [
+        0.0,
+        0.4136714285714286
+      ],
+      "brier": null,
+      "market_brier": 0.18298305792682923
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "ETH",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 9,
+      "fills": 3,
+      "net": 1.0781,
+      "stress": 1.0481,
+      "fees": 0.0329,
+      "ci": [
+        0.0,
+        0.4136714285714286
+      ],
+      "brier": null,
+      "market_brier": 0.18298305792682923
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "ETH",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18298305792682923
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "ETH",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18298305792682923
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "ETH",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18298305792682923
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SOL",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 3,
+      "fills": 1,
+      "net": -0.06610000000000006,
+      "stress": -0.07610000000000006,
+      "fees": 0.0041,
+      "ci": [
+        -0.021742857142857158,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.17623164786585363
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SOL",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 3,
+      "fills": 1,
+      "net": -0.06190000000000005,
+      "stress": -0.07190000000000005,
+      "fees": 0.0039,
+      "ci": [
+        -0.020542857142857158,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.17623164786585363
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SOL",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 3,
+      "fills": 1,
+      "net": -0.06610000000000006,
+      "stress": -0.07610000000000006,
+      "fees": 0.0041,
+      "ci": [
+        -0.021742857142857158,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.17623164786585363
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SOL",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.17623164786585363
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SOL",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.17623164786585363
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SOL",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.17623164786585363
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "XRP",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 3,
+      "fills": 1,
+      "net": -0.2838,
+      "stress": -0.2938,
+      "fees": 0.0138,
+      "ci": [
+        -0.1259142857142857,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1899097118902439
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "XRP",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 3,
+      "fills": 1,
+      "net": -0.2942,
+      "stress": -0.3042,
+      "fees": 0.0142,
+      "ci": [
+        -0.13037142857142858,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1899097118902439
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "XRP",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 3,
+      "fills": 1,
+      "net": -0.2942,
+      "stress": -0.3042,
+      "fees": 0.0142,
+      "ci": [
+        -0.13037142857142858,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1899097118902439
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "XRP",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1899097118902439
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "XRP",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1899097118902439
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "XRP",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1899097118902439
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "BTC",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 8,
+      "fills": 3,
+      "net": 0.5262999999999999,
+      "stress": 0.49629999999999985,
+      "fees": 0.0307,
+      "ci": [
+        0.0,
+        0.09507142857142854
+      ],
+      "brier": null,
+      "market_brier": 0.1894265472560976
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "BTC",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 8,
+      "fills": 3,
+      "net": 0.5361999999999999,
+      "stress": 0.5061999999999999,
+      "fees": 0.0308,
+      "ci": [
+        0.0,
+        0.09648571428571426
+      ],
+      "brier": null,
+      "market_brier": 0.1894265472560976
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "BTC",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 8,
+      "fills": 3,
+      "net": 0.5262999999999999,
+      "stress": 0.49629999999999985,
+      "fees": 0.0307,
+      "ci": [
+        0.0,
+        0.09507142857142854
+      ],
+      "brier": null,
+      "market_brier": 0.1894265472560976
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "BTC",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1894265472560976
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "BTC",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1894265472560976
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "BTC",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.1894265472560976
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "ETH",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.20316148780487803
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "ETH",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.20316148780487803
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "ETH",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.20316148780487803
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "ETH",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.20316148780487803
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "ETH",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.20316148780487803
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "ETH",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.20316148780487803
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "SOL",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 1,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18798095426829267
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "SOL",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 1,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18798095426829267
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "SOL",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 1,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18798095426829267
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "SOL",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18798095426829267
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "SOL",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18798095426829267
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "SOL",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.18798095426829267
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "XRP",
+      "model": "interpolate",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.2041138155487805
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "XRP",
+      "model": "interpolate",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.2041138155487805
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "XRP",
+      "model": "interpolate",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.2041138155487805
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "XRP",
+      "model": "cover",
+      "check": "quote",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.2041138155487805
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "XRP",
+      "model": "cover",
+      "check": "print",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.2041138155487805
+    },
+    {
+      "start": "2026-11-16",
+      "coin": "XRP",
+      "model": "cover",
+      "check": "joint",
+      "eligible": 164,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "fees": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": 0.2041138155487805
+    }
+  ],
+  "extended-hourly": [
+    {
+      "month": "09",
+      "coin": "BTC",
+      "check": "joint",
+      "scheduled": 180,
+      "listed": 176,
+      "binary_books": 176,
+      "both_brackets": 176,
+      "signals": 12,
+      "fills": 3,
+      "net": -1.5617,
+      "stress": -1.5917000000000003,
+      "days_with_fills": 3,
+      "best_day": 0.0,
+      "ex_best_day": -1.5917000000000001,
+      "mean_daily_ci": [
+        -0.11144000000000001,
+        -0.015240000000000002
+      ],
+      "brier_conservative": 0.15698591422972677,
+      "brier_market": 0.14205833333333334
+    },
+    {
+      "month": "09",
+      "coin": "BTC",
+      "check": "print",
+      "scheduled": 180,
+      "listed": 176,
+      "binary_books": 176,
+      "both_brackets": 176,
+      "signals": 12,
+      "fills": 3,
+      "net": -1.5617,
+      "stress": -1.5917000000000003,
+      "days_with_fills": 3,
+      "best_day": 0.0,
+      "ex_best_day": -1.5917000000000001,
+      "mean_daily_ci": [
+        -0.11144000000000001,
+        -0.015240000000000002
+      ],
+      "brier_conservative": 0.15698591422972677,
+      "brier_market": 0.14205833333333334
+    },
+    {
+      "month": "09",
+      "coin": "BTC",
+      "check": "quote",
+      "scheduled": 180,
+      "listed": 176,
+      "binary_books": 176,
+      "both_brackets": 176,
+      "signals": 12,
+      "fills": 3,
+      "net": -1.5617,
+      "stress": -1.5917000000000003,
+      "days_with_fills": 3,
+      "best_day": 0.0,
+      "ex_best_day": -1.5917000000000001,
+      "mean_daily_ci": [
+        -0.11144000000000001,
+        -0.015240000000000002
+      ],
+      "brier_conservative": 0.15698591422972677,
+      "brier_market": 0.14205833333333334
+    },
+    {
+      "month": "09",
+      "coin": "ETH",
+      "check": "joint",
+      "scheduled": 180,
+      "listed": 176,
+      "binary_books": 176,
+      "both_brackets": 174,
+      "signals": 5,
+      "fills": 3,
+      "net": -0.357,
+      "stress": -0.387,
+      "days_with_fills": 3,
+      "best_day": 0.16919999999999993,
+      "ex_best_day": -0.5562,
+      "mean_daily_ci": [
+        -0.03686916666666667,
+        0.0056399999999999974
+      ],
+      "brier_conservative": 0.08678792321672547,
+      "brier_market": 0.06545999999999999
+    },
+    {
+      "month": "09",
+      "coin": "ETH",
+      "check": "print",
+      "scheduled": 180,
+      "listed": 176,
+      "binary_books": 176,
+      "both_brackets": 174,
+      "signals": 5,
+      "fills": 3,
+      "net": -0.30480000000000007,
+      "stress": -0.3348000000000001,
+      "days_with_fills": 3,
+      "best_day": 0.16919999999999993,
+      "ex_best_day": -0.504,
+      "mean_daily_ci": [
+        -0.03349333333333334,
+        0.0056399999999999974
+      ],
+      "brier_conservative": 0.08678792321672547,
+      "brier_market": 0.06545999999999999
+    },
+    {
+      "month": "09",
+      "coin": "ETH",
+      "check": "quote",
+      "scheduled": 180,
+      "listed": 176,
+      "binary_books": 176,
+      "both_brackets": 174,
+      "signals": 5,
+      "fills": 3,
+      "net": -0.357,
+      "stress": -0.387,
+      "days_with_fills": 3,
+      "best_day": 0.16919999999999993,
+      "ex_best_day": -0.5562,
+      "mean_daily_ci": [
+        -0.03686916666666667,
+        0.0056399999999999974
+      ],
+      "brier_conservative": 0.08678792321672547,
+      "brier_market": 0.06545999999999999
+    },
+    {
+      "month": "09",
+      "coin": "pooled",
+      "check": "joint",
+      "scheduled": 360,
+      "listed": 352,
+      "binary_books": 352,
+      "both_brackets": 350,
+      "signals": 17,
+      "fills": 6,
+      "net": -1.9187,
+      "stress": -1.9787000000000001,
+      "days_with_fills": 6,
+      "best_day": 0.16919999999999993,
+      "ex_best_day": -2.1479,
+      "mean_daily_ci": [
+        -0.12249583333333337,
+        -0.02462333333333333
+      ],
+      "brier_conservative": 0.13633944628472638,
+      "brier_market": 0.11952941176470586
+    },
+    {
+      "month": "09",
+      "coin": "pooled",
+      "check": "print",
+      "scheduled": 360,
+      "listed": 352,
+      "binary_books": 352,
+      "both_brackets": 350,
+      "signals": 17,
+      "fills": 6,
+      "net": -1.8665,
+      "stress": -1.9265000000000003,
+      "days_with_fills": 6,
+      "best_day": 0.16919999999999993,
+      "ex_best_day": -2.0957,
+      "mean_daily_ci": [
+        -0.12073433333333335,
+        -0.022433333333333336
+      ],
+      "brier_conservative": 0.13633944628472638,
+      "brier_market": 0.11952941176470586
+    },
+    {
+      "month": "09",
+      "coin": "pooled",
+      "check": "quote",
+      "scheduled": 360,
+      "listed": 352,
+      "binary_books": 352,
+      "both_brackets": 350,
+      "signals": 17,
+      "fills": 6,
+      "net": -1.9187,
+      "stress": -1.9787000000000001,
+      "days_with_fills": 6,
+      "best_day": 0.16919999999999993,
+      "ex_best_day": -2.1479,
+      "mean_daily_ci": [
+        -0.12249583333333337,
+        -0.02462333333333333
+      ],
+      "brier_conservative": 0.13633944628472638,
+      "brier_market": 0.11952941176470586
+    },
+    {
+      "month": "10",
+      "coin": "BTC",
+      "check": "joint",
+      "scheduled": 600,
+      "listed": 592,
+      "binary_books": 592,
+      "both_brackets": 584,
+      "signals": 42,
+      "fills": 19,
+      "net": -3.0536000000000003,
+      "stress": -3.2436000000000007,
+      "days_with_fills": 12,
+      "best_day": 0.3142,
+      "ex_best_day": -3.5578000000000003,
+      "mean_daily_ci": [
+        -0.2684123,
+        -0.011496500000000184
+      ],
+      "brier_conservative": 0.2632060124679964,
+      "brier_market": 0.2477107142857142
+    },
+    {
+      "month": "10",
+      "coin": "BTC",
+      "check": "print",
+      "scheduled": 600,
+      "listed": 592,
+      "binary_books": 592,
+      "both_brackets": 584,
+      "signals": 42,
+      "fills": 19,
+      "net": -3.0342000000000002,
+      "stress": -3.2242000000000006,
+      "days_with_fills": 12,
+      "best_day": 0.32399999999999995,
+      "ex_best_day": -3.5482000000000005,
+      "mean_daily_ci": [
+        -0.2679851,
+        -0.010646900000000082
+      ],
+      "brier_conservative": 0.2632060124679964,
+      "brier_market": 0.2477107142857142
+    },
+    {
+      "month": "10",
+      "coin": "BTC",
+      "check": "quote",
+      "scheduled": 600,
+      "listed": 592,
+      "binary_books": 592,
+      "both_brackets": 584,
+      "signals": 42,
+      "fills": 19,
+      "net": -3.0536000000000003,
+      "stress": -3.2436000000000007,
+      "days_with_fills": 12,
+      "best_day": 0.3142,
+      "ex_best_day": -3.5578000000000003,
+      "mean_daily_ci": [
+        -0.2684123,
+        -0.011496500000000184
+      ],
+      "brier_conservative": 0.2632060124679964,
+      "brier_market": 0.2477107142857142
+    },
+    {
+      "month": "10",
+      "coin": "ETH",
+      "check": "joint",
+      "scheduled": 600,
+      "listed": 592,
+      "binary_books": 592,
+      "both_brackets": 573,
+      "signals": 52,
+      "fills": 21,
+      "net": -1.6599,
+      "stress": -1.8699,
+      "days_with_fills": 11,
+      "best_day": 0.7158,
+      "ex_best_day": -2.5856999999999997,
+      "mean_daily_ci": [
+        -0.2188236,
+        0.03357679999999998
+      ],
+      "brier_conservative": 0.2156433131180887,
+      "brier_market": 0.20414714423076924
+    },
+    {
+      "month": "10",
+      "coin": "ETH",
+      "check": "print",
+      "scheduled": 600,
+      "listed": 592,
+      "binary_books": 592,
+      "both_brackets": 573,
+      "signals": 52,
+      "fills": 22,
+      "net": -2.0364999999999998,
+      "stress": -2.2565,
+      "days_with_fills": 11,
+      "best_day": 0.5998,
+      "ex_best_day": -2.8563000000000005,
+      "mean_daily_ci": [
+        -0.2240027,
+        -0.001997000000000094
+      ],
+      "brier_conservative": 0.2156433131180887,
+      "brier_market": 0.20414714423076924
+    },
+    {
+      "month": "10",
+      "coin": "ETH",
+      "check": "quote",
+      "scheduled": 600,
+      "listed": 592,
+      "binary_books": 592,
+      "both_brackets": 573,
+      "signals": 52,
+      "fills": 23,
+      "net": -0.5543,
+      "stress": -0.7842999999999998,
+      "days_with_fills": 12,
+      "best_day": 1.1219999999999999,
+      "ex_best_day": -1.9062999999999999,
+      "mean_daily_ci": [
+        -0.16759000000000002,
+        0.0684770999999999
+      ],
+      "brier_conservative": 0.2156433131180887,
+      "brier_market": 0.20414714423076924
+    },
+    {
+      "month": "10",
+      "coin": "pooled",
+      "check": "joint",
+      "scheduled": 1200,
+      "listed": 1184,
+      "binary_books": 1184,
+      "both_brackets": 1157,
+      "signals": 94,
+      "fills": 40,
+      "net": -4.7135,
+      "stress": -5.1135,
+      "days_with_fills": 16,
+      "best_day": 0.5998,
+      "ex_best_day": -5.713299999999999,
+      "mean_daily_ci": [
+        -0.43956209999999996,
+        -0.03152330000000001
+      ],
+      "brier_conservative": 0.2368947319765581,
+      "brier_market": 0.22361171808510638
+    },
+    {
+      "month": "10",
+      "coin": "pooled",
+      "check": "print",
+      "scheduled": 1200,
+      "listed": 1184,
+      "binary_books": 1184,
+      "both_brackets": 1157,
+      "signals": 94,
+      "fills": 41,
+      "net": -5.0707,
+      "stress": -5.480700000000001,
+      "days_with_fills": 16,
+      "best_day": 0.5998,
+      "ex_best_day": -6.0805,
+      "mean_daily_ci": [
+        -0.45189989999999997,
+        -0.04792570000000027
+      ],
+      "brier_conservative": 0.2368947319765581,
+      "brier_market": 0.22361171808510638
+    },
+    {
+      "month": "10",
+      "coin": "pooled",
+      "check": "quote",
+      "scheduled": 1200,
+      "listed": 1184,
+      "binary_books": 1184,
+      "both_brackets": 1157,
+      "signals": 94,
+      "fills": 42,
+      "net": -3.6078999999999994,
+      "stress": -4.0279,
+      "days_with_fills": 16,
+      "best_day": 1.1219999999999999,
+      "ex_best_day": -5.149900000000001,
+      "mean_daily_ci": [
+        -0.3669746,
+        -0.016057400000000034
+      ],
+      "brier_conservative": 0.2368947319765581,
+      "brier_market": 0.22361171808510638
+    }
+  ],
+  "reverse": [
+    {
+      "start": "2026-11-02",
+      "coin": "BTC",
+      "check": "quote",
+      "comparable": 163,
+      "signals": 4,
+      "fills": 3,
+      "net": -0.6841999999999999,
+      "stress": -0.7142,
+      "ci": [
+        -0.15767142857142855,
+        0.0
+      ],
+      "brier": 0.12011858026486943,
+      "market_brier": 0.056924999999999996
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "BTC",
+      "check": "print",
+      "comparable": 163,
+      "signals": 4,
+      "fills": 3,
+      "net": -0.6841999999999999,
+      "stress": -0.7142,
+      "ci": [
+        -0.15767142857142855,
+        0.0
+      ],
+      "brier": 0.12011858026486943,
+      "market_brier": 0.056924999999999996
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "BTC",
+      "check": "joint",
+      "comparable": 163,
+      "signals": 4,
+      "fills": 3,
+      "net": -0.6841999999999999,
+      "stress": -0.7142,
+      "ci": [
+        -0.15767142857142855,
+        0.0
+      ],
+      "brier": 0.12011858026486943,
+      "market_brier": 0.056924999999999996
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "ETH",
+      "check": "quote",
+      "comparable": 163,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": null
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "ETH",
+      "check": "print",
+      "comparable": 163,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": null
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "ETH",
+      "check": "joint",
+      "comparable": 163,
+      "signals": 0,
+      "fills": 0,
+      "net": 0.0,
+      "stress": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "brier": null,
+      "market_brier": null
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "pooled",
+      "check": "quote",
+      "comparable": 326,
+      "signals": 4,
+      "fills": 3,
+      "net": -0.6841999999999999,
+      "stress": -0.7142,
+      "ci": [
+        -0.15767142857142855,
+        0.0
+      ],
+      "brier": 0.12011858026486943,
+      "market_brier": 0.056924999999999996
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "pooled",
+      "check": "print",
+      "comparable": 326,
+      "signals": 4,
+      "fills": 3,
+      "net": -0.6841999999999999,
+      "stress": -0.7142,
+      "ci": [
+        -0.15767142857142855,
+        0.0
+      ],
+      "brier": 0.12011858026486943,
+      "market_brier": 0.056924999999999996
+    },
+    {
+      "start": "2026-11-02",
+      "coin": "pooled",
+      "check": "joint",
+      "comparable": 326,
+      "signals": 4,
+      "fills": 3,
+      "net": -0.6841999999999999,
+      "stress": -0.7142,
+      "ci": [
+        -0.15767142857142855,
+        0.0
+      ],
+      "brier": 0.12011858026486943,
+      "market_brier": 0.056924999999999996
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "BTC",
+      "check": "quote",
+      "comparable": 417,
+      "signals": 4,
+      "fills": 1,
+      "net": -0.25279999999999997,
+      "stress": -0.2628,
+      "ci": [
+        -0.0438,
+        0.0
+      ],
+      "brier": 0.2981360911036182,
+      "market_brier": 0.32958750000000003
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "BTC",
+      "check": "print",
+      "comparable": 417,
+      "signals": 4,
+      "fills": 1,
+      "net": -0.24239999999999998,
+      "stress": -0.25239999999999996,
+      "ci": [
+        -0.04206666666666666,
+        0.0
+      ],
+      "brier": 0.2981360911036182,
+      "market_brier": 0.32958750000000003
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "BTC",
+      "check": "joint",
+      "comparable": 417,
+      "signals": 4,
+      "fills": 1,
+      "net": -0.25279999999999997,
+      "stress": -0.2628,
+      "ci": [
+        -0.0438,
+        0.0
+      ],
+      "brier": 0.2981360911036182,
+      "market_brier": 0.32958750000000003
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "ETH",
+      "check": "quote",
+      "comparable": 417,
+      "signals": 5,
+      "fills": 4,
+      "net": -0.8521000000000001,
+      "stress": -0.8921000000000001,
+      "ci": [
+        -0.1099611111111111,
+        -0.00938888888888889
+      ],
+      "brier": 0.1336759020593174,
+      "market_brier": 0.07500000000000002
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "ETH",
+      "check": "print",
+      "comparable": 417,
+      "signals": 5,
+      "fills": 1,
+      "net": -0.11689999999999999,
+      "stress": -0.12689999999999999,
+      "ci": [
+        -0.021149999999999995,
+        0.0
+      ],
+      "brier": 0.1336759020593174,
+      "market_brier": 0.07500000000000002
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "ETH",
+      "check": "joint",
+      "comparable": 417,
+      "signals": 5,
+      "fills": 1,
+      "net": -0.11689999999999999,
+      "stress": -0.12689999999999999,
+      "ci": [
+        -0.021149999999999995,
+        0.0
+      ],
+      "brier": 0.1336759020593174,
+      "market_brier": 0.07500000000000002
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "pooled",
+      "check": "quote",
+      "comparable": 834,
+      "signals": 9,
+      "fills": 5,
+      "net": -1.1049,
+      "stress": -1.1549,
+      "ci": [
+        -0.1198,
+        -0.01994444444444445
+      ],
+      "brier": 0.20676931941234,
+      "market_brier": 0.18815
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "pooled",
+      "check": "print",
+      "comparable": 834,
+      "signals": 9,
+      "fills": 2,
+      "net": -0.35929999999999995,
+      "stress": -0.37929999999999997,
+      "ci": [
+        -0.04919444444444444,
+        0.0
+      ],
+      "brier": 0.20676931941234,
+      "market_brier": 0.18815
+    },
+    {
+      "start": "2026-11-09",
+      "coin": "pooled",
+      "check": "joint",
+      "comparable": 834,
+      "signals": 9,
+      "fills": 2,
+      "net": -0.3697,
+      "stress": -0.38969999999999994,
+      "ci": [
+        -0.05085,
+        0.0
+      ],
+      "brier": 0.20676931941234,
+      "market_brier": 0.18815
+    }
+  ],
+  "metals": [
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 1062,
+      "signals": 337,
+      "fills": 183,
+      "net": 6.21,
+      "stress": 4.379999999999999,
+      "fees": 1.6340000000000001,
+      "ci": [
+        -0.5205996875,
+        0.7169137500000002
+      ],
+      "brier": 0.12240197255608629,
+      "market_brier": 0.12115386887947267
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "print",
+      "eligible": 1062,
+      "signals": 337,
+      "fills": 179,
+      "net": 6.421100000000001,
+      "stress": 4.6311,
+      "fees": 1.5869,
+      "ci": [
+        -0.47544234375000005,
+        0.6866743750000002
+      ],
+      "brier": 0.12240197255608629,
+      "market_brier": 0.12115386887947267
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 1062,
+      "signals": 337,
+      "fills": 177,
+      "net": 6.332100000000001,
+      "stress": 4.562099999999999,
+      "fees": 1.5759,
+      "ci": [
+        -0.43686328125,
+        0.65924984375
+      ],
+      "brier": 0.12240197255608629,
+      "market_brier": 0.12115386887947267
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 1018,
+      "signals": 320,
+      "fills": 176,
+      "net": 6.101100000000001,
+      "stress": 4.3411,
+      "fees": 1.5839,
+      "ci": [
+        -0.57910375,
+        0.7285814062500002
+      ],
+      "brier": 0.12367846337484821,
+      "market_brier": 0.12285246930255403
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 1018,
+      "signals": 320,
+      "fills": 172,
+      "net": 6.310900000000001,
+      "stress": 4.5908999999999995,
+      "fees": 1.5371,
+      "ci": [
+        -0.5287512500000001,
+        0.7051901562499999
+      ],
+      "brier": 0.12367846337484821,
+      "market_brier": 0.12285246930255403
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 1018,
+      "signals": 320,
+      "fills": 170,
+      "net": 6.233600000000001,
+      "stress": 4.5336,
+      "fees": 1.5254,
+      "ci": [
+        -0.4868418750000001,
+        0.6808932812499999
+      ],
+      "brier": 0.12367846337484821,
+      "market_brier": 0.12285246930255403
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "quote",
+      "eligible": 1018,
+      "signals": 347,
+      "fills": 186,
+      "net": 3.842999999999999,
+      "stress": 1.983,
+      "fees": 1.745,
+      "ci": [
+        -0.42746906250000005,
+        0.6106359375000002
+      ],
+      "brier": 0.12291650128123709,
+      "market_brier": 0.12285246930255403
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "print",
+      "eligible": 1018,
+      "signals": 347,
+      "fills": 182,
+      "net": 3.8420999999999994,
+      "stress": 2.022099999999999,
+      "fees": 1.6949,
+      "ci": [
+        -0.51563390625,
+        0.6575456249999999
+      ],
+      "brier": 0.12291650128123709,
+      "market_brier": 0.12285246930255403
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "joint",
+      "eligible": 1018,
+      "signals": 347,
+      "fills": 179,
+      "net": 3.9701000000000013,
+      "stress": 2.1800999999999995,
+      "fees": 1.6789,
+      "ci": [
+        -0.44948531250000007,
+        0.6390575000000001
+      ],
+      "brier": 0.12291650128123709,
+      "market_brier": 0.12285246930255403
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 1045,
+      "signals": 333,
+      "fills": 188,
+      "net": 0.5737999999999994,
+      "stress": -1.3062000000000014,
+      "fees": 1.4462,
+      "ci": [
+        -0.57080234375,
+        0.3613620312499999
+      ],
+      "brier": 0.12582068939540428,
+      "market_brier": 0.12332769736842104
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "print",
+      "eligible": 1045,
+      "signals": 333,
+      "fills": 116,
+      "net": -0.5450000000000004,
+      "stress": -1.7050000000000005,
+      "fees": 0.94,
+      "ci": [
+        -0.4623971875,
+        0.1860475
+      ],
+      "brier": 0.12582068939540428,
+      "market_brier": 0.12332769736842104
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 1045,
+      "signals": 333,
+      "fills": 112,
+      "net": -0.9227000000000007,
+      "stress": -2.0427000000000013,
+      "fees": 0.9337,
+      "ci": [
+        -0.4916578125,
+        0.1688517187499999
+      ],
+      "brier": 0.12582068939540428,
+      "market_brier": 0.12332769736842104
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 1018,
+      "signals": 320,
+      "fills": 180,
+      "net": -0.6354000000000006,
+      "stress": -2.4354000000000013,
+      "fees": 1.4024,
+      "ci": [
+        -0.6238167187500001,
+        0.2866662499999999
+      ],
+      "brier": 0.12465064885020824,
+      "market_brier": 0.12175796193516698
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 1018,
+      "signals": 320,
+      "fills": 111,
+      "net": -1.2312000000000007,
+      "stress": -2.3412000000000006,
+      "fees": 0.9211999999999999,
+      "ci": [
+        -0.47917921875,
+        0.13683640625000004
+      ],
+      "brier": 0.12465064885020824,
+      "market_brier": 0.12175796193516698
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 1018,
+      "signals": 320,
+      "fills": 107,
+      "net": -1.5248000000000008,
+      "stress": -2.5948000000000007,
+      "fees": 0.9108,
+      "ci": [
+        -0.5003621875,
+        0.11962656249999994
+      ],
+      "brier": 0.12465064885020824,
+      "market_brier": 0.12175796193516698
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "quote",
+      "eligible": 1018,
+      "signals": 304,
+      "fills": 171,
+      "net": -1.6484000000000005,
+      "stress": -3.3584000000000014,
+      "fees": 1.3254000000000001,
+      "ci": [
+        -0.5808165625,
+        0.2403570312500002
+      ],
+      "brier": 0.12425987418193267,
+      "market_brier": 0.12175796193516698
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "print",
+      "eligible": 1018,
+      "signals": 304,
+      "fills": 106,
+      "net": -1.7189999999999999,
+      "stress": -2.779000000000001,
+      "fees": 0.802,
+      "ci": [
+        -0.42449640625,
+        0.12179609375000003
+      ],
+      "brier": 0.12425987418193267,
+      "market_brier": 0.12175796193516698
+    },
+    {
+      "start": "2026-10-26",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "joint",
+      "eligible": 1018,
+      "signals": 304,
+      "fills": 104,
+      "net": -2.3048,
+      "stress": -3.3447999999999998,
+      "fees": 0.8078000000000001,
+      "ci": [
+        -0.45447218749999996,
+        0.08074515624999999
+      ],
+      "brier": 0.12425987418193267,
+      "market_brier": 0.12175796193516698
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 1043,
+      "signals": 336,
+      "fills": 200,
+      "net": -0.8897999999999997,
+      "stress": -2.889800000000001,
+      "fees": 1.7468000000000001,
+      "ci": [
+        -0.38406765625,
+        0.17349812499999998
+      ],
+      "brier": 0.1290572641010077,
+      "market_brier": 0.12808004650047938
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "print",
+      "eligible": 1043,
+      "signals": 336,
+      "fills": 202,
+      "net": -1.140600000000001,
+      "stress": -3.160600000000001,
+      "fees": 1.7795999999999998,
+      "ci": [
+        -0.5158176562500001,
+        0.18398796875000004
+      ],
+      "brier": 0.1290572641010077,
+      "market_brier": 0.12808004650047938
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 1043,
+      "signals": 336,
+      "fills": 195,
+      "net": -2.2906999999999997,
+      "stress": -4.2407,
+      "fees": 1.7127000000000001,
+      "ci": [
+        -0.5452571875000001,
+        0.1527207812500001
+      ],
+      "brier": 0.1290572641010077,
+      "market_brier": 0.12808004650047938
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 998,
+      "signals": 319,
+      "fills": 191,
+      "net": 1.759,
+      "stress": -0.15100000000000158,
+      "fees": 1.658,
+      "ci": [
+        -0.27367078125000005,
+        0.37463656250000005
+      ],
+      "brier": 0.1279742743179651,
+      "market_brier": 0.12731290531062123
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 998,
+      "signals": 319,
+      "fills": 193,
+      "net": 1.4975999999999992,
+      "stress": -0.43240000000000145,
+      "fees": 1.6914,
+      "ci": [
+        -0.38809687500000006,
+        0.35953546875
+      ],
+      "brier": 0.1279742743179651,
+      "market_brier": 0.12731290531062123
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 998,
+      "signals": 319,
+      "fills": 186,
+      "net": 0.3581000000000001,
+      "stress": -1.5019000000000011,
+      "fees": 1.6239000000000001,
+      "ci": [
+        -0.42429750000000005,
+        0.3349425
+      ],
+      "brier": 0.1279742743179651,
+      "market_brier": 0.12731290531062123
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "quote",
+      "eligible": 998,
+      "signals": 302,
+      "fills": 176,
+      "net": 3.4795,
+      "stress": 1.7194999999999994,
+      "fees": 1.5035,
+      "ci": [
+        -0.13080125000000004,
+        0.4141820312499999
+      ],
+      "brier": 0.1291916274097753,
+      "market_brier": 0.12731290531062123
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "print",
+      "eligible": 998,
+      "signals": 302,
+      "fills": 178,
+      "net": 3.053400000000001,
+      "stress": 1.2733999999999992,
+      "fees": 1.5286,
+      "ci": [
+        -0.2064903125,
+        0.3607579687499999
+      ],
+      "brier": 0.1291916274097753,
+      "market_brier": 0.12731290531062123
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "joint",
+      "eligible": 998,
+      "signals": 302,
+      "fills": 171,
+      "net": 2.4664,
+      "stress": 0.7563999999999986,
+      "fees": 1.4706000000000001,
+      "ci": [
+        -0.19040859375,
+        0.34838937499999995
+      ],
+      "brier": 0.1291916274097753,
+      "market_brier": 0.12731290531062123
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 1034,
+      "signals": 306,
+      "fills": 190,
+      "net": -5.601400000000001,
+      "stress": -7.5014,
+      "fees": 1.4243999999999999,
+      "ci": [
+        -0.75164953125,
+        -0.12228296874999997
+      ],
+      "brier": 0.13002220956447771,
+      "market_brier": 0.1277830674564797
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "print",
+      "eligible": 1034,
+      "signals": 306,
+      "fills": 145,
+      "net": -3.383400000000001,
+      "stress": -4.833400000000001,
+      "fees": 1.0724,
+      "ci": [
+        -0.56519359375,
+        -0.14625484375000003
+      ],
+      "brier": 0.13002220956447771,
+      "market_brier": 0.1277830674564797
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 1034,
+      "signals": 306,
+      "fills": 141,
+      "net": -4.667000000000001,
+      "stress": -6.077000000000001,
+      "fees": 1.08,
+      "ci": [
+        -0.6609014062500002,
+        -0.1956187500000001
+      ],
+      "brier": 0.13002220956447771,
+      "market_brier": 0.1277830674564797
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 998,
+      "signals": 288,
+      "fills": 176,
+      "net": -4.1429,
+      "stress": -5.902900000000002,
+      "fees": 1.3189,
+      "ci": [
+        -0.5960000000000001,
+        -0.04675437500000009
+      ],
+      "brier": 0.13141534210808606,
+      "market_brier": 0.12933424599198398
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 998,
+      "signals": 288,
+      "fills": 135,
+      "net": -2.4926,
+      "stress": -3.8426000000000005,
+      "fees": 0.9946000000000002,
+      "ci": [
+        -0.46663140625000005,
+        -0.11325734375000002
+      ],
+      "brier": 0.13141534210808606,
+      "market_brier": 0.12933424599198398
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 998,
+      "signals": 288,
+      "fills": 131,
+      "net": -3.7508,
+      "stress": -5.060800000000001,
+      "fees": 1.0008,
+      "ci": [
+        -0.550285,
+        -0.16279703125000006
+      ],
+      "brier": 0.13141534210808606,
+      "market_brier": 0.12933424599198398
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "quote",
+      "eligible": 998,
+      "signals": 269,
+      "fills": 157,
+      "net": -5.659300000000002,
+      "stress": -7.229300000000003,
+      "fees": 1.0783,
+      "ci": [
+        -1.000189375,
+        0.046657187500000086
+      ],
+      "brier": 0.1310705781779665,
+      "market_brier": 0.12933424599198398
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "print",
+      "eligible": 998,
+      "signals": 269,
+      "fills": 120,
+      "net": -6.232800000000001,
+      "stress": -7.432800000000001,
+      "fees": 0.8068,
+      "ci": [
+        -0.82354671875,
+        -0.22470390624999992
+      ],
+      "brier": 0.1310705781779665,
+      "market_brier": 0.12933424599198398
+    },
+    {
+      "start": "2026-11-11",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "joint",
+      "eligible": 998,
+      "signals": 269,
+      "fills": 116,
+      "net": -6.714500000000001,
+      "stress": -7.8745,
+      "fees": 0.8225,
+      "ci": [
+        -0.853298125,
+        -0.25083718750000006
+      ],
+      "brier": 0.1310705781779665,
+      "market_brier": 0.12933424599198398
+    }
+  ],
+  "earlier-metals": [
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 1341,
+      "signals": 588,
+      "fills": 312,
+      "net": -0.8772999999999997,
+      "stress": -3.997300000000001,
+      "fees": 2.8863000000000003,
+      "ci": [
+        -0.5262130000000002,
+        0.094964
+      ],
+      "brier": 0.13636867588479692,
+      "market_brier": 0.12698614168530944
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "print",
+      "eligible": 1341,
+      "signals": 588,
+      "fills": 298,
+      "net": -0.31439999999999957,
+      "stress": -3.2944000000000004,
+      "fees": 2.7694,
+      "ci": [
+        -0.510782,
+        0.18849400000000002
+      ],
+      "brier": 0.13636867588479692,
+      "market_brier": 0.12698614168530944
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 1341,
+      "signals": 588,
+      "fills": 289,
+      "net": -1.5228999999999995,
+      "stress": -4.412899999999999,
+      "fees": 2.6849,
+      "ci": [
+        -0.5414162500000002,
+        0.08494162500000019
+      ],
+      "brier": 0.13636867588479692,
+      "market_brier": 0.12698614168530944
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 1329,
+      "signals": 581,
+      "fills": 310,
+      "net": -1.0041999999999995,
+      "stress": -4.1042000000000005,
+      "fees": 2.8731999999999998,
+      "ci": [
+        -0.5424930000000001,
+        0.09529800000000019
+      ],
+      "brier": 0.13602333566603347,
+      "market_brier": 0.1266776407072987
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 1329,
+      "signals": 581,
+      "fills": 296,
+      "net": -0.47959999999999914,
+      "stress": -3.4395999999999995,
+      "fees": 2.7546,
+      "ci": [
+        -0.5261307500000001,
+        0.18784662500000004
+      ],
+      "brier": 0.13602333566603347,
+      "market_brier": 0.1266776407072987
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 1329,
+      "signals": 581,
+      "fills": 287,
+      "net": -1.6497999999999993,
+      "stress": -4.5198,
+      "fees": 2.6718,
+      "ci": [
+        -0.5536890000000001,
+        0.08586962500000002
+      ],
+      "brier": 0.13602333566603347,
+      "market_brier": 0.1266776407072987
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "quote",
+      "eligible": 1329,
+      "signals": 606,
+      "fills": 329,
+      "net": -4.5253,
+      "stress": -7.8153000000000015,
+      "fees": 3.0912999999999995,
+      "ci": [
+        -0.780734625,
+        -0.006015750000000053
+      ],
+      "brier": 0.13939289592652576,
+      "market_brier": 0.1266776407072987
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "print",
+      "eligible": 1329,
+      "signals": 606,
+      "fills": 315,
+      "net": -4.357800000000001,
+      "stress": -7.507800000000001,
+      "fees": 2.9458,
+      "ci": [
+        -0.712823875,
+        -0.011620374999999973
+      ],
+      "brier": 0.13939289592652576,
+      "market_brier": 0.1266776407072987
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "joint",
+      "eligible": 1329,
+      "signals": 606,
+      "fills": 306,
+      "net": -4.5418,
+      "stress": -7.601800000000001,
+      "fees": 2.8848000000000003,
+      "ci": [
+        -0.7214565000000002,
+        0.01866837499999998
+      ],
+      "brier": 0.13939289592652576,
+      "market_brier": 0.1266776407072987
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 1242,
+      "signals": 433,
+      "fills": 220,
+      "net": 0.0030000000000005578,
+      "stress": -2.1969999999999996,
+      "fees": 1.971,
+      "ci": [
+        -0.7921367500000003,
+        0.5022486250000003
+      ],
+      "brier": 0.13314703847815787,
+      "market_brier": 0.1297333597020934
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "print",
+      "eligible": 1242,
+      "signals": 433,
+      "fills": 119,
+      "net": 5.4985,
+      "stress": 4.308499999999999,
+      "fees": 1.0705,
+      "ci": [
+        -0.308221875,
+        0.5944308750000001
+      ],
+      "brier": 0.13314703847815787,
+      "market_brier": 0.1297333597020934
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 1242,
+      "signals": 433,
+      "fills": 113,
+      "net": 4.4436,
+      "stress": 3.3135999999999988,
+      "fees": 1.0424,
+      "ci": [
+        -0.37580525,
+        0.5445621250000002
+      ],
+      "brier": 0.13314703847815787,
+      "market_brier": 0.1297333597020934
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 1235,
+      "signals": 428,
+      "fills": 218,
+      "net": -0.6070000000000004,
+      "stress": -2.7869999999999995,
+      "fees": 1.9530000000000003,
+      "ci": [
+        -0.83714975,
+        0.48444037500000003
+      ],
+      "brier": 0.13335210546169715,
+      "market_brier": 0.12981359797570852
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 1235,
+      "signals": 428,
+      "fills": 118,
+      "net": 5.5327,
+      "stress": 4.3527000000000005,
+      "fees": 1.0683,
+      "ci": [
+        -0.30385712499999995,
+        0.5945772500000006
+      ],
+      "brier": 0.13335210546169715,
+      "market_brier": 0.12981359797570852
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 1235,
+      "signals": 428,
+      "fills": 112,
+      "net": 4.4778,
+      "stress": 3.3577999999999997,
+      "fees": 1.0402,
+      "ci": [
+        -0.375122125,
+        0.5490117500000002
+      ],
+      "brier": 0.13335210546169715,
+      "market_brier": 0.12981359797570852
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "quote",
+      "eligible": 1235,
+      "signals": 397,
+      "fills": 209,
+      "net": -5.941099999999999,
+      "stress": -8.0311,
+      "fees": 1.7191,
+      "ci": [
+        -1.0551297499999999,
+        0.10248900000000014
+      ],
+      "brier": 0.13354733486645087,
+      "market_brier": 0.12981359797570852
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "print",
+      "eligible": 1235,
+      "signals": 397,
+      "fills": 121,
+      "net": -0.680800000000001,
+      "stress": -1.8907999999999996,
+      "fees": 0.9988000000000001,
+      "ci": [
+        -0.45646087500000004,
+        0.32862624999999995
+      ],
+      "brier": 0.13354733486645087,
+      "market_brier": 0.12981359797570852
+    },
+    {
+      "start": "2026-09-11",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "joint",
+      "eligible": 1235,
+      "signals": 397,
+      "fills": 115,
+      "net": -1.6682000000000001,
+      "stress": -2.8181999999999996,
+      "fees": 0.9722000000000002,
+      "ci": [
+        -0.506353125,
+        0.2768793750000001
+      ],
+      "brier": 0.13354733486645087,
+      "market_brier": 0.12981359797570852
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 608,
+      "signals": 246,
+      "fills": 118,
+      "net": -2.5839999999999996,
+      "stress": -3.764000000000001,
+      "fees": 1.2069999999999999,
+      "ci": [
+        -1.132563181818182,
+        0.4236818181818181
+      ],
+      "brier": 0.12467597963411564,
+      "market_brier": 0.12476580222039474
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "print",
+      "eligible": 608,
+      "signals": 246,
+      "fills": 114,
+      "net": -2.5424999999999995,
+      "stress": -3.6825,
+      "fees": 1.1505,
+      "ci": [
+        -1.1518636363636363,
+        0.5220245454545454
+      ],
+      "brier": 0.12467597963411564,
+      "market_brier": 0.12476580222039474
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 608,
+      "signals": 246,
+      "fills": 112,
+      "net": -3.1395,
+      "stress": -4.2595,
+      "fees": 1.1355,
+      "ci": [
+        -1.1809909090909092,
+        0.4196454545454545
+      ],
+      "brier": 0.12467597963411564,
+      "market_brier": 0.12476580222039474
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 584,
+      "signals": 231,
+      "fills": 112,
+      "net": -4.4918,
+      "stress": -5.611800000000001,
+      "fees": 1.1358000000000001,
+      "ci": [
+        -1.2006440909090907,
+        0.07517272727272727
+      ],
+      "brier": 0.1276595863822119,
+      "market_brier": 0.12626312928082192
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 584,
+      "signals": 231,
+      "fills": 108,
+      "net": -4.450299999999999,
+      "stress": -5.530299999999999,
+      "fees": 1.0793,
+      "ci": [
+        -1.2208636363636365,
+        0.18395454545454537
+      ],
+      "brier": 0.1276595863822119,
+      "market_brier": 0.12626312928082192
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 584,
+      "signals": 231,
+      "fills": 106,
+      "net": -5.047299999999999,
+      "stress": -6.1073,
+      "fees": 1.0643,
+      "ci": [
+        -1.2595545454545454,
+        0.09917022727272734
+      ],
+      "brier": 0.1276595863822119,
+      "market_brier": 0.12626312928082192
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "quote",
+      "eligible": 584,
+      "signals": 247,
+      "fills": 137,
+      "net": -10.486,
+      "stress": -11.856,
+      "fees": 1.359,
+      "ci": [
+        -1.8970622727272726,
+        -0.38487272727272737
+      ],
+      "brier": 0.1316277728634293,
+      "market_brier": 0.12626312928082192
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "print",
+      "eligible": 584,
+      "signals": 247,
+      "fills": 133,
+      "net": -11.6246,
+      "stress": -12.9546,
+      "fees": 1.2886,
+      "ci": [
+        -2.000963636363636,
+        -0.4606184090909083
+      ],
+      "brier": 0.1316277728634293,
+      "market_brier": 0.12626312928082192
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "GOLD",
+      "model": "four",
+      "check": "joint",
+      "eligible": 584,
+      "signals": 247,
+      "fills": 128,
+      "net": -11.747699999999998,
+      "stress": -13.0277,
+      "fees": 1.2597,
+      "ci": [
+        -2.0178363636363637,
+        -0.4615727272727273
+      ],
+      "brier": 0.1316277728634293,
+      "market_brier": 0.12626312928082192
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "quote",
+      "eligible": 589,
+      "signals": 196,
+      "fills": 118,
+      "net": 6.2197000000000005,
+      "stress": 5.0397,
+      "fees": 1.0633,
+      "ci": [
+        -0.03581340909090919,
+        1.015390909090909
+      ],
+      "brier": 0.12637072529660165,
+      "market_brier": 0.125624201188455
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "print",
+      "eligible": 589,
+      "signals": 196,
+      "fills": 70,
+      "net": 8.8037,
+      "stress": 8.1037,
+      "fees": 0.6863,
+      "ci": [
+        0.3555463636363636,
+        1.2375568181818182
+      ],
+      "brier": 0.12637072529660165,
+      "market_brier": 0.125624201188455
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "latest",
+      "check": "joint",
+      "eligible": 589,
+      "signals": 196,
+      "fills": 70,
+      "net": 8.2973,
+      "stress": 7.5973,
+      "fees": 0.6977,
+      "ci": [
+        0.31025454545454545,
+        1.1749454545454547
+      ],
+      "brier": 0.12637072529660165,
+      "market_brier": 0.125624201188455
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "quote",
+      "eligible": 579,
+      "signals": 190,
+      "fills": 115,
+      "net": 6.6274,
+      "stress": 5.477399999999999,
+      "fees": 1.0406000000000002,
+      "ci": [
+        0.023418409090908972,
+        1.0325318181818182
+      ],
+      "brier": 0.12755554863838423,
+      "market_brier": 0.12673936183074266
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "print",
+      "eligible": 579,
+      "signals": 190,
+      "fills": 70,
+      "net": 8.8037,
+      "stress": 8.1037,
+      "fees": 0.6862999999999999,
+      "ci": [
+        0.3555463636363636,
+        1.2375568181818182
+      ],
+      "brier": 0.12755554863838423,
+      "market_brier": 0.12673936183074266
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "latest-common",
+      "check": "joint",
+      "eligible": 579,
+      "signals": 190,
+      "fills": 70,
+      "net": 8.2973,
+      "stress": 7.597299999999999,
+      "fees": 0.6977,
+      "ci": [
+        0.31025454545454545,
+        1.1749454545454547
+      ],
+      "brier": 0.12755554863838423,
+      "market_brier": 0.12673936183074266
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "quote",
+      "eligible": 579,
+      "signals": 194,
+      "fills": 123,
+      "net": 7.022600000000001,
+      "stress": 5.7926,
+      "fees": 1.1724,
+      "ci": [
+        0.1789090909090909,
+        0.9359090909090909
+      ],
+      "brier": 0.12722424828286713,
+      "market_brier": 0.12673936183074266
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "print",
+      "eligible": 579,
+      "signals": 194,
+      "fills": 72,
+      "net": 6.775500000000001,
+      "stress": 6.0555,
+      "fees": 0.7465,
+      "ci": [
+        0.08334840909090926,
+        1.1974181818181817
+      ],
+      "brier": 0.12722424828286713,
+      "market_brier": 0.12673936183074266
+    },
+    {
+      "start": "2026-10-01",
+      "coin": "SILVER",
+      "model": "four",
+      "check": "joint",
+      "eligible": 579,
+      "signals": 194,
+      "fills": 71,
+      "net": 5.8659,
+      "stress": 5.155900000000001,
+      "fees": 0.7441,
+      "ci": [
+        -0.053145454545454524,
+        1.128610909090909
+      ],
+      "brier": 0.12722424828286713,
+      "market_brier": 0.12673936183074266
+    }
+  ],
+  "portability/transfer": [
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -176.12225673286645,
+      "stress": -196.17266013286644,
+      "funding": 29.51571142713358,
+      "fees": 48.120968160000004,
+      "top": "AXS",
+      "ex_top": -221.7803958557945,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -6.125500248549897,
+        -1.06411263982686
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -158.19012006663115,
+      "stress": -178.42305171663114,
+      "funding": 29.609815893368868,
+      "fees": 48.559035959999996,
+      "top": "AXS",
+      "ex_top": -214.83475953390982,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.536441172908121,
+        -0.8485820910931583
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -268.9623689126584,
+      "stress": -289.1335684126584,
+      "funding": 18.577109887341557,
+      "fees": 48.4108788,
+      "top": "SAND",
+      "ex_top": -316.5637487767782,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -8.025487330533455,
+        -2.5075562646996024
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -238.56528749440182,
+      "stress": -258.7959940444018,
+      "funding": 18.6673082255981,
+      "fees": 48.55369571999999,
+      "top": "SAND",
+      "ex_top": -288.6401797185216,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -7.412837350642157,
+        -1.7717399580343105
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -38.390834672164495,
+      "stress": -58.25610732216449,
+      "funding": 1.0023196878354126,
+      "fees": 47.67665436,
+      "top": "FIL",
+      "ex_top": -97.57615215258596,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.3184898896533275,
+        1.9676060945391967
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 10.953864981908183,
+      "stress": -9.157043518091854,
+      "funding": 0.6078453819081719,
+      "fees": 48.266180399999996,
+      "top": "XTZ",
+      "ex_top": -58.159470397392994,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.249078728171119,
+        2.769790276272089
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -137.90370761390005,
+      "stress": -157.95023091390004,
+      "funding": -0.54765169390003,
+      "fees": 48.11165592,
+      "top": "AVAX",
+      "ex_top": -222.29415054265854,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.974665861592648,
+        1.0158129226195902
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2023,
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -107.48622578190813,
+      "stress": -127.59713428190813,
+      "funding": -0.6078453819081719,
+      "fees": 48.266180399999996,
+      "top": "AVAX",
+      "ex_top": -196.4528478106666,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.404601731861659,
+        1.6097884617665623
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": -59.790399581565595,
+      "stress": -79.90741880656562,
+      "funding": 26.800936558434458,
+      "fees": 48.280846139999994,
+      "top": "ATOM",
+      "ex_top": -124.08809884638129,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.204500084392066,
+        1.554076412922976
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": -17.445962164707666,
+      "stress": -37.63267666470766,
+      "funding": 26.902192635292394,
+      "fees": 48.4481148,
+      "top": "ATOM",
+      "ex_top": -85.22579610452335,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.433205470506424,
+        2.4206975933089785
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": -168.980793827147,
+      "stress": -189.13681198714698,
+      "funding": 13.303469756853001,
+      "fees": 48.374443584000005,
+      "top": "EOS",
+      "ex_top": -250.10907933452478,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -6.455103153218919,
+        -0.6610229100296783
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": -125.4414106022345,
+      "stress": -145.65893919223453,
+      "funding": 13.410878013765487,
+      "fees": 48.522068616,
+      "top": "EOS",
+      "ex_top": -209.92393310161125,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.586719668967597,
+        0.12972018033535837
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": 156.332652433651,
+      "stress": 136.65450251865096,
+      "funding": 0.2756822296508652,
+      "fees": 47.227559795999994,
+      "top": "ICP",
+      "ex_top": 0.7459221796108864,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -0.8990748701342051,
+        6.029222374497307
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": 196.63035124975852,
+      "stress": 176.78930849475856,
+      "funding": 0.12070386175856695,
+      "fees": 47.618502612,
+      "top": "ICP",
+      "ex_top": 32.86620115571861,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -0.20685290868162426,
+        6.817459826184523
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": -332.86927152166567,
+      "stress": -352.70540315166573,
+      "funding": -0.19137560966555656,
+      "fees": 47.60671591199999,
+      "top": "ETC",
+      "ex_top": -400.98151060444945,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -10.231994310404117,
+        -3.027882177343816
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2024,
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 53,
+      "active_weeks": 53,
+      "net": -289.0233824160905,
+      "stress": -308.92124897109045,
+      "funding": -0.07515268409049858,
+      "fees": 47.75487973199999,
+      "top": "ETC",
+      "ex_top": -361.43168152387426,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -9.323720100959823,
+        -2.270402169177311
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": -41.14936725004143,
+      "stress": -60.534576835041435,
+      "funding": 35.87542575395844,
+      "fees": 46.524503003999996,
+      "top": "ICP",
+      "ex_top": -102.05073063800178,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.056536455403678,
+        2.2313291425918487
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": 18.51430161690728,
+      "stress": -0.9894046780926855,
+      "funding": 36.97802672490726,
+      "fees": 46.80889510799999,
+      "top": "ICP",
+      "ex_top": -46.091835181053064,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.7314433954802535,
+        3.310648381509941
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": -50.21168622690571,
+      "stress": -69.50989555190574,
+      "funding": 25.73380615309413,
+      "fees": 46.31570237999999,
+      "top": "MANA",
+      "ex_top": -148.36365218864682,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.183127507632255,
+        1.2367196740808382
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": 6.779648563275245,
+      "stress": -12.79395951672473,
+      "funding": 27.075967955275235,
+      "fees": 46.976659391999995,
+      "top": "MANA",
+      "ex_top": -95.22605261421973,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.953588083363858,
+        2.229121824054262
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": -119.29270332137312,
+      "stress": -138.6600796413731,
+      "funding": 0.6205998466269018,
+      "fees": 46.481703167999996,
+      "top": "DOT",
+      "ex_top": -216.68994015860596,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -6.33510227868957,
+        0.692117031042861
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": -73.07298496910668,
+      "stress": -92.47977160410669,
+      "funding": 0.5842929548933329,
+      "fees": 46.576287924,
+      "top": "DOT",
+      "ex_top": -173.3343848213396,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.479573061134459,
+        1.6016406610807175
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": -35.19292394090974,
+      "stress": -54.28155642090974,
+      "funding": -1.6495859889098643,
+      "fees": 45.81271795199999,
+      "top": "MANA",
+      "ex_top": -132.66012121522513,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.601855226001885,
+        2.776490282976247
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": 2025,
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 51,
+      "active_weeks": 51,
+      "net": -11.141526396935816,
+      "stress": -30.478832031935795,
+      "funding": -1.6229828729358293,
+      "fees": 46.409533524,
+      "top": "MANA",
+      "ex_top": -111.44354797781071,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.085909904701151,
+        3.234192112533616
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -277.0620235644734,
+      "stress": -336.6146557744735,
+      "funding": 92.19207373952648,
+      "fees": 142.926317304,
+      "top": "EOS",
+      "ex_top": -375.79113418377796,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.074789196618616,
+        -0.49200117977162094
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -157.12178061443163,
+      "stress": -217.0451330594316,
+      "funding": 93.49003525356852,
+      "fees": 143.816045868,
+      "top": "EOS",
+      "ex_top": -274.72970678262874,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.2106187264056185,
+        0.28590020808403516
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -488.15484896671114,
+      "stress": -547.7802759517111,
+      "funding": 57.61438579728869,
+      "fees": 143.101024764,
+      "top": "SAND",
+      "ex_top": -604.8859197014723,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.333027255951579,
+        -1.8671914385366857
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -357.2270495333611,
+      "stress": -417.24889275336096,
+      "funding": 59.154154194638835,
+      "fees": 144.05242372799998,
+      "top": "SAND",
+      "ex_top": -483.08627450699237,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.447986023092109,
+        -0.9821063896969952
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -1.3508855598866134,
+      "stress": -60.2616844448866,
+      "funding": 1.8986017641131796,
+      "fees": 141.385917324,
+      "top": "FIL",
+      "ex_top": -217.1692700977738,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.6956514939013916,
+        1.4920857945516548
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": 134.51123126256002,
+      "stress": 75.15249337256003,
+      "funding": 1.3128421985600705,
+      "fees": 142.460970936,
+      "top": "FIL",
+      "ex_top": -96.26074468032706,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -1.7934400477281125,
+        2.342368755388584
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -505.9659030764755,
+      "stress": -564.9371904864755,
+      "funding": -2.388613292475447,
+      "fees": 141.53108978400002,
+      "top": "MANA",
+      "ex_top": -641.9701624021449,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.549173028279775,
+        -1.3012230095033679
+      ]
+    },
+    {
+      "weekday": "Monday",
+      "year": "all",
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -407.65113459493443,
+      "stress": -466.99721528493444,
+      "funding": -2.3059809389344985,
+      "fees": 142.43059365599999,
+      "top": "MANA",
+      "ex_top": -551.6187238643633,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.877666415349709,
+        -0.6892358177155359
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -142.30602244823336,
+      "stress": -162.38147439823342,
+      "funding": 31.09176223176666,
+      "fees": 48.18108468,
+      "top": "AXS",
+      "ex_top": -176.28959898291617,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -6.002975047822837,
+        0.014659859161452597
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -110.93683819495944,
+      "stress": -131.1274322449594,
+      "funding": 31.32968752504059,
+      "fees": 48.457425719999996,
+      "top": "AXS",
+      "ex_top": -152.6131658296422,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.432492206258863,
+        0.6331725516839771
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -255.36097852464698,
+      "stress": -275.440126624647,
+      "funding": 19.325976915352953,
+      "fees": 48.18995543999999,
+      "top": "SAND",
+      "ex_top": -299.04300761365363,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -7.196948991245929,
+        -1.8173069308399366
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -228.46942761655944,
+      "stress": -248.70572161655946,
+      "funding": 19.676877983440562,
+      "fees": 48.56710559999999,
+      "top": "SAND",
+      "ex_top": -274.33265629556615,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -6.6654291054040495,
+        -1.3695191246437033
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -10.47664232788339,
+      "stress": -30.55574552788339,
+      "funding": -0.14139464788347622,
+      "fees": 48.18984768,
+      "top": "FIL",
+      "ex_top": -112.17845936241234,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.9818377578409194,
+        2.4272627259095154
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 30.413560502680753,
+      "stress": 10.265885152680738,
+      "funding": -0.21971865731926954,
+      "fees": 48.354420839999996,
+      "top": "FIL",
+      "ex_top": -74.05497148184818,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.2167097585621875,
+        3.2055693774498795
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -160.40718722666156,
+      "stress": -180.5158079766615,
+      "funding": 0.10960257333845558,
+      "fees": 48.260689799999994,
+      "top": "AVAX",
+      "ex_top": -261.089230135285,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -6.48146490682967,
+        -0.09304859115386316
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2023,
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -127.12240218268073,
+      "stress": -147.27007753268074,
+      "funding": 0.21971865731926954,
+      "fees": 48.354420839999996,
+      "top": "AVAX",
+      "ex_top": -231.4837946913043,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.857119329552215,
+        0.5834316165594953
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -24.006782069724565,
+      "stress": -43.62893405972467,
+      "funding": 26.815162706275245,
+      "fees": 47.093164775999995,
+      "top": "EOS",
+      "ex_top": -95.33482441985424,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.454186850106538,
+        1.7518959472452231
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 22.40362501232036,
+      "stress": 2.684470122320292,
+      "funding": 26.866236748320155,
+      "fees": 47.325971736,
+      "top": "EOS",
+      "ex_top": -52.85980313780932,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.54816936036241,
+        2.655778211503328
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -181.6655996944462,
+      "stress": -201.2759090744462,
+      "funding": 12.604862817553796,
+      "fees": 47.064742511999995,
+      "top": "ATOM",
+      "ex_top": -265.9232971959539,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -7.743747073033389,
+        0.2381257203404565
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -144.8975371930415,
+      "stress": -164.7091242730415,
+      "funding": 12.580391798958527,
+      "fees": 47.547808992,
+      "top": "ATOM",
+      "ex_top": -232.2911651945492,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -7.002672223130673,
+        0.9134106553391981
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 55.52223753260465,
+      "stress": 35.93714127760466,
+      "funding": 1.8165785446045946,
+      "fees": 47.00423101199999,
+      "top": "ICP",
+      "ex_top": -92.37781936810987,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.534934289043233,
+        4.74081409225935
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 104.71639695134802,
+      "stress": 85.03002618134796,
+      "funding": 1.7677467993479459,
+      "fees": 47.247289847999994,
+      "top": "ICP",
+      "ex_top": -53.827736364366416,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.402289671259396,
+        5.617558533477949
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -245.7203973295859,
+      "stress": -265.28317516958595,
+      "funding": -1.7796305135860386,
+      "fees": 46.950666815999995,
+      "top": "ALGO",
+      "ex_top": -370.3408089252176,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -8.960419742488419,
+        -1.2221017757898445
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2024,
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -199.18241040146876,
+      "stress": -218.8822706714688,
+      "funding": -1.7918057534687595,
+      "fees": 47.279664647999994,
+      "top": "ALGO",
+      "ex_top": -331.1154255985516,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -8.170112312228179,
+        -0.19973865701125382
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 108.3457946155657,
+      "stress": 88.88494120056572,
+      "funding": 38.02151281156566,
+      "fees": 46.706048196,
+      "top": "SAND",
+      "ex_top": 30.781213929597826,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -0.9326424821834502,
+        4.3215173601898895
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 153.01856519467108,
+      "stress": 133.09334323467107,
+      "funding": 39.48199789867101,
+      "fees": 47.820532703999994,
+      "top": "SAND",
+      "ex_top": 71.655109070858,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        0.24371642091444568,
+        4.891219819146666
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 64.91317394188877,
+      "stress": 45.48256804188884,
+      "funding": 28.9297281018888,
+      "fees": 46.63345416,
+      "top": "MANA",
+      "ex_top": -57.19476969056336,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -1.4019841212791584,
+        3.202647082831964
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 101.77040374421006,
+      "stress": 81.87874490921004,
+      "funding": 30.501594948209988,
+      "fees": 47.739981203999996,
+      "top": "MANA",
+      "ex_top": -24.189108790632588,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -0.3881307582286237,
+        3.5982313458534954
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -16.742029985018448,
+      "stress": -36.15322124001845,
+      "funding": 1.846659026981516,
+      "fees": 46.586859012,
+      "top": "ETC",
+      "ex_top": -80.21538346720382,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.7833745850796885,
+        1.4557842386809656
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": 12.567032459737604,
+      "stress": -7.176153900262378,
+      "funding": 2.0384997237376026,
+      "fees": 47.383647264,
+      "top": "ETC",
+      "ex_top": -53.809171627447796,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.313510647891549,
+        2.036742223362795
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -154.17091191383238,
+      "stress": -173.82458318383237,
+      "funding": -1.1993208658323682,
+      "fees": 47.168811048,
+      "top": "AXS",
+      "ex_top": -215.64194953800225,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.780246852398743,
+        -1.1139454916568878
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": 2025,
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 52,
+      "active_weeks": 52,
+      "net": -100.4905277364191,
+      "stress": -120.19542859641913,
+      "funding": -0.22558567241909433,
+      "fees": 47.291762064,
+      "top": "AXS",
+      "ex_top": -165.9960346505889,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.695715764222378,
+        -0.10574517314448996
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "carry",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -57.96700990239222,
+      "stress": -117.12546725739224,
+      "funding": 95.92843774960757,
+      "fees": 141.980297652,
+      "top": "XTZ",
+      "ex_top": -167.52526176495923,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.5356797240740807,
+        0.8856079912451441
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "carry",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": 64.485352012032,
+      "stress": 4.650381112031937,
+      "funding": 97.67792217203177,
+      "fees": 143.60393016,
+      "top": "XTZ",
+      "ex_top": -56.67673987745053,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -1.7124759045316706,
+        1.618375817950622
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "combined",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -372.1134042772043,
+      "stress": -431.2334676572044,
+      "funding": 60.86056783479555,
+      "fees": 141.888152112,
+      "top": "MANA",
+      "ex_top": -528.4478165892025,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.670405301337435,
+        -0.8477994279008738
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "combined",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -271.5965610653908,
+      "stress": -331.53610098039076,
+      "funding": 62.75886473060908,
+      "fees": 143.854895796,
+      "top": "MANA",
+      "ex_top": -438.14991689597537,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -3.989221330103871,
+        -0.23138300838354808
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "inverse",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": 28.303565219702833,
+      "stress": -30.77182549029714,
+      "funding": 3.5218429237026365,
+      "fees": 141.780937704,
+      "top": "XTZ",
+      "ex_top": -128.66801380603553,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -2.187491101615666,
+        1.5510279051659166
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "inverse",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": 147.69698991376637,
+      "stress": 88.11975743376632,
+      "funding": 3.5865278657662802,
+      "fees": 142.985357952,
+      "top": "XTZ",
+      "ex_top": -11.658610984850199,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -1.3896010022589733,
+        2.30931362705746
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "momentum",
+      "check": "adverse",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -560.29849647008,
+      "stress": -619.6235663300799,
+      "funding": -2.8693488060799495,
+      "fees": 142.380167664,
+      "top": "ALGO",
+      "ex_top": -721.3810202724907,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -5.751882064760839,
+        -2.0497228614389504
+      ]
+    },
+    {
+      "weekday": "Wednesday",
+      "year": "all",
+      "strategy": "momentum",
+      "check": "open",
+      "weeks": 156,
+      "active_weeks": 156,
+      "net": -426.79534032056864,
+      "stress": -486.3477768005686,
+      "funding": -1.7976727685685858,
+      "fees": 142.925847552,
+      "top": "ALGO",
+      "ex_top": -605.8921020018594,
+      "unpriced": 0,
+      "funding_gaps": 0,
+      "ci": [
+        -4.895956403781483,
+        -1.2002616234058807
+      ]
+    }
+  ],
+  "race-baskets": [
+    {
+      "start": "2026-10-01",
+      "end": "2026-11-08",
+      "events": 3696,
+      "events_with_books": 3696,
+      "decision_books": 39613,
+      "signals": 2,
+      "best_indicated_stressed_margin": 0.11720000000000008,
+      "submitted_legs": 10,
+      "filled_legs": 0,
+      "complete": 0,
+      "partial": 0,
+      "net": 0.0,
+      "stress": 0.0
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-26",
+      "events": 1704,
+      "events_with_books": 1704,
+      "decision_books": 16296,
+      "signals": 2,
+      "best_indicated_stressed_margin": 0.0484,
+      "submitted_legs": 8,
+      "filled_legs": 0,
+      "complete": 0,
+      "partial": 0,
+      "net": 0.0,
+      "stress": 0.0
+    }
+  ],
+  "quarterly-carry": [
+    {
+      "venue": "Binance",
+      "period": "2023-25",
+      "strategy": "always",
+      "eligible_asset_quarters": 24,
+      "targeted": 24,
+      "paired": 24,
+      "incomplete": 0,
+      "after_fees": 461.9775177789244,
+      "stress": 56.18224846892434,
+      "funding": 614.4453143949233,
+      "capital_charge": 354.60076512,
+      "positive_quarters": 5,
+      "active_quarters": 12,
+      "all_priced_stress": 56.18224846892434,
+      "unpriced": 0,
+      "residual_spot_units": 0.0,
+      "residual_perp_units": 0.0,
+      "collateral_below_5pct": 9
+    },
+    {
+      "venue": "Binance",
+      "period": "2023-25",
+      "strategy": "gate",
+      "eligible_asset_quarters": 24,
+      "targeted": 8,
+      "paired": 8,
+      "incomplete": 0,
+      "after_fees": 194.30033769922227,
+      "stress": 60.96542093661952,
+      "funding": 244.98336632922252,
+      "capital_charge": 117.36687785260273,
+      "positive_quarters": 2,
+      "active_quarters": 4,
+      "all_priced_stress": 60.96542093661952,
+      "unpriced": 0,
+      "residual_spot_units": 0.0,
+      "residual_perp_units": 0.0,
+      "collateral_below_5pct": 2
+    },
+    {
+      "venue": "Binance",
+      "period": "2026",
+      "strategy": "always",
+      "eligible_asset_quarters": 6,
+      "targeted": 6,
+      "paired": 6,
+      "incomplete": 0,
+      "after_fees": 11.315166586046423,
+      "stress": -89.20245974011796,
+      "funding": 46.34483983804655,
+      "capital_charge": 88.4647353961644,
+      "positive_quarters": 0,
+      "active_quarters": 3,
+      "all_priced_stress": -89.20245974011796,
+      "unpriced": 0,
+      "residual_spot_units": 0.0,
+      "residual_perp_units": 0.0,
+      "collateral_below_5pct": 2
+    },
+    {
+      "venue": "Binance",
+      "period": "2026",
+      "strategy": "gate",
+      "eligible_asset_quarters": 6,
+      "targeted": 0,
+      "paired": 0,
+      "incomplete": 0,
+      "after_fees": 0.0,
+      "stress": 0.0,
+      "funding": 0.0,
+      "capital_charge": 0.0,
+      "positive_quarters": 0,
+      "active_quarters": 0,
+      "all_priced_stress": 0.0,
+      "unpriced": 0,
+      "residual_spot_units": 0.0,
+      "residual_perp_units": 0.0,
+      "collateral_below_5pct": 0
+    },
+    {
+      "venue": "Kalshi",
+      "period": "2026",
+      "strategy": "always",
+      "eligible_asset_quarters": 2,
+      "targeted": 2,
+      "paired": 2,
+      "incomplete": 0,
+      "after_fees": -14.587624857011676,
+      "stress": -49.876703379271945,
+      "funding": 24.984343602988098,
+      "capital_charge": 30.172598117260275,
+      "positive_quarters": 0,
+      "active_quarters": 1,
+      "all_priced_stress": -49.876703379271945,
+      "unpriced": 0,
+      "residual_spot_units": 0.0,
+      "residual_perp_units": 0.0,
+      "collateral_below_5pct": null
+    },
+    {
+      "venue": "Kalshi",
+      "period": "2026",
+      "strategy": "gate",
+      "eligible_asset_quarters": 2,
+      "targeted": 0,
+      "paired": 0,
+      "incomplete": 0,
+      "after_fees": 0.0,
+      "stress": 0.0,
+      "funding": 0.0,
+      "capital_charge": 0.0,
+      "positive_quarters": 0,
+      "active_quarters": 0,
+      "all_priced_stress": 0.0,
+      "unpriced": 0,
+      "residual_spot_units": 0.0,
+      "residual_perp_units": 0.0,
+      "collateral_below_5pct": null
+    }
+  ],
+  "metals_combined": {
+    "GOLD": {
+      "calendar_days": 63,
+      "signals": 1502,
+      "fills": 784,
+      "positive_days": 21,
+      "net": -9.852999999999993,
+      "fees": 7.2940000000000005,
+      "stress": -17.69299999999999,
+      "gross": -2.558999999999992,
+      "mean_at_decision_cap_filled": -0.11494553571428572,
+      "mean_at_decision_cap_missed": 0.055023955431754874,
+      "extra_two_cents": -25.532999999999994,
+      "best_day": 3.4694,
+      "ex_best_day": -21.162399999999987,
+      "worst_day": -5.8016,
+      "max_close_to_close_drawdown": 21.763699999999993,
+      "mean_daily_95pct": [
+        -0.6630036507936505,
+        -0.07926718253968253
+      ]
+    },
+    "SILVER": {
+      "calendar_days": 63,
+      "signals": 1164,
+      "fills": 406,
+      "positive_days": 17,
+      "net": -4.8215999999999966,
+      "fees": 3.3466,
+      "stress": -8.881599999999995,
+      "gross": -1.4749999999999965,
+      "mean_at_decision_cap_filled": -0.1114433497536946,
+      "mean_at_decision_cap_missed": 0.006813192612137198,
+      "extra_two_cents": -12.941599999999998,
+      "best_day": 2.9684999999999997,
+      "ex_best_day": -11.850099999999994,
+      "worst_day": -2.427,
+      "max_close_to_close_drawdown": 12.703599999999998,
+      "mean_daily_95pct": [
+        -0.3322900396825396,
+        0.10570789682539677
+      ]
+    }
+  },
+  "monthly_archive_status": {
+    "ok": 1762,
+    "404": 14
+  }
+}

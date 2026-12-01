@@ -25,7 +25,10 @@ def main() -> None:
         "--capture-path", type=Path, default=Path(".runtime/market_data.jsonl")
     )
     parser.add_argument("--status-seconds", type=float, default=5.0)
+    parser.add_argument("--duration-seconds", type=int, help="Stop recording after this many seconds")
     args = parser.parse_args()
+    if args.duration_seconds is not None and args.duration_seconds <= 0:
+        parser.error("--duration-seconds must be positive")
     if args.status_seconds <= 0:
         parser.error("--status-seconds must be positive")
 
@@ -83,7 +86,13 @@ def main() -> None:
             )
 
     async def run() -> None:
-        await asyncio.gather(run_market_streamer(str(args.capture_path), profile), report())
+        timer = asyncio.timeout(args.duration_seconds)
+        try:
+            async with timer:
+                await asyncio.gather(run_market_streamer(str(args.capture_path), profile), report())
+        except TimeoutError:
+            if not timer.expired():
+                raise
 
     try:
         asyncio.run(run())

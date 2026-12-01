@@ -1,0 +1,68 @@
+{
+  "arrival": 1795824060,
+  "inputs_sha256": "4c2fc2ee0868d0b254e20fe8ac6a341c4fb5ecd51bac678fa5cd8ebd59e76d85",
+  "last_input_day": 1795651200,
+  "recorded": 1795763550.9315069,
+  "reference_close": {
+    "ADA": 0.1486,
+    "BCH": 209.77,
+    "BTC": 60544.2,
+    "ETH": 1689.01,
+    "LINK": 9.275,
+    "LTC": 43.76,
+    "SOL": 70.99,
+    "XRP": 0.9434
+  },
+  "target": {
+    "agree_trend+carry+iv": {
+      "ADA": 490,
+      "BCH": 24,
+      "BTC": -12,
+      "ETH": 6,
+      "LINK": -3,
+      "LTC": 7,
+      "SOL": -1,
+      "XRP": -55
+    },
+    "agree_trend+iv": {
+      "ADA": 0,
+      "BCH": 0,
+      "BTC": 0,
+      "ETH": 0,
+      "LINK": 0,
+      "LTC": 0,
+      "SOL": 0,
+      "XRP": 0
+    },
+    "equal_trend+carry+iv": {
+      "ADA": 490,
+      "BCH": 24,
+      "BTC": -12,
+      "ETH": 6,
+      "LINK": -3,
+      "LTC": 7,
+      "SOL": -1,
+      "XRP": -55
+    },
+    "equal_trend+iv": {
+      "ADA": 0,
+      "BCH": 0,
+      "BTC": 0,
+      "ETH": 0,
+      "LINK": 0,
+      "LTC": 0,
+      "SOL": 0,
+      "XRP": 0
+    },
+    "risk_trend+iv": {
+      "ADA": -67,
+      "BCH": -4,
+      "BTC": -1,
+      "ETH": -5,
+      "LINK": -1,
+      "LTC": -2,
+      "SOL": -1,
+      "XRP": -10
+    }
+  }
+}

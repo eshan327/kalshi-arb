@@ -1,0 +1,51 @@
+{
+  "policy": {
+    "method": "bucket",
+    "h": 10,
+    "entry": "cross",
+    "exit": "settle",
+    "edge": 0.01,
+    "spread": 0.02,
+    "volume": 0,
+    "direction": "both",
+    "worst": 0.16119333333333358,
+    "avg": 0.21955003584229404,
+    "min_entries": 81,
+    "validation_entries": 1029,
+    "validation_net": 24.681700000000006
+  },
+  "trials": 13104,
+  "activity_qualified": 7310,
+  "methods": [
+    "market",
+    "bucket",
+    "reversion",
+    "digital",
+    "ridge-quote",
+    "ridge-full",
+    "ridge-full-strong",
+    "tree-quote",
+    "tree-full-2",
+    "tree-full-4",
+    "tree-tape",
+    "direct-ridge",
+    "direct-tree"
+  ],
+  "all_validation_folds_positive": 62,
+  "model_sha256": "beb2e72d459338af885e05ed2893702cbf592c0a14589e9fbb9c6f2d522eb381",
+  "train_label_cutoff": 1793491200,
+  "validation_folds": [
+    [
+      1788220800,
+      1789516800
+    ],
+    [
+      1789516800,
+      1790812800
+    ],
+    [
+      1790812800,
+      1793491200
+    ]
+  ]
+}

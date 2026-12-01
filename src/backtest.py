@@ -44,6 +44,7 @@ def run_backtest(
     *,
     asset: str,
     max_markets: int = 100,
+    skip_trades: bool = False,
     horizons: tuple[int, ...] = DEFAULT_HORIZONS_SECONDS,
     output_dir: Path = Path("output/baseline"),
     input_dir: Path | None = None,
@@ -89,7 +90,7 @@ def run_backtest(
         if source["asset"] != profile.asset:
             raise ValueError("Source asset does not match requested asset")
         markets = [market for market in source["markets"] if in_period(market)]
-        trades = {m["ticker"]: source["trades"].get(m["ticker"], []) for m in markets}
+        trades = {} if skip_trades else {m["ticker"]: source["trades"].get(m["ticker"], []) for m in markets}
         quotes = {m["ticker"]: source.get("quotes", {}).get(m["ticker"], []) for m in markets}
         if any(quotes.values()) and (source.get("environment") != "prod" or not source.get("ws_endpoint")):
             raise ValueError("Saved quotes need production capture provenance; export the baseline again")
@@ -114,7 +115,7 @@ def run_backtest(
         cutoffs = get_historical_cutoff()
         trades_cutoff = parse_iso8601_to_epoch(cutoffs.get("trades_created_ts"))
         markets_cutoff = parse_iso8601_to_epoch(cutoffs.get("market_settled_ts"))
-        if trades_cutoff is None:
+        if trades_cutoff is None and not skip_trades:
             raise ValueError("Kalshi did not return a valid trades cutoff")
         cutoff = time.time() - CF_HISTORY_DATA_LAG_BUFFER_SEC
         markets = [
@@ -141,19 +142,20 @@ def run_backtest(
             max(closes),
         )
         trades = {}
-        for index, m in enumerate(markets, 1):
-            trades[m["ticker"]] = get_market_trades(
-                ticker=m["ticker"],
-                min_ts=int(
-                    parse_iso8601_to_epoch(m["close_time"])
-                    - max(horizons)
-                    - max_trade_age_seconds
-                ),
-                max_ts=int(parse_iso8601_to_epoch(m["close_time"])),
-                cutoff_ts=trades_cutoff,
-            )
-            if index % 25 == 0 or index == len(markets):
-                print(f"Public trades: {index}/{len(markets)} markets", file=sys.stderr, flush=True)
+        if not skip_trades:
+            for index, m in enumerate(markets, 1):
+                trades[m["ticker"]] = get_market_trades(
+                    ticker=m["ticker"],
+                    min_ts=int(
+                        parse_iso8601_to_epoch(m["close_time"])
+                        - max(horizons)
+                        - max_trade_age_seconds
+                    ),
+                    max_ts=int(parse_iso8601_to_epoch(m["close_time"])),
+                    cutoff_ts=trades_cutoff,
+                )
+                if index % 25 == 0 or index == len(markets):
+                    print(f"Public trades: {index}/{len(markets)} markets", file=sys.stderr, flush=True)
         quote_tapes = load_quote_tapes(capture_path, environment=KALSHI_ENV, endpoint=WS_BASE_URL) if capture_path else {}
         quotes = {m["ticker"]: quote_tapes.get(m["ticker"], []) for m in markets}
         source = {
@@ -168,6 +170,8 @@ def run_backtest(
             "quotes": quotes,
             "quote_source": "local WebSocket receipt timestamps" if capture_path else None,
         }
+    if skip_trades:
+        source["trades_included"] = False
     # Source exports are part of the dataset, not a second ingestion framework.
     (output_dir / "source.json").write_text(json.dumps(source, indent=2) + "\n")
     with (output_dir / "cf_ticks.csv").open("w", newline="") as handle:
@@ -234,12 +238,14 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=Path("output/baseline"))
     parser.add_argument("--input-dir", type=Path)
     parser.add_argument("--capture-path", type=Path)
+    parser.add_argument("--skip-trades", action="store_true", help="Skip last-trade comparisons when evaluating the pricer against separately exported quotes")
     args = parser.parse_args()
     print(
         json.dumps(
             run_backtest(
                 asset=args.asset,
                 max_markets=args.max_markets,
+                skip_trades=args.skip_trades,
                 horizons=tuple(int(h) for h in args.horizons.split(",")),
                 output_dir=args.output_dir,
                 input_dir=args.input_dir,

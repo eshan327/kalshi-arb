@@ -59,6 +59,7 @@ def test_live_and_historical_use_identical_baseline_state(monkeypatch):
     }
     state = _settlement_state(fixes, now_ts=now, close_ts=close, window=60, spot_ts=now)
     state.update(asset="BTC", price=100.03)
+    monkeypatch.setattr(live_pricing, "get_active_market_profile", lambda: get_market_profile("BTC"))
     monkeypatch.setattr(live_pricing, "get_index_state", lambda: state)
     monkeypatch.setattr(live_pricing, "get_index_ticks", lambda: fixes)
     monkeypatch.setattr(pipeline.time, "time", lambda: now)

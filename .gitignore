@@ -27,3 +27,5 @@ dist/
 test_results.txt
 .claude/
 .DS_Store
+
+research/semester_perps_seed.json.gz

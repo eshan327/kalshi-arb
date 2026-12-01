@@ -1,0 +1,72 @@
+{
+  "kind": "historical_quote_and_print_proxy",
+  "first": "2026-11-01",
+  "last": "2026-11-26",
+  "assumptions": "Prior two-day-lagged targets. Size at executable quotes is unknown; arrival-minute public same-direction prints cap fills and their adverse price includes the quote extreme. Marks use executable-side displayed price with unverified size. Residual lots are disclosed.",
+  "models": {
+    "btc": {
+      "fees": 13.373451479999998,
+      "fills": 17,
+      "first_half": 46.57280319850406,
+      "funding": 2.918835807019317,
+      "marked_stressed_pnl": 79.49581287701949,
+      "residual": {},
+      "stress_cost": 5.57227145
+    },
+    "cash": {
+      "fees": 0.0,
+      "fills": 0,
+      "first_half": 0.0,
+      "funding": 0.0,
+      "marked_stressed_pnl": 0.0,
+      "residual": {},
+      "stress_cost": 0.0
+    },
+    "iv": {
+      "fees": 12.538981559999995,
+      "fills": 112,
+      "first_half": 65.56055212840329,
+      "funding": 1.6892050142110604,
+      "marked_stressed_pnl": 47.08394780421099,
+      "residual": {},
+      "stress_cost": 5.224575649999999
+    },
+    "primary": {
+      "fees": 6.8367074400000005,
+      "fills": 83,
+      "first_half": 57.29212168769641,
+      "funding": 1.106783301874219,
+      "marked_stressed_pnl": 77.67564776187419,
+      "residual": {},
+      "stress_cost": 2.8486281000000004
+    },
+    "trend": {
+      "fees": 3.2238727199999992,
+      "fills": 82,
+      "first_half": 68.1308066528652,
+      "funding": -1.283204941413432,
+      "marked_stressed_pnl": 160.5860420385868,
+      "residual": {},
+      "stress_cost": 1.3432802999999998
+    }
+  },
+  "legacy_daily_sum": 81.3720117605345,
+  "primary_minus_btc": -1.8201651151453007,
+  "best_day": 52.53323070310262,
+  "best_seven_days": 82.7894146845938,
+  "ex_best_day": 25.14241705877157,
+  "by_asset": {
+    "ADA": 10.872080188430406,
+    "BCH": -1.1516286257454587,
+    "BTC": 11.700218219248043,
+    "ETH": 16.95113673993636,
+    "LINK": 14.193521777882973,
+    "LTC": 1.3212635834787498,
+    "SOL": 12.943691292332105,
+    "XRP": 10.845364586311078
+  },
+  "seed_source": "semester_perps_seed.json.gz",
+  "execution_source": "semester_perps_history.json.gz",
+  "reproduction": "./semester research perps",
+  "primary_weekly_ex_best": -5.1137669227
+}
